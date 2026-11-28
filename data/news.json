@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T16:22:46Z",
+  "generated_at": "2026-11-28T15:15:26Z",
   "max_age_days": 7,
   "feeds": [
     {
@@ -23,7 +23,7 @@
       "category": "ai_capex",
       "url": "https://www.datacenterdynamics.com/en/rss/",
       "status": "ok",
-      "items_returned": 6,
+      "items_returned": 8,
       "entries_seen": 20
     },
     {
@@ -48,19 +48,68 @@
       "url": "https://news.google.com/rss/search?q=(%22labor%20share%22%20OR%20%22wage%20growth%22%20OR%20%22corporate%20profits%22%20OR%20%22worker%20productivity%22%20OR%20%22nonfarm%20payrolls%22)%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "items_returned": 10,
-      "entries_seen": 50
+      "entries_seen": 51
     }
   ],
   "feed_failures": 0,
   "carried_over": false,
   "counts": {
-    "ai_capex": 9,
-    "labor": 7,
-    "macro": 6,
-    "fed": 2
+    "ai_capex": 11,
+    "labor": 8,
+    "macro": 5
   },
   "total": 24,
   "items": [
+    {
+      "title": "Federal state of Vienna, Austria, publishes new data center strategy",
+      "link": "https://www.datacenterdynamics.com/en/news/sebastian-gemkow/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-11-28T12:00:47Z",
+      "summary": "The new plan is designed to boost the sustainability and efficiency of projects in the capital city"
+    },
+    {
+      "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5",
+      "source": "Yahoo Tech",
+      "category": "labor",
+      "signal": "capital-positive",
+      "reason": "Direct headcount reduction / AI substitution compressing labor share",
+      "published": "2026-11-28T09:32:25Z",
+      "summary": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others Yahoo Tech"
+    },
+    {
+      "title": "Corporate profits hit roughly 13.5% of GDP. Why Wall Street’s bet on even more is risky",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91Vmljb1RLVHZMQkI2aGNZVGp6eFA1R1ZGcjVnY0lLbUdqYm95QUVMSVlYMEgxQTBPXzJwRlROUU9nS2hfWGZZZTI2amt4amRRc3FuaExlcnNlZ2JSZDZaNUt4V3JHMUJ6a1JVcjlyUS1uRnFGaWVhWEF0NW1Hdw?oc=5",
+      "source": "Fortune",
+      "category": "macro",
+      "signal": "capital-positive",
+      "reason": "Output & margin expansion decoupling from payroll growth",
+      "published": "2026-11-28T09:00:00Z",
+      "summary": "Corporate profits hit roughly 13.5% of GDP. Why Wall Street’s bet on even more is risky Fortune"
+    },
+    {
+      "title": "Built different: Inside TRG’s homegrown data center business",
+      "link": "https://www.datacenterdynamics.com/en/analysis/trg-data-center-houston-atlanta/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-11-27T17:16:00Z",
+      "summary": "From a family-run hosting business in Atlanta to a growing data center operator in Houston"
+    },
+    {
+      "title": "Datlantis pitches underwater data centers powered by offshore wind",
+      "link": "https://www.datacenterdynamics.com/en/news/datlantis-pitches-underwater-data-centers-powered-by-offshore-wind/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-11-27T16:29:32Z",
+      "summary": "Elsewhere, Russia prepares to send floating data center to the Antarctic"
+    },
     {
       "title": "Hyperscale data center solutions for confident decommissioning",
       "link": "https://www.datacenterdynamics.com/en/whitepapers/hyperscale-data-center-solutions-for-confident-decommissioning/",
@@ -132,14 +181,14 @@
       "summary": "Q3 GDP Revised Up to Fastest in 3 Years as Corporate Profits Hit Record RealMoney Pro"
     },
     {
-      "title": "Helios Solar and Galaxy Venus Data Center sign MoU to explore solar supply for data center in Perak, Malaysia",
-      "link": "https://www.datacenterdynamics.com/en/news/helios-solar-and-galaxy-venus-data-center-sign-mou-to-explore-solar-supply-for-data-center-in-perak-malaysia/",
-      "source": "Data Center Dynamics",
+      "title": "Can Microsoft Stock Sustain Margins as AI Data Center Spending Climbs?",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM21CS0tVOW14amJHYmpEdlFHbEEtVDc4MzROeGVXSzR1OGRCVjJfOUh1ZDFYVzVLdDNVLUJnNjRnUU1ZVjRjSTNCS2lGM2tXMktPNzdvSVR0VEw0RDJTYW13SVZtS0p0bF9tWkM1bVlqUkxjMDJMSXhpb3lia2oyY2Q1aTRDTndYWFVZemNmcXhhc083QlNEdFQtZkZWLVhl?oc=5",
+      "source": "Yahoo Finance",
       "category": "ai_capex",
       "signal": "capital-positive",
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-11-27T12:30:57Z",
-      "summary": "Tied to Helios' up to 1GW solar project in Gua Musang, Malaysia"
+      "published": "2026-11-27T12:03:00Z",
+      "summary": "Can Microsoft Stock Sustain Margins as AI Data Center Spending Climbs? Yahoo Finance"
     },
     {
       "title": "German sofware giant SAP weighs at least 10,000 job cuts amid AI shift, reports say",
@@ -172,6 +221,16 @@
       "summary": "How Much Of Big Tech’s AI Spending Reaches Nvidia? Trefis"
     },
     {
+      "title": "New Layoff Data Show Job Cuts Down 41% So Far This Year",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tRUQ3eGRWZVptRTlGZFB0TlFkS2dtWEZ3Tm4zeDBYeHFOQ1dyUm5nQ2J2TmtNWERob2s5TmlMQVg1aXNFaC1tSk5abVNKOHpsYXQ0bTNRT01ob3Vsb0lqUVNldDJEZWVrMzctdDlhSQ?oc=5",
+      "source": "WSJ",
+      "category": "labor",
+      "signal": "capital-positive",
+      "reason": "Direct headcount reduction / AI substitution compressing labor share",
+      "published": "2026-11-26T23:27:40Z",
+      "summary": "New Layoff Data Show Job Cuts Down 41% So Far This Year WSJ"
+    },
+    {
       "title": "SAP considers at least 10,000 job cuts in AI restructuring, Bloomberg reports",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUUhZaXItb2lOYVhHRHBoUkpGZFM2Y0ZpQ1dSN3QwUnEyQlBKdmlRVG9fdFM5WS1UNm41dGZnRVhyY1FIbjBvOUNFWEREN1F4S1l1amVSUGFheGl4N1NNbk1ieF9HU3N0azQ1djN1bjA2RWhIc1VhVWVWb0RVbG1HMVlPbFQyb0N5N1ZLTUVZeXlxMDk4d3d0UHh1ajdZeWd3ekx5TU52Z3BDaXdhOU9uN3dtd1lLMXM?oc=5",
       "source": "Reuters",
@@ -192,16 +251,6 @@
       "summary": "An AI apprenticeship programme seeks to empower international agency staff amid job cuts Geneva Solutions"
     },
     {
-      "title": "Amazon workers on food stamps has tripled, and it's just one example of shrinking U.S. labor share",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVjIyenZYZ3pNVkpFQjNrWkpEeVRRYXdDdmlMR1N5Z0RDczBuSTZMNThPSFpGNGl0c1pVN1FTX3hBQVY4RkQ0b3pTcXRwYlZCMjJjaEN5UDZIOVdNVlZNckFFa0dta2oxWEpkNmFicGlWWDB5T1JaQWF6bzYxZERZMll1cHF0OXhxV3BTVC1DY3VhOFVQcnF4MXlVNkl3SmxCVlEwdlRiTXBlRFhSVzZjUFE0WThJc08tU0tsdWNGbmhLQQ?oc=5",
-      "source": "Fortune",
-      "category": "macro",
-      "signal": "capital-positive",
-      "reason": "Output & margin expansion decoupling from payroll growth",
-      "published": "2026-11-26T12:32:00Z",
-      "summary": "Amazon workers on food stamps has tripled, and it's just one example of shrinking U.S. labor share Fortune"
-    },
-    {
       "title": "US GDP growth revised to 4.3% in Q3, corporate profits gain $206 bn",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM2FaNDkwck5WMm1VYU80ZnZvWVpOWWJLM1JXTVhoM3Q1U3NUZzdmSHdac0wzdXlnZ1lyY0ljVWNlVkJ0VHE2WmFZcVU1S1NhOFJXVTFVaUtqQXBNbUh2REltMXJla3ZDeUQwaGlVQzY4YmhJaXpZNUpjTjNKMTFndmJnV2Zqc0s0elZIazlzLVlqeUkxTmlNck8ySVFzOTJtNy1FRWJvWXRfdF9jX1hZSV9ndnhpblktX3RRTUxHY2c0ZTZMVTlDcjh1SGFTQjFt?oc=5",
       "source": "Fibre2Fashion",
@@ -210,16 +259,6 @@
       "reason": "Output & margin expansion decoupling from payroll growth",
       "published": "2026-11-26T11:18:40Z",
       "summary": "US GDP growth revised to 4.3% in Q3, corporate profits gain $206 bn Fibre2Fashion"
-    },
-    {
-      "title": "Lori Huang's Nvidia-funded foundation gained about $2.3 billion in a day on Jensen Huang's return",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSXc4NGx3R0dCZHJHY0UtcVZ1T3RjNDVJdWRPcHd4cWVQU1pHMS1oS3lIWktjMEdBVl8tNjRLQnJTZ1JINHZxQTRBZVp6REN6aHpoN0NEc0ZNc0RaUFROVUE5MlBpemV4RHZrQk8zVU5HVEVfZV9mLVU0Q1B5dHA4M1I0T2pvTkpETXZfVnhCRQ?oc=5",
-      "source": "Fortune",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-11-26T08:07:00Z",
-      "summary": "Lori Huang's Nvidia-funded foundation gained about $2.3 billion in a day on Jensen Huang's return Fortune"
     },
     {
       "title": "Fed Beige Book Shows Wage Growth Accelerating as Corporate Cost Pressures Persist, Firms Prepare Further Price Increases",
@@ -232,24 +271,14 @@
       "summary": "Fed Beige Book Shows Wage Growth Accelerating as Corporate Cost Pressures Persist, Firms Prepare Further Price Increases BigGo Finance"
     },
     {
-      "title": "What industries are seeing the biggest wage growth?",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQVhfZHFZQWF3anVFSGwzNXpHanVnMnlmZWpGOEhUSlJfTGYyOGRsUGZnQmtHWlpkaU5zYnFLMEFkOGFXc1hVVTlQNUtTX1d0anVRZVU4djk5dHgwbDVSdFZnVWU1bVRNa1FsejZaTFVIT2kxN2dIMGZMcVRLbEZRZnk4R0NLbkNMMXRpUzFZc0VOcGcwazZFLXlhLTAzdw?oc=5",
-      "source": "Atlanta News First",
-      "category": "labor",
-      "signal": "labor-positive",
-      "reason": "Wage or bargaining-power resilience supporting labor income share",
-      "published": "2026-11-25T20:44:00Z",
-      "summary": "What industries are seeing the biggest wage growth? Atlanta News First"
-    },
-    {
-      "title": "Is Jensen Huang Really Worth $954 Billion to Nvidia?",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWUVyd2llVG4zZ09TUlU0cElYSXY3NjFHQ0Z0dVFDNUd4R2tUa3R0Y2FiZi02ZHZQMG1LN1doOHA3N2FLZmlIX0VDVlpJWFYtMHI4WEpYbmhxY1JGRWFTTHg4amRiTzB4QmRfR0NKSThvMXJIeEdnUWlNOUxVZlRfR2c0NWZoMEFsTHNVSjRjYVBiU0ttVksyRmIzR0s?oc=5",
-      "source": "The Motley Fool",
+      "title": "Nvidia's billion-dollar board bet: Who's protected as lawsuits mount?",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYzItSUR4SzlJaHlBR0NFVVVqZjZsSnpzR1BGZy1QRk8tN0J3X1puRExQdWwyal90Y3NuZGlIakswU1BkQXkxMnl3cUc4NkZHS3NTdGxmNm01WGN5Mk9DalI1c3pvMjMwMnY2aE4tQXhYVjl3Slc2UlJkRGxMRmdNYkIyNkZWeWRRS3hNcmwxNXZmWGhkV1hZZEpETjh6Sk50b0RGd9IBqgFBVV95cUxPTERtVkRCekFTdThqeU9RQUNnbTRhYmE5VmxEUEpNcVhnZkNtRFc2V1IxX1BjR1Y0ejlfbmJvcTIyWXJTcDZzUVZldjVRTGdhRUJSaC1NMmRNeTV2VnFfMGFfekFuU184UnFUV3V1WnlxRjRobUlRQkJ0YTNXU1NKQjhITVJSRTdnYW42aXVOdUFBLTdOQmFWU0tFUUxfSnBPeE1rTzhIc3FWQQ?oc=5",
+      "source": "CNBC",
       "category": "ai_capex",
       "signal": "capital-positive",
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-11-25T20:15:01Z",
-      "summary": "Is Jensen Huang Really Worth $954 Billion to Nvidia? The Motley Fool"
+      "published": "2026-11-25T18:02:45Z",
+      "summary": "Nvidia's billion-dollar board bet: Who's protected as lawsuits mount? CNBC"
     },
     {
       "title": "U.S. GDP Growth in Q3 Revised Up Markedly; Corporate Profits Solid",
@@ -270,36 +299,6 @@
       "reason": "Output & margin expansion decoupling from payroll growth",
       "published": "2026-11-25T13:47:47Z",
       "summary": "Canadian corporate profits drop 2% in Q3: report Human Resources Director"
-    },
-    {
-      "title": "U.S. Q3 GDP growth revised higher in second estimate on investment, consumer spending",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaDlBR2RkRS1WYVZBNTFqV1poLUNENFFEcDdKYm01dUEzZW1EMlpwYnpMNHhXYlJFX3hLQlpxWmdhSkVGa0JtYmprYVI2NWoyTnRBclNkazdCMldyRjF0UVJtMTAyMTVINjJSVTByWUVFTER0Y3Q3T252ZU5WSzFtejBJa2JVcFdrb0lBSWU5ZzVNY1NDV0RlNWQ1bXEtZkUzYU1MZEhEX1BubVhzM0l4clp2dEJSczgtS3l3WENUVU9KOVpzVXlBQmhSNVBQRGJDSkxzcV8wZ2JCXzYteXo4?oc=5",
-      "source": "TradingView",
-      "category": "fed",
-      "signal": "neutral",
-      "reason": "Macro / cost-of-capital policy shift affecting capex vs. hiring",
-      "published": "2026-11-25T13:33:43Z",
-      "summary": "U.S. Q3 GDP growth revised higher in second estimate on investment, consumer spending TradingView"
-    },
-    {
-      "title": "GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
-      "link": "http://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-      "source": "BEA Macro Releases",
-      "category": "macro",
-      "signal": "capital-positive",
-      "reason": "Output & margin expansion decoupling from payroll growth",
-      "published": "2026-11-25T13:30:00Z",
-      "summary": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the second estimate released today by the U.S. Bureau of Economic Ana…"
-    },
-    {
-      "title": "Personal Income and Outlays, October 2026",
-      "link": "http://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-      "source": "BEA Macro Releases",
-      "category": "fed",
-      "signal": "neutral",
-      "reason": "Macro / cost-of-capital policy shift affecting capex vs. hiring",
-      "published": "2026-11-25T13:30:00Z",
-      "summary": "Personal income increased $201.8 billion (0.7 percent at a monthly rate) in October, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income…"
     }
   ]
 }
