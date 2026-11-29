@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:15:26Z",
+  "generated_at": "2026-11-29T15:17:23Z",
   "max_age_days": 7,
   "feeds": [
     {
@@ -48,18 +48,48 @@
       "url": "https://news.google.com/rss/search?q=(%22labor%20share%22%20OR%20%22wage%20growth%22%20OR%20%22corporate%20profits%22%20OR%20%22worker%20productivity%22%20OR%20%22nonfarm%20payrolls%22)%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "items_returned": 10,
-      "entries_seen": 51
+      "entries_seen": 33
     }
   ],
   "feed_failures": 0,
   "carried_over": false,
   "counts": {
-    "ai_capex": 11,
-    "labor": 8,
-    "macro": 5
+    "labor": 9,
+    "ai_capex": 9,
+    "macro": 6
   },
   "total": 24,
   "items": [
+    {
+      "title": "Nominal wage growth is accelerating, but remains below healthy levels",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOS2wwQ19PMUdYa05HRUZGSVNpWS00VTBPWlUtY0hpaWFKclZjRU9HOG1SSFlNMUhqdnZfazBncGhmMlg0bC1JMnk0d1hsVTV3aVp4eVZlWlk2aXlqX1NmTGZhNFFLUjhQZkk4M2VlV2w1c2p5bXduMFRqeUw4a1V4LTFTbi1MT25LU1NNRkNTX3pOYkVNcjZsTElpT3d2TlNtRmN4QlhHZXlfVEVGak9DVVQ2RFk2Ql93X2M1OUpXWUxDNjh4?oc=5",
+      "source": "Equitable Growth",
+      "category": "labor",
+      "signal": "labor-positive",
+      "reason": "Wage or bargaining-power resilience supporting labor income share",
+      "published": "2026-11-29T08:02:55Z",
+      "summary": "Nominal wage growth is accelerating, but remains below healthy levels Equitable Growth"
+    },
+    {
+      "title": "AI data center developer Lian plans $500m IPO in London, UK",
+      "link": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-11-29T06:00:42Z",
+      "summary": "Luxembourg firm working with BNP Paribas SA, Berenberg, Investec Plc and Societe Generale SA to arrange the offering"
+    },
+    {
+      "title": "Construction begins on AI data center for Leipzig University, Germany",
+      "link": "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-11-28T18:00:42Z",
+      "summary": "Facility being constructed at Alte Messe"
+    },
     {
       "title": "Federal state of Vienna, Austria, publishes new data center strategy",
       "link": "https://www.datacenterdynamics.com/en/news/sebastian-gemkow/",
@@ -69,16 +99,6 @@
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-11-28T12:00:47Z",
       "summary": "The new plan is designed to boost the sustainability and efficiency of projects in the capital city"
-    },
-    {
-      "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5",
-      "source": "Yahoo Tech",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-11-28T09:32:25Z",
-      "summary": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others Yahoo Tech"
     },
     {
       "title": "Corporate profits hit roughly 13.5% of GDP. Why Wall Street’s bet on even more is risky",
@@ -151,26 +171,6 @@
       "summary": "Company seeking to develop up to $24bn data center and natural gas power plant at the site"
     },
     {
-      "title": "Vodafone to triple Safaricom’s data center footprint to 35MW",
-      "link": "https://www.datacenterdynamics.com/en/news/vodafone-to-triple-safaricoms-data-center-footprint-to-35mw/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-11-27T13:44:13Z",
-      "summary": "Telco’s footprint currently totals 9.1MW across six facilities"
-    },
-    {
-      "title": "Galaxy Digital files for next phase of development at Helios data center campus in Texas",
-      "link": "https://www.datacenterdynamics.com/en/news/galaxy-digital-files-for-next-phase-of-development-at-helios-data-center-campus-in-texas/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-11-27T13:40:40Z",
-      "summary": "Company looks to build another building at CoreWeave-leased campus"
-    },
-    {
       "title": "Q3 GDP Revised Up to Fastest in 3 Years as Corporate Profits Hit Record",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUk5DRXM2VmxDWnJVRFBkVUZHNDBxZjBRaEY5SVpjeENIWXdRb3Rzdm8yZTZQWTAwVl9mcmVydTBhU0oxTEtKNjd4a0ZCVTFoaFJHOXdnWllnVWd1NTlRbnpPVnB1VWRORkxCSWRJSnExZjJyMWREaFlIX01Ra0RNbEZ3UTJqYUx0N0llNDc3Rm1neWZ6ei1KSzl3dXQwQm90cnRJd3JtMnY4cUFRcExaMDlyQXNCdw?oc=5",
       "source": "RealMoney Pro",
@@ -181,14 +181,24 @@
       "summary": "Q3 GDP Revised Up to Fastest in 3 Years as Corporate Profits Hit Record RealMoney Pro"
     },
     {
-      "title": "Can Microsoft Stock Sustain Margins as AI Data Center Spending Climbs?",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM21CS0tVOW14amJHYmpEdlFHbEEtVDc4MzROeGVXSzR1OGRCVjJfOUh1ZDFYVzVLdDNVLUJnNjRnUU1ZVjRjSTNCS2lGM2tXMktPNzdvSVR0VEw0RDJTYW13SVZtS0p0bF9tWkM1bVlqUkxjMDJMSXhpb3lia2oyY2Q1aTRDTndYWFVZemNmcXhhc083QlNEdFQtZkZWLVhl?oc=5",
-      "source": "Yahoo Finance",
-      "category": "ai_capex",
+      "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5",
+      "source": "Yahoo Tech",
+      "category": "labor",
       "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-11-27T12:03:00Z",
-      "summary": "Can Microsoft Stock Sustain Margins as AI Data Center Spending Climbs? Yahoo Finance"
+      "reason": "Direct headcount reduction / AI substitution compressing labor share",
+      "published": "2026-11-27T13:00:00Z",
+      "summary": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others Yahoo Tech"
+    },
+    {
+      "title": "Watch SAP Weighs 10,000 Job Cuts as AI Reshapes Tech Industry",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRG9lSTVYbmlzVXAwc2ltVUtLUm5PM3dwYnA0OTJSUzRUQ0oxMEdxTmdYbm5jNm9BdmFKZmNUeXFIM0wtRW4wMTBlQnFFRmZiZ0IxVXhjc19TMFAtYkRVbTd6czhrcjlDcWo5TkVoZHoySTN1c1NkbGt0bGdjbDNVeA?oc=5",
+      "source": "Bloomberg.com",
+      "category": "labor",
+      "signal": "capital-positive",
+      "reason": "Direct headcount reduction / AI substitution compressing labor share",
+      "published": "2026-11-27T11:35:23Z",
+      "summary": "Watch SAP Weighs 10,000 Job Cuts as AI Reshapes Tech Industry Bloomberg.com"
     },
     {
       "title": "German sofware giant SAP weighs at least 10,000 job cuts amid AI shift, reports say",
@@ -221,16 +231,6 @@
       "summary": "How Much Of Big Tech’s AI Spending Reaches Nvidia? Trefis"
     },
     {
-      "title": "New Layoff Data Show Job Cuts Down 41% So Far This Year",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tRUQ3eGRWZVptRTlGZFB0TlFkS2dtWEZ3Tm4zeDBYeHFOQ1dyUm5nQ2J2TmtNWERob2s5TmlMQVg1aXNFaC1tSk5abVNKOHpsYXQ0bTNRT01ob3Vsb0lqUVNldDJEZWVrMzctdDlhSQ?oc=5",
-      "source": "WSJ",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-11-26T23:27:40Z",
-      "summary": "New Layoff Data Show Job Cuts Down 41% So Far This Year WSJ"
-    },
-    {
       "title": "SAP considers at least 10,000 job cuts in AI restructuring, Bloomberg reports",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUUhZaXItb2lOYVhHRHBoUkpGZFM2Y0ZpQ1dSN3QwUnEyQlBKdmlRVG9fdFM5WS1UNm41dGZnRVhyY1FIbjBvOUNFWEREN1F4S1l1amVSUGFheGl4N1NNbk1ieF9HU3N0azQ1djN1bjA2RWhIc1VhVWVWb0RVbG1HMVlPbFQyb0N5N1ZLTUVZeXlxMDk4d3d0UHh1ajdZeWd3ekx5TU52Z3BDaXdhOU9uN3dtd1lLMXM?oc=5",
       "source": "Reuters",
@@ -239,16 +239,6 @@
       "reason": "Direct headcount reduction / AI substitution compressing labor share",
       "published": "2026-11-26T16:56:45Z",
       "summary": "SAP considers at least 10,000 job cuts in AI restructuring, Bloomberg reports Reuters"
-    },
-    {
-      "title": "An AI apprenticeship programme seeks to empower international agency staff amid job cuts",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS0pRdzRXczExWkM1QXFFZ1hScUtFSEdpNURvMlIyRm5qaHpRX0tQcG9fRlc0RWVNeEs1SFJWQzgxZVZjT1RWSURUTy0tMlZpbjQ2bXpBR2R6SzhOSUFMNWRCaW15RDdvd0NUTmdzRlh3S1NoWTc1N0MzclprN3JqSHBiYTlrcnFNb3plVzVicEFycUVJT3Z4ekViVVBWSllJcjVvWGdWLXVDSmlqUjdGYkYxOEg2RmR3dndzZUR6bUpxUXQ1T3NGdmV3?oc=5",
-      "source": "Geneva Solutions",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-11-26T14:57:00Z",
-      "summary": "An AI apprenticeship programme seeks to empower international agency staff amid job cuts Geneva Solutions"
     },
     {
       "title": "US GDP growth revised to 4.3% in Q3, corporate profits gain $206 bn",
@@ -271,14 +261,14 @@
       "summary": "Fed Beige Book Shows Wage Growth Accelerating as Corporate Cost Pressures Persist, Firms Prepare Further Price Increases BigGo Finance"
     },
     {
-      "title": "Nvidia's billion-dollar board bet: Who's protected as lawsuits mount?",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYzItSUR4SzlJaHlBR0NFVVVqZjZsSnpzR1BGZy1QRk8tN0J3X1puRExQdWwyal90Y3NuZGlIakswU1BkQXkxMnl3cUc4NkZHS3NTdGxmNm01WGN5Mk9DalI1c3pvMjMwMnY2aE4tQXhYVjl3Slc2UlJkRGxMRmdNYkIyNkZWeWRRS3hNcmwxNXZmWGhkV1hZZEpETjh6Sk50b0RGd9IBqgFBVV95cUxPTERtVkRCekFTdThqeU9RQUNnbTRhYmE5VmxEUEpNcVhnZkNtRFc2V1IxX1BjR1Y0ejlfbmJvcTIyWXJTcDZzUVZldjVRTGdhRUJSaC1NMmRNeTV2VnFfMGFfekFuU184UnFUV3V1WnlxRjRobUlRQkJ0YTNXU1NKQjhITVJSRTdnYW42aXVOdUFBLTdOQmFWU0tFUUxfSnBPeE1rTzhIc3FWQQ?oc=5",
-      "source": "CNBC",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-11-25T18:02:45Z",
-      "summary": "Nvidia's billion-dollar board bet: Who's protected as lawsuits mount? CNBC"
+      "title": "What industries are seeing the biggest wage growth?",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQVhfZHFZQWF3anVFSGwzNXpHanVnMnlmZWpGOEhUSlJfTGYyOGRsUGZnQmtHWlpkaU5zYnFLMEFkOGFXc1hVVTlQNUtTX1d0anVRZVU4djk5dHgwbDVSdFZnVWU1bVRNa1FsejZaTFVIT2kxN2dIMGZMcVRLbEZRZnk4R0NLbkNMMXRpUzFZc0VOcGcwazZFLXlhLTAzdw?oc=5",
+      "source": "Atlanta News First",
+      "category": "labor",
+      "signal": "labor-positive",
+      "reason": "Wage or bargaining-power resilience supporting labor income share",
+      "published": "2026-11-25T20:44:00Z",
+      "summary": "What industries are seeing the biggest wage growth? Atlanta News First"
     },
     {
       "title": "U.S. GDP Growth in Q3 Revised Up Markedly; Corporate Profits Solid",
@@ -299,6 +289,16 @@
       "reason": "Output & margin expansion decoupling from payroll growth",
       "published": "2026-11-25T13:47:47Z",
       "summary": "Canadian corporate profits drop 2% in Q3: report Human Resources Director"
+    },
+    {
+      "title": "GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+      "link": "http://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+      "source": "BEA Macro Releases",
+      "category": "macro",
+      "signal": "capital-positive",
+      "reason": "Output & margin expansion decoupling from payroll growth",
+      "published": "2026-11-25T13:30:00Z",
+      "summary": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the second estimate released today by the U.S. Bureau of Economic Ana…"
     }
   ]
 }
