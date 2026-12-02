@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:45:02Z",
+  "generated_at": "2026-12-02T01:41:25Z",
   "max_age_days": 7,
   "feeds": [
     {
@@ -7,7 +7,7 @@
       "category": "fed",
       "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
       "status": "ok",
-      "items_returned": 1,
+      "items_returned": 0,
       "entries_seen": 15
     },
     {
@@ -48,87 +48,167 @@
       "url": "https://news.google.com/rss/search?q=(%22labor%20share%22%20OR%20%22wage%20growth%22%20OR%20%22corporate%20profits%22%20OR%20%22worker%20productivity%22%20OR%20%22nonfarm%20payrolls%22)%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "items_returned": 10,
-      "entries_seen": 56
+      "entries_seen": 54
     }
   ],
   "feed_failures": 0,
   "carried_over": false,
   "counts": {
-    "ai_capex": 13,
-    "macro": 3,
-    "labor": 8
+    "ai_capex": 16,
+    "labor": 6,
+    "macro": 2
   },
   "total": 24,
   "items": [
     {
-      "title": "Microchip Technology to spin out data center unit into standalone company dubbed PMCS",
-      "link": "https://www.datacenterdynamics.com/en/news/microchip-technology-to-spin-out-data-center-unit-into-standalone-company-dubbed-pmcs/",
+      "title": "AWS launches Nvidia Vera Rubin UltraServers and instances powered by Rubin GPUs",
+      "link": "https://www.datacenterdynamics.com/en/news/aws-launches-nvidia-vera-rubin-ultraservers-and-instances-powered-by-rubin-gpus/",
       "source": "Data Center Dynamics",
       "category": "ai_capex",
       "signal": "capital-positive",
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-11-30T17:40:24Z",
-      "summary": "Plans to take new company public in the next 18 months"
+      "published": "2026-12-01T18:56:08Z",
+      "summary": "Adds color to upcoming Trainium4"
     },
     {
-      "title": "Nvidia brings 200,000 GPUs to Israel in $20 billion AI infrastructure push",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsM0ZaUE12MTVxc044X1VkTzh4REZkU0swSjlKcGpMYU5lc0k1Z0JkVmVCOVVOZWU2ekoyMlp3WlpvekpfU05YNEJaYUZSdVAwR3lmUEt1U2R4V2F5TmhJeEw4UU1OUEE?oc=5",
-      "source": "CTech",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-11-30T17:31:00Z",
-      "summary": "Nvidia brings 200,000 GPUs to Israel in $20 billion AI infrastructure push CTech"
-    },
-    {
-      "title": "Latos proposes £120m AI data center in Cumbria, UK",
-      "link": "https://www.datacenterdynamics.com/en/news/latos-proposes-120m-ai-data-center-in-cumbria-uk/",
+      "title": "AWS to deploy two million additional Nvidia GPUs in next two years",
+      "link": "https://www.datacenterdynamics.com/en/news/aws-to-deploy-two-million-additional-nvidia-gpus-in-next-two-years/",
       "source": "Data Center Dynamics",
       "category": "ai_capex",
       "signal": "capital-positive",
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-11-30T17:00:53Z",
-      "summary": "Part of plan for network of 40 data centers in Britain"
+      "published": "2026-12-01T18:31:15Z",
+      "summary": "CEO Matt Garman says company is currently installing an AI chip every 14 seconds"
     },
     {
-      "title": "Core Scientific closes $1 billion+ credit agreement",
-      "link": "https://www.datacenterdynamics.com/en/news/core-scientific-closes-1-billion-credit-agreement/",
+      "title": "AtlasEdge tops out Leverkusen data center, breaks ground in Vienna",
+      "link": "https://www.datacenterdynamics.com/en/news/atlasedge-tops-out-leverkusen-data-center-breaks-ground-in-vienna/",
       "source": "Data Center Dynamics",
       "category": "ai_capex",
       "signal": "capital-positive",
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-11-30T16:38:29Z",
-      "summary": "New financing to fuel company's data center build-out"
+      "published": "2026-12-01T18:00:38Z",
+      "summary": "Company secures €150 million financing for Vienna campus"
     },
     {
-      "title": "Ark's £2bn data center scheme in Watford, UK, rejected by planners",
-      "link": "https://www.datacenterdynamics.com/en/news/arks-2bn-data-center-scheme-in-watford-uk-rejected-by-planners/",
+      "title": "Edged sees credit ratings downgraded due to challenges at Chicago data center project",
+      "link": "https://www.datacenterdynamics.com/en/news/edged-sees-credit-ratings-downgraded-due-to-challenges-at-chicago-data-center-project/",
       "source": "Data Center Dynamics",
       "category": "ai_capex",
       "signal": "capital-positive",
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-11-30T16:37:07Z",
-      "summary": "Concerns about impact on local traveler community"
+      "published": "2026-12-01T18:00:00Z",
+      "summary": "Power delays increase overall risk on the project"
     },
     {
-      "title": "300MW data center and energy campus proposed outside Newcastle, Australia",
-      "link": "https://www.datacenterdynamics.com/en/news/300mw-data-center-and-energy-campus-proposed-outside-newcastle-australia/",
+      "title": "SpainDC calls for the repeal of Spain's Data Center Decree in wake of general election",
+      "link": "https://www.datacenterdynamics.com/en/news/spaindc-calls-for-the-repeal-of-the-data-center-decree-following-november-29/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-01T17:50:26Z",
+      "summary": "Spanish data center association in favor of Popular Party's pledge to scrap requirements"
+    },
+    {
+      "title": "Moody’s: $1tn in capex for AI buildout in 2027 amid growing debt concerns",
+      "link": "https://www.datacenterdynamics.com/en/news/moodys-1tn-in-capex-for-ai-buildout-in-2027-amid-growing-debt-concerns/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-01T17:40:34Z",
+      "summary": "Cash generation will continue to lag investment"
+    },
+    {
+      "title": "Siemens teams up with Nvidia and Stulz on 100MW integrated data center blueprint for hyperscale developers",
+      "link": "https://www.datacenterdynamics.com/en/news/siemens-teams-up-with-nvidia-and-stulz-on-100mw-integrated-data-center-blueprint-for-hyperscale-developers/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-01T17:30:31Z",
+      "summary": "Will integrate electrical, thermal, automation, and compute layers in a modular solution"
+    },
+    {
+      "title": "Solo developer creates data center simulator game, DataCenter Tycoon",
+      "link": "https://www.datacenterdynamics.com/en/news/solo-developer-creates-data-center-simulator-game-datacenter-tycoon/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-01T17:20:35Z",
+      "summary": "One of a growing number of data center and network simulators"
+    },
+    {
+      "title": "European energy firm Orrön Energy secures 2.1GW of grid connection offers for data center projects in Germany",
+      "link": "https://www.datacenterdynamics.com/en/news/european-energy-firm-orr%C3%B6n-energy-secures-21gw-of-grid-connection-offers-for-data-center-projects-in-germany/",
       "source": "Data Center Dynamics",
       "category": "ai_capex",
       "signal": "capital-positive",
       "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
-      "published": "2026-11-30T14:30:30Z",
-      "summary": "Hunter Horizon Park proposed by Energy Development Corporation and CABP"
+      "published": "2026-12-01T17:17:05Z",
+      "summary": "In addition to 1.8GW of battery energy projects"
     },
     {
-      "title": "Orange suffers data center fire in France",
-      "link": "https://www.datacenterdynamics.com/en/news/orange-suffers-data-center-fire-in-france-no-reported-impact-to-operations/",
-      "source": "no reported impact to operations",
+      "title": "Nvidia partners with Crusoe, Highrise AI, Nebius, and SDS AI to support AI data center buildout across Israel",
+      "link": "https://www.datacenterdynamics.com/en/news/nvidia-partners-with-crusoe-highrise-ai-nebius-and-sds-ai-to-support-ai-infrastructure-buildout-across-israel/",
+      "source": "Data Center Dynamics",
       "category": "ai_capex",
       "signal": "capital-positive",
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-11-30T14:27:00Z",
-      "summary": "Telco sees 100+ staff temporarily evacuated at Val-de-Reuil campus"
+      "published": "2026-12-01T16:48:00Z",
+      "summary": "Agreements will see more than 200,000 Nvidia GPUs will come online by 2030"
+    },
+    {
+      "title": "Nvidia Buying an Additional $1.5 Billion in SB Energy Shares Ahead of IPO",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjVaOUZDeENnM0JNTU1aOUxJY2lHMzdBOE5GUUZqc2VtOUxIWjVlRVdCa3JwY3dnWHBCS1FHWm1tVEd6NkdOTThCVTdmLXR1dEw1S0tSTWlHTzNaZDFsc3pqbktvTHBDRjJ6ZTV1NVJacWozUEhhTndCRmN5UDBod3N2YVBUNnl5T1JpSkFWQlNCcWpRbEdXSVZRc05JV3RUOU9HMTRR?oc=5",
+      "source": "EnergyNow.com",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
+      "published": "2026-12-01T16:08:19Z",
+      "summary": "Nvidia Buying an Additional $1.5 Billion in SB Energy Shares Ahead of IPO EnergyNow.com"
+    },
+    {
+      "title": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBRk9EbjBuNGZVRjd2S3FaMTB4WS1uNVdNeFVBREc4Q0h0QW4xRGhXOGVvN2tKbjY5Ull4dmZaQnJ5SWlBcElERVc1NDBsMGRiQnFHUUk3aXptazJUdnhsa20yYnFQLVRIOElWYVJBUGFiR2hTNlhvTDVSQ0E5UF8tRFZvaVVWcVBfMlJxN0FHbmJjS3JZN2ZnRzdNU1VzZGJJdWFmSk9PREpaa1B0U0dSa3h6WVc4VUVyOTBR?oc=5",
+      "source": "Reuters",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-01T13:48:15Z",
+      "summary": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier Reuters"
+    },
+    {
+      "title": "Megaspeed secured $13.3 billion in Nvidia contracts",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVGFiU3B5UHlSa0RIelVodnVPcE9uY2o2OWdoeXZGM2NXSXZDRXhlWjZSUWY5WWtJcmtLLTZUZ0R0a1l4REoyLVdQcTB2YVNpWjNQbjJRSlZoSDEtZVdjN0FuYjduSUNxOFJRb3VDVW91WVA1eHp6SnZnT1B0NTRBdVoySC1CQ3dza0g2VF93bzdOMFN1d0w1Q1BUYmdQNEszcTZUcA?oc=5",
+      "source": "Techzine Global",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-01T09:44:15Z",
+      "summary": "Megaspeed secured $13.3 billion in Nvidia contracts Techzine Global"
+    },
+    {
+      "title": "ServiceNow CEO says AI helped avoid 9,500 hires as company continues layoffs",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PbFdjU3ppa0tILTczTDRiOHZWc2VGdUdQNjdPSjFISENGSXZwX0xCU0pTa1BESUctdDI3aXEzbHpJMzRBcEU1RWYwSGtFdzNmX3pvTlJqdFpxVHd0NUJYS1IxTlhsUlU?oc=5",
+      "source": "CTech",
+      "category": "labor",
+      "signal": "capital-positive",
+      "reason": "Direct headcount reduction / AI substitution compressing labor share",
+      "published": "2026-12-01T07:40:00Z",
+      "summary": "ServiceNow CEO says AI helped avoid 9,500 hires as company continues layoffs CTech"
+    },
+    {
+      "title": "Is AI Capex A Bubble? Follow The Money (NASDAQ:SOXX)",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41c051c2dQNzRLVzRxdW84M0llVmI5bWthRzM4SkY1Y2UyZkV0VTNaME5JQXVJLTNPUFZQUFZ2cDgzNjJ1UkVXYS0zYkhLOEF4YV9mSlZUaS1mN1JIdGFlamRjUzJocjJ6LXhJZFlrc0F0dWFoek5odnBQSHE?oc=5",
+      "source": "Seeking Alpha",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-11-30T16:25:26Z",
+      "summary": "Is AI Capex A Bubble? Follow The Money (NASDAQ:SOXX) Seeking Alpha"
     },
     {
       "title": "Record corporate profits: A tailwind for markets today, a headwind for tomorrow?",
@@ -141,44 +221,24 @@
       "summary": "Record corporate profits: A tailwind for markets today, a headwind for tomorrow? Fortune"
     },
     {
-      "title": "Iron Mountain breaks ground on second data center at Chennai campus, India",
-      "link": "https://www.datacenterdynamics.com/en/news/iron-mountain-breaks-ground-on-second-data-center-at-chennai-campus-india/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-11-30T12:58:38Z",
-      "summary": "First building at campus due live this year"
+      "title": "Real estate records Bulgaria’s fastest wage growth in 2025",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdmRNendQLU1pdVFES01hMWRnTExDTDcxYWNKXzM1TjhodmNzczVqcVFwRUlCYThOV1p4ZThSa2tNUXVuMWVaSXBZRGs5UmJFY2M0WVp5djJXU1lUMlQzZmh1TmdLVGJaVVdDanczazJmeU5jeTZkYWlGZXdtckdjNW16ZmsxakxEWXJYdGp3eVVpRkdUMFE?oc=5",
+      "source": "БНР Новини",
+      "category": "labor",
+      "signal": "labor-positive",
+      "reason": "Wage or bargaining-power resilience supporting labor income share",
+      "published": "2026-11-30T12:44:13Z",
+      "summary": "Real estate records Bulgaria’s fastest wage growth in 2025 БНР Новини"
     },
     {
-      "title": "Keppel breaks ground on 60MW data center outside Seoul, South Korea",
-      "link": "https://www.datacenterdynamics.com/en/news/keppel-breaks-ground-on-60mw-data-center-outside-seoul-south-korea/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
+      "title": "Canva Layoffs Show How Leaders Narrate AI Era Restructuring",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQektKbm9aUV9ZaDZNakdiRkRVUEs3Rk83eVZCb3kxckJXWFhOYTA4NVdyZmxrcUtEc1ZlX0FPeXk0MDBRbmMxV2VxZGZUTFNRempyZW9GdG1VYURYaXg4R1JmSkk1d1NiT3F5dlVhZWdsS29rZkZIdnB5UzE1UU5zM2xqV1g4N1dVaTBiY1NPbFo0UEVzOW93U3dYell2TlNrWUs5STAxMlJ1ZnZOU2xldVNrNmdfQVBhM0FiakVmaHpiQQ?oc=5",
+      "source": "Forbes",
+      "category": "labor",
       "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-11-30T12:56:45Z",
-      "summary": "KT Cloud anchor tenant on facility, due live 2030"
-    },
-    {
-      "title": "EIA opens consultation on mandatory data center energy reporting in US market",
-      "link": "https://www.datacenterdynamics.com/en/news/eia-opens-consultation-on-mandatory-data-center-energy-reporting-in-us-market/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
-      "published": "2026-11-30T12:50:34Z",
-      "summary": "Would apply to data centers with a capacity of 1MW or more"
-    },
-    {
-      "title": "GPX Global Systems to sell Egyptian data center portfolio for $145m",
-      "link": "https://www.datacenterdynamics.com/en/news/gpx-global-systems-to-sell-egyptian-data-center-portfolio-for-145m/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-11-30T11:30:25Z",
-      "summary": "Raya Data Centers will purchase two carrier-neutral facilities in Cairo"
+      "reason": "Direct headcount reduction / AI substitution compressing labor share",
+      "published": "2026-11-30T11:55:13Z",
+      "summary": "Canva Layoffs Show How Leaders Narrate AI Era Restructuring Forbes"
     },
     {
       "title": "Watchdog group says data center tax breaks will cost Missouri schools $2.3 billion over 20 years",
@@ -191,44 +251,44 @@
       "summary": "Watchdog group says data center tax breaks will cost Missouri schools $2.3 billion over 20 years STLPR"
     },
     {
-      "title": "AI layoffs are coming. New Jersey should protect workers now | Opinion",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUWtoSzJTNTJCZWotakdlNl95TTVYNWpXLXIxTHc2NkJzaF9QN1pYSGNNaGNYU3ZoOFZVaF9ZUlB6anc0ZmE1dmNqU29JeWVmOXJIcExuNjI3bmVSU21lM3NyWkRlejM1dlZCWTNaZDBial9ZalRzNHdPODh5SlN5akxiSjFtcHBlWm9sX0huRzEwZDNjRS1UM0VWVWhJMW9FYW95RkZlWWlGMTg?oc=5",
-      "source": "NJ.com",
-      "category": "labor",
+      "title": "GCC corporate profits hit record $78.3bn in Q3 on energy gains",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVDYwdXZ6VjhUczdjS0hrV2VpbVBwSlBySll5T1RfZVlxdjdJampVQXdNTS0yZHVnUmYzT3YxUWJDUjloQm80OVI5di1qNVd4WFl0SGR2STRLY21MZlNQbXBmZXVaYVVWdlJIbXBqZUdpSlBsblVQWF9Kd2RpTmVqd1VCYlBxVkVXTnlnTDI0UmpZdVEtUlZDeThoaFQ5R256d1paZw?oc=5",
+      "source": "Arab News",
+      "category": "ai_capex",
       "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-11-29T18:00:00Z",
-      "summary": "AI layoffs are coming. New Jersey should protect workers now | Opinion NJ.com"
+      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
+      "published": "2026-11-30T10:05:33Z",
+      "summary": "GCC corporate profits hit record $78.3bn in Q3 on energy gains Arab News"
+    },
+    {
+      "title": "US GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaldQVC1ZTlBhSFg0U3BSSWNYNC0yNU5EYnhjYmhqRU0zN2ZQRHNyWVNid1N0dFhRZ2E4UHhZNDdvVDhNQ2h0MXVDN3dSOTF3M25jdTFTaG9zWXpxekhaTDR6d0NQQjdrdjhZZ3M1Y2k2bVZjUE5ScXdsanBTQnI4S3RNazFGaWVUbzFIdDFhZ2p0TUJw0gGaAUFVX3lxTE1HbDQydUpDcEtHSm44azFkaG94bHdncFI1ZnJ4eUQwMDdiS0tHRlNXOVlhbWZibWtQMGI0anBGY2xTZm9IOTZYY1k4NmR2REkxR19RRjhHVzc5VzRueGJSQllEWjU4amF2SHQ1OG9SSEExLVE1d09XUXBCbld2eEdoWmRvZkFCNlgxSXpZajBlQ0M3cmdBUEY4OHc?oc=5",
+      "source": "Forex Factory",
+      "category": "macro",
+      "signal": "capital-positive",
+      "reason": "Output & margin expansion decoupling from payroll growth",
+      "published": "2026-11-29T19:51:46Z",
+      "summary": "US GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026 Forex Factory"
     },
     {
       "title": "Nominal wage growth is accelerating, but remains below healthy levels",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeUNEUnpUQ25YemgyX2RUXzlnNFY5bFhvTDIwb1NWSVBjVTJYQlFKajB2R19LelEyODNwOXZtYWQtNkw0VHkyMDlTTk1BWml6QUN0SlRGd082WFd4TS04RTZFQXRPeW16MmxaM0xYVk0yLURKQXJWMEwtUEhWNzhyZDljbks3d0ZVVWJOT05kSHliTlRfWmlDNDdTc1VlRnhQTmdkaEs0M0liS1hTRTdJeG5zNk1KUF9hd0JtZXFkalBieXhHQnc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS2ludjBnWXBPbEswWWFlY1d0cDh3QTFUM3dzR1dsZ01pYlYxMWNzVFZLWHdlaFZScWNWT0tKWWFlLVBaVUV0WDhMN0hhdkFTMVlSZ1hvOUZWNHcyaWd5RURWR3UtZ09EcHlIdFZVNmxGQ0c5WjdUX1RsSVc1cjhibnJaR2VkcEtmU1d4bTNwb1NyV2ViQnBBdi1DalpHenloQ0VCeXVNMV9wd1JObFJWSmxZOWJmdVpxTl83cjhFQ1JKYkJJ?oc=5",
       "source": "Equitable Growth",
       "category": "labor",
       "signal": "labor-positive",
       "reason": "Wage or bargaining-power resilience supporting labor income share",
-      "published": "2026-11-29T08:12:37Z",
+      "published": "2026-11-29T07:59:06Z",
       "summary": "Nominal wage growth is accelerating, but remains below healthy levels Equitable Growth"
     },
     {
-      "title": "Jensen Huang Is Back as Nvidia CEO. His $500 Billion AI Financing Plan Still Hasn’t Deployed a Single Dollar. What It Means for NVDA Stock.",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ1VzLS04M2FHUkI5LVZjZFhXSFNXTUpGNUVZMFh0WTVvSTF6UmRJOUFHdWFzTkdRdEJDd3R4czZSeEVIZHNiX09kYTBUVUtoV05SU2IxcFp2eUFTUVNETm9aOXdEN3d3YlZlV0FObWVFU0VjMXRGOGN3OENMSGZPVGxiXzhWRDkyeGtuNFVvcEtlWUNpTlQ4?oc=5",
-      "source": "Yahoo Finance",
-      "category": "ai_capex",
+      "title": "SAP prepares at least 10,000 job cuts, mainly in development and sales",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYnJnSFFwQmtMZndENHdycFl0WlEwbTlVQkZaVlUxemVtanVMWEVuWGdsYklpQ3RnajYyR2txQXNfSF94ZlZtLWdZOTE5YXlUcllpNEtFZC0zRERzMjhwYXMzd3VxUU9LeWpja3dDcG1fWjhWRnkxV29TcThMWE9RRFR0b05ndnQtVnRYd1lGRDhTQWxUclp0ZkhSNmNCdjU2eGc?oc=5",
+      "source": "ActuIA",
+      "category": "labor",
       "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-11-28T19:55:40Z",
-      "summary": "Jensen Huang Is Back as Nvidia CEO. His $500 Billion AI Financing Plan Still Hasn’t Deployed a Single Dollar. What It Means for NVDA Stock. Yahoo Finance"
-    },
-    {
-      "title": "Corporate profits hit roughly 13.5% of GDP. Why Wall Street’s bet on even more is risky",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91Vmljb1RLVHZMQkI2aGNZVGp6eFA1R1ZGcjVnY0lLbUdqYm95QUVMSVlYMEgxQTBPXzJwRlROUU9nS2hfWGZZZTI2amt4amRRc3FuaExlcnNlZ2JSZDZaNUt4V3JHMUJ6a1JVcjlyUS1uRnFGaWVhWEF0NW1Hdw?oc=5",
-      "source": "Fortune",
-      "category": "macro",
-      "signal": "capital-positive",
-      "reason": "Output & margin expansion decoupling from payroll growth",
-      "published": "2026-11-28T09:00:00Z",
-      "summary": "Corporate profits hit roughly 13.5% of GDP. Why Wall Street’s bet on even more is risky Fortune"
+      "reason": "Direct headcount reduction / AI substitution compressing labor share",
+      "published": "2026-11-28T10:56:54Z",
+      "summary": "SAP prepares at least 10,000 job cuts, mainly in development and sales ActuIA"
     },
     {
       "title": "Tech Layoffs Hit 206,817 as AI Spend Estimate Nears $700B",
@@ -239,66 +299,6 @@
       "reason": "Direct headcount reduction / AI substitution compressing labor share",
       "published": "2026-11-27T14:30:19Z",
       "summary": "Tech Layoffs Hit 206,817 as AI Spend Estimate Nears $700B shattered.io"
-    },
-    {
-      "title": "Software giant SAP weighs major job cuts as AI transforms sector, sources say",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXlTRnczX1kzVVFWNmpBWWZscmx0cGVUUGNOMFctTUV5WmJVa1NrQ3N1NmFURDhfNUVEUXJiU09lc1NPV1UyUms1ZUdpMFMwZHdnaHcxcjJHdjBuQWRpZ2dwZ3ZVUUxBTU1fMHpLYl9pSExQOTVURGpSZ3JLazhwSVpWUkdJeGVsaElsZTNPVUY3N0JoUlVfcm5qbEhoQ2JYQ3lpWXBJU2g?oc=5",
-      "source": "Reuters",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-11-27T14:26:30Z",
-      "summary": "Software giant SAP weighs major job cuts as AI transforms sector, sources say Reuters"
-    },
-    {
-      "title": "Q3 GDP Revised Up to Fastest in 3 Years as Corporate Profits Hit Record",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUk5DRXM2VmxDWnJVRFBkVUZHNDBxZjBRaEY5SVpjeENIWXdRb3Rzdm8yZTZQWTAwVl9mcmVydTBhU0oxTEtKNjd4a0ZCVTFoaFJHOXdnWllnVWd1NTlRbnpPVnB1VWRORkxCSWRJSnExZjJyMWREaFlIX01Ra0RNbEZ3UTJqYUx0N0llNDc3Rm1neWZ6ei1KSzl3dXQwQm90cnRJd3JtMnY4cUFRcExaMDlyQXNCdw?oc=5",
-      "source": "RealMoney Pro",
-      "category": "macro",
-      "signal": "capital-positive",
-      "reason": "Output & margin expansion decoupling from payroll growth",
-      "published": "2026-11-27T13:15:00Z",
-      "summary": "Q3 GDP Revised Up to Fastest in 3 Years as Corporate Profits Hit Record RealMoney Pro"
-    },
-    {
-      "title": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOc1VXdUV4VHNsYl9ueVBBN0xDWUo4RG1KYXFGNXlWNTlFOVZ5VUdfNnBUVlkxXzFWNV9tZDhrTzdWTW9FVTl3Y2ppWTJXbFhWSzVHeG5JSm9pRjQxZ3ZnMXpCY3FTYVBKcHhOV0hCZjBiZEU4dl9wRHNBQlFMbHVNWkFsbkQzOHBkQ2FadzF2UnZyUWZJeEtseFhLQ1ZQcVBSUmR2dEpwd0J1Zjd1QThyYzJxN2gxUi0xbFhVamVuYUdFaldBQXRUMFRHRTJDa1JiY0VvUmJEZW5WT2ZHdWVsSzdFOXBld1dOTFNNTWtoZ1lQOVp2T2xmUkNPZy1ibXdy?oc=5",
-      "source": "Yahoo Tech",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-11-27T13:00:00Z",
-      "summary": "Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others Yahoo Tech"
-    },
-    {
-      "title": "Watch SAP Weighs 10,000 Job Cuts as AI Reshapes Tech Industry",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRG9lSTVYbmlzVXAwc2ltVUtLUm5PM3dwYnA0OTJSUzRUQ0oxMEdxTmdYbm5jNm9BdmFKZmNUeXFIM0wtRW4wMTBlQnFFRmZiZ0IxVXhjc19TMFAtYkRVbTd6czhrcjlDcWo5TkVoZHoySTN1c1NkbGt0bGdjbDNVeA?oc=5",
-      "source": "Bloomberg.com",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-11-27T11:35:23Z",
-      "summary": "Watch SAP Weighs 10,000 Job Cuts as AI Reshapes Tech Industry Bloomberg.com"
-    },
-    {
-      "title": "German sofware giant SAP weighs at least 10,000 job cuts amid AI shift, reports say",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbzAteWFYb1BpODBZcWViSjA3T3pKSUtScFdSZTVjVlhlbzIzRTl0ZXA0eEh1ZGlQZFpHZHpWZDFRaHZvZERxeDRTelhESk1RNjJ4M2FrdDNxNG1Mb0NNVW9lMDhOdFNpNWxISnZ6ZkFvbkNkNjhpbFV5THlhemZha1V4cGZaRXhSOXBMZE55RW5PaXhtZkZSTm44aXVzRWNud0dlVkpzQ1c5UEJ1WDZJaDdtQWxQX01D?oc=5",
-      "source": "Euronews.com",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-11-27T10:37:52Z",
-      "summary": "German sofware giant SAP weighs at least 10,000 job cuts amid AI shift, reports say Euronews.com"
-    },
-    {
-      "title": "AI-related job cuts double among European employers – study",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSldqSGc2Z0xwVUF3ZDFhb0w4M1huWFVRRDVwWkpaTnhuZmZ5VWpWOGg3US1FTEpWTHlHRVpNSDN4WTlpbWtlaXBUZlVOM3Z1RHRNWi03bEpCbGg3QWYzaTBITVVic0FZUlMzRkpEWnhBMHh0NHptc0V2V09HMFhtLUIzeXNxcDZrU2swU2kzUU9SaEt4N3hfT3RPWHpUc0NFOVVmTGpidw?oc=5",
-      "source": "The Global Legal Post",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-11-27T09:27:00Z",
-      "summary": "AI-related job cuts double among European employers – study The Global Legal Post"
     }
   ]
 }
