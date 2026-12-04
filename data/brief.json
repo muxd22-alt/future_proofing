@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-03T06:38:36Z",
-  "headline": "Macro favors Capital (Labor Share 93.7, Profits/Wages +7.5%); Equities show 3M pullback in AI hardware (-11.65%) vs. IT/Staffing bounce (-6.17%)",
+  "generated_at": "2026-12-04T14:31:51Z",
+  "headline": "Macro favors Capital (Labor Share 93.7, Profits/Wages +7.5%); Equities show 3M pullback in AI hardware (-16.70%) vs. IT/Staffing bounce (-3.40%)",
   "bullets": [
     {
       "tag": "capital-positive",
       "title": "Labor Share Compression",
       "text": "BLS Nonfarm Labor Share stands at 93.73 (-0.67% QoQ, -1.60% YoY), remaining structurally below the 2017=100 baseline.",
-      "reason": "Real output growth is accruing to capital owners faster than compensation: nonfarm payrolls sit at 159.3M with average weekly hours capped at 34.4h and hourly earnings at $38.00/hr."
+      "reason": "Real output growth is accruing to capital owners faster than compensation: nonfarm payrolls sit at 159.2M with average weekly hours capped at 34.4h and hourly earnings at $38.10/hr."
     },
     {
       "tag": "capital-positive",
       "title": "Profits Outpacing Wages",
       "text": "Corporate Profits-to-Wage-Bill ratio hit 0.414 (+2.56% QoQ, +18.65% YoY).",
-      "reason": "BEA Corporate Profits expanded to $4,419.0B SAAR (+3.25% QoQ, +23.08% YoY) while the annualized private wage bill grew only +0.47% MoM (+4.30% YoY) to $10,827.8B."
+      "reason": "BEA Corporate Profits expanded to $4,419.0B SAAR (+3.25% QoQ, +23.08% YoY) while the annualized private wage bill grew only +0.21% MoM (+3.77% YoY) to $10,850.6B."
     },
     {
       "tag": "labor-positive",
       "title": "Watchlist Spread Drivers",
-      "text": "3M Watchlist Spread is -5.49pp (Capital Enablers -11.65% vs. Labor-Heavy -6.17%).",
-      "reason": "Short-term multiple compression hit AI hardware/power names (NVDA (-33.4%), SMCI (-32.5%), VRT (-24.4%)), while oversold IT outsourcers & staffing rebounded (EPAM (+38.1%), INFY (+6.3%), CTSH (-0.7%)). Over 1Y, hardware/grid winners (ANET (+56.3%), PWR (+49.6%), GEV (+36.5%)) still anchor the capex cycle."
+      "text": "3M Watchlist Spread is -13.29pp (Capital Enablers -16.70% vs. Labor-Heavy -3.40%).",
+      "reason": "Short-term multiple compression hit AI hardware/power names (NVDA (-39.3%), SMCI (-37.2%), VRT (-32.1%)), while oversold IT outsourcers & staffing rebounded (EPAM (+45.2%), INFY (+12.0%), CTSH (+7.9%)). Over 1Y, hardware/grid winners (ANET (+51.5%), PWR (+43.6%), GEV (+26.5%)) still anchor the capex cycle."
     },
     {
       "tag": "capital-positive",
       "title": "AI & Power Capex Catalyst",
-      "text": "\"Exoscale launches cloud region in Spain in partnership with Adam\" (Data Center Dynamics).",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners. Also tracked: \"AI Chip Loan Worth $3.1 Billion Stalls Despite Nvidia Backstop\" (Bloomberg.com)."
+      "text": "\"ERock to supply natural gas generators for 486MW bridge-to-grid project planned at Texas data center\" (Data Center Dynamics).",
+      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex. Also tracked: \"Nvidia CEO Jensen Huang denies intentional wrongdoing during three-hour Congressional grilling\" (Data Center Dynamics)."
     },
     {
-      "tag": "capital-positive",
+      "tag": "labor-positive",
       "title": "Workforce & Macro Signal",
-      "text": "\"34 percent of employers say AI led to more entry-level hiring: Gallup\" (The Hill) — with U.S. unemployment at 4.1% (2026-10-01).",
-      "reason": "Entry-level cognitive hiring compression as firms automate routine work."
+      "text": "\"A Central NY county led the state in wage growth in the second quarter. See which one\" (Syracuse.com) — with U.S. unemployment at 4.0% (2026-11-01).",
+      "reason": "Wage or bargaining-power resilience supporting labor income share."
     }
   ],
   "model": "causal-quant-engine",
   "status": "quant",
   "news_items_considered": 24,
   "macro_as_of": "2026-07-01",
-  "markets_as_of": "2026-12-02",
-  "snapshot_used": "AS OF: macro 2026-07-01, markets 2026-12-02\n- Labor Share Index (PRS85006173): 93.73 (2026-07-01), QoQ -0.67%, YoY -1.60%\n- Corporate Profits (CP): $4,419.0B SAAR (2026-07-01), QoQ +3.25%, YoY +23.08%\n- Annualized Wage Bill: $10,827.8B (2026-10-01), MoM +0.47%, YoY +4.30%\n- Profits/Wages Ratio: 0.414, QoQ +2.56%, YoY +18.65%\n- Unemployment: 4.1% (2026-10-01), MoM -2.38%\n- Capital Enablers (AI capex / HALO): 1M -1.72%, 3M -11.65%, 1Y +4.57% | 3M leaders: PWR (+9.6%), ANET (+3.9%), AVGO (-4.5%) | 3M laggards: NVDA (-33.4%), SMCI (-32.5%), VRT (-24.4%) | 1Y leaders: ANET (+56.3%), PWR (+49.6%), GEV (+36.5%)\n- Labor-Heavy (staffing / office / per-seat SaaS): 1M -5.13%, 3M -6.17%, 1Y +10.00% | 3M leaders: EPAM (+38.1%), INFY (+6.3%), CTSH (-0.7%) | 3M laggards: TEAM (-25.6%), MAN (-25.3%), KELYA (-23.4%) | 1Y leaders: MAN (+64.3%), KELYA (+50.0%), RHI (+46.5%)\n- [ai_capex] Exoscale launches cloud region in Spain in partnership with Adam (Data Center Dynamics) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [ai_capex] AI Chip Loan Worth $3.1 Billion Stalls Despite Nvidia Backstop (Bloomberg.com) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [labor] 34 percent of employers say AI led to more entry-level hiring: Gallup (The Hill) -> Reason: Entry-level cognitive hiring compression as firms automate routine work\n- [labor] Las Vegas Employers Add 22,400 Jobs Over Past Year, But 2.5% Local Wage Growth Lags National Pace (Nevada Globe) -> Reason: Wage or bargaining-power resilience supporting labor income share\n- [ai_capex] China’s Tech Giants Rethink Billions in Nvidia Spending After New US Export Curbs (International Business Times) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [ai_capex] Google data center brings $17 billion investment to Columbia County (The Augusta Chronicle) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [macro] Consumer groups push Indiana lawmakers to prioritize residents, environment over corporate profits (WVPE) -> Reason: Output & margin expansion decoupling from payroll growth\n- [labor] AI isn’t killing entry-level jobs – it’s changing what employers want (ZDNET) -> Reason: Entry-level cognitive hiring compression as firms automate routine work\n- [labor] Las Vegas adds 22K jobs over past year, but wage growth lags most of country (Las Vegas Review-Journal) -> Reason: Wage or bargaining-power resilience supporting labor income share\n- [ai_capex] Vistra, Diamondback, and Helix form JV to develop 486MW bridge-to-grid power solution for Texas data center campus (Data Center Dynamics) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [ai_capex] Vertical Data announces Swedish data center sale and planned expansion into Canada (Data Center Dynamics) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [ai_capex] Infleqtion to deploy neutral atom quantum computer at Nvidia’s Accelerated Quantum Research Center (Data Center Dynamics) -> Reason: Compute & silicon capex expansion shifting income toward capital owners"
+  "markets_as_of": "2026-12-04",
+  "snapshot_used": "AS OF: macro 2026-07-01, markets 2026-12-04\n- Labor Share Index (PRS85006173): 93.73 (2026-07-01), QoQ -0.67%, YoY -1.60%\n- Corporate Profits (CP): $4,419.0B SAAR (2026-07-01), QoQ +3.25%, YoY +23.08%\n- Annualized Wage Bill: $10,850.6B (2026-11-01), MoM +0.21%, YoY +3.77%\n- Profits/Wages Ratio: 0.414, QoQ +2.56%, YoY +18.65%\n- Unemployment: 4.0% (2026-11-01), MoM -2.44%\n- Capital Enablers (AI capex / HALO): 1M -1.11%, 3M -16.70%, 1Y -0.67% | 3M leaders: PWR (+6.8%), ANET (+0.5%), AVGO (-9.3%) | 3M laggards: NVDA (-39.3%), SMCI (-37.2%), VRT (-32.1%) | 1Y leaders: ANET (+51.5%), PWR (+43.6%), GEV (+26.5%)\n- Labor-Heavy (staffing / office / per-seat SaaS): 1M -4.30%, 3M -3.40%, 1Y +12.55% | 3M leaders: EPAM (+45.2%), INFY (+12.0%), CTSH (+7.9%) | 3M laggards: TEAM (-24.6%), MAN (-24.1%), KELYA (-22.1%) | 1Y leaders: MAN (+71.3%), KELYA (+54.2%), RHI (+52.8%)\n- [labor] A Central NY county led the state in wage growth in the second quarter. See which one (Syracuse.com) -> Reason: Wage or bargaining-power resilience supporting labor income share\n- [ai_capex] ERock to supply natural gas generators for 486MW bridge-to-grid project planned at Texas data center (Data Center Dynamics) -> Reason: Physical power & cooling bottleneck driving HALO infrastructure capex\n- [ai_capex] Nvidia CEO Jensen Huang denies intentional wrongdoing during three-hour Congressional grilling (Data Center Dynamics) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [ai_capex] Vocus-occupied data center in Sydney sold to Australian real estate investor (Data Center Dynamics) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [ai_capex] AirTrunk to invest $20bn adding 900MW of data center capacity in Japan (Data Center Dynamics) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [ai_capex] Korean game publisher behind PUBG and Subnautica targets AI data center development (Data Center Dynamics) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [ai_capex] Microsoft proposes data center campus in Aurora, Colorado (Data Center Dynamics) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [ai_capex] Spain's Supreme Court accepts SpainDC's appeals against nation's new 'Data Center Decree' (Data Center Dynamics) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [ai_capex] Sweden's grid operator pauses large load connection decisions as data center demand surges (Data Center Dynamics) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [labor] CMU professor tries to temper fears around mass AI layoffs (CBS News) -> Reason: Direct headcount reduction / AI substitution compressing labor share\n- [labor] ‘Harder to get through the front door’: AI may hurt entry-level jobs, researcher warns in Chattanooga (Chattanooga Times Free Press) -> Reason: Entry-level cognitive hiring compression as firms automate routine work\n- [labor] AI-related job cuts resurge in November (CFO Dive) -> Reason: Direct headcount reduction / AI substitution compressing labor share"
 }
