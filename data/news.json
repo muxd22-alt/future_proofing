@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:22:51Z",
+  "generated_at": "2026-12-06T15:25:31Z",
   "max_age_days": 7,
   "feeds": [
     {
@@ -23,7 +23,7 @@
       "category": "ai_capex",
       "url": "https://www.datacenterdynamics.com/en/rss/",
       "status": "ok",
-      "items_returned": 6,
+      "items_returned": 7,
       "entries_seen": 20
     },
     {
@@ -54,21 +54,40 @@
   "feed_failures": 0,
   "carried_over": false,
   "counts": {
-    "labor": 10,
-    "ai_capex": 13,
-    "macro": 1
+    "ai_capex": 16,
+    "labor": 8
   },
   "total": 24,
   "items": [
     {
-      "title": "Wage growth at lowest level since the height of the pandemic",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWnRkcEVNLXBscUkzRWxqVVdHUTJUV0VEcVFxdDBUMktnNVJOMjJjb0p0VTJra3dib25iX3FPU2I4dUQ5eElfZUR5WGZVeV9DZUN4UldPZjZaSzZnQThIMmxtMEtYVG84ZWIyRHVvUzFIaktUbmZVN2N2bFBDLTlIUnpvUzk2cnp5TklNNVVHWE1fNHRoMWs4UkJkWXBPUDg?oc=5",
-      "source": "The Washington Post",
-      "category": "labor",
-      "signal": "labor-positive",
-      "reason": "Wage or bargaining-power resilience supporting labor income share",
-      "published": "2026-12-05T05:45:00Z",
-      "summary": "Wage growth at lowest level since the height of the pandemic The Washington Post"
+      "title": "Why every CFO in the data center industry is suddenly worried about energy",
+      "link": "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
+      "published": "2026-12-06T11:00:36Z",
+      "summary": "An immense energy challenge"
+    },
+    {
+      "title": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGFtQ3F0Z01pV3ZtUFpzb0pjbVNiemd0LWNjeWZjLUVCYXQxbi10WUtsZG90c3pEcnhBdF8yQWoyMlN0MVlURGlrX1lKa0gzeDJlYlk0SUhVWjF5LTBaaVVjR2lIUVRtWFlVeDFEc0FXRkZfaDBJdm90emdLM1dielozT3NuWEV5U3h1ZDRaZU1HNjR6SXRQSFVib0JJU1JUcDhzQjBmV2VERFVFbkxsYV9fRUY4Y2tvSXFhZUh3ZDF4RmRKTWhDYUk1MFZhb2pwNFpONg?oc=5",
+      "source": "Yahoo Finance",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-05T16:27:54Z",
+      "summary": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day Yahoo Finance"
+    },
+    {
+      "title": "Jensen Huang has $120 billion net worth—but fellow Nvidia cofounder Curtis Priem sold out in 2006",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcTk0a0FpT25nenVfWlFPUmN0UGVVQ1p3REVCWnNPS0FWbndEdFZiUDN6eVZCSlo4emlQOE12Tk16MWtlUTBBQnA4eUtrbjdzYndSVzZlYzJSc3FUN1BHekhLMVd3WGtBVG83QVlzY2NGbkFqajZKYkhBOFF0b1RYLVVVS3RqbTFjZWtmeWpoVzRJMkU0UmxEME9rdEViZkNzWXBmUEd1Vi05Sl94YWtkNE9RbWM5S2FSdWVDUEU3clFLQWpqdXJvUlRTdy0?oc=5",
+      "source": "Fortune",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-05T14:26:00Z",
+      "summary": "Jensen Huang has $120 billion net worth—but fellow Nvidia cofounder Curtis Priem sold out in 2006 Fortune"
     },
     {
       "title": "Congressman Hamadeh Welcomes TSMC’s Historic Additional $100 Billion Investment in American Manufacturing",
@@ -81,14 +100,44 @@
       "summary": "Congressman Hamadeh Welcomes TSMC’s Historic Additional $100 Billion Investment in American Manufacturing Congressman Abe Hamadeh (.gov)"
     },
     {
-      "title": "Trump joins TSMC for groundbreaking of massive $265 billion Arizona expansion",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMFI0ZkJBak9Rb0ZaQjZyUUtfdHhGMzFSNF9OY0RCZUtwNzdTd2FsbUF1bGszZ2FiY3phMVNFdnd4YURxZTZEQWJCWjJ0Rnd6YXcxdWVHZDlBSGF4N2tHclRpNk1wVVpRQ1JXRmF2TldVNGt1a2MyenQzZnhKelFiU21aUDdmX2dpN1lUcnlkU1VpT0ZoNllfZmpid3g2SGhoVTFOeFRsdXdFZ3FXek1UV0J0SzZPUGhqQW9fRFBvd0Q1aFE0OHVpSm9TX0FjM3l2cF91dk9nd0NiNHFQMFIxcWdxSzNZZ2ZrNV9zNUxoakFSazgtWnRlckNaX0p6aVZzRTBzNTFLWQ?oc=5",
-      "source": "12News",
+      "title": "TSMC breaks ground on fifth Phoenix chip plant as Trump overstates investment by $100B",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40S3p4bEU0TWx0cFpDUU5hMEdVMUUxWGpVN3JUTW01REVLVUdpOTM2cTNkVnFTbzlyTHoxaGpZSzRQLXczcmlKaERlNTV4eF9PelQyYWRTYnZ1d3pmYy1XNGNET3J6aHp0V0hZYmVzb0t2YUplT1hDcVFB?oc=5",
+      "source": "KTAR News 92.3 FM",
       "category": "ai_capex",
       "signal": "capital-positive",
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-05T00:16:00Z",
-      "summary": "Trump joins TSMC for groundbreaking of massive $265 billion Arizona expansion 12News"
+      "published": "2026-12-04T21:59:12Z",
+      "summary": "TSMC breaks ground on fifth Phoenix chip plant as Trump overstates investment by $100B KTAR News 92.3 FM"
+    },
+    {
+      "title": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcGtKWm8tUXJoakE2cHl6cUZjN3YxZEFja0dhNElqcjMtd0lsRlZYOHVRS3ZWLVRLdGw1VHNuSnF1SlVJdHhxeVRNLS1LTHV5blpMUjU1S1ZNSnNqeVlXOW5MVll1bzRuS0hvdTR1SkJjR0l4RmRmZTZRcm8yaUhjMGVwN3k4ZGJ3NGZkc21mb3B6QlgtZGtvMVB2eEpuZFc5aFItSnlxbFJaZmhXYzlBT0pXONIBswFBVV95cUxPRmNWVUVRV1BVNlUwV1pxR29fYzJxZ3hhYm5oNWE5dGVaRVl5ei1xbWFOYjNVbjdaMUNKUUE0Y1BWS1c4NlBDbXNrRkZ2ZnJ0aTFuU0VwVXM0clhvd3BEMl9jTXAyeGhGZnIxQ0JMdE9KNV9sMjJWZ1dFRTZkUHJTWHczUHp4UHROcmQ0b0xqRENxSVBYZXJrWS0yRHh1czVEdzhPVzZoYXBiTjdxbldtN2dSZw?oc=5",
+      "source": "South China Morning Post",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-04T21:52:05Z",
+      "summary": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion South China Morning Post"
+    },
+    {
+      "title": "Goldman Sachs: 208,000 layoffs blamed on AI, 319,000 data-center construction jobs",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWnh4NGl0a3N3RWNqcVpmVHhCUm0xWmo5T2ZubFd6d2U4MzVGN2U1MnMzNXB3LTA5dUJtcVNFNVFYS2x1YUJ2Qmh4T3B5NEw4ZzllYXVqUVhDNC0zSDNpRmxBV0pXa21MWU5HT2w5R1FOWmNkbEFtZks4eFdVend1WV9KTGt0UlllYlNDcjhtZENsNU15ejExampHRHZobVdUbUxib1RB?oc=5",
+      "source": "Fortune",
+      "category": "labor",
+      "signal": "capital-positive",
+      "reason": "Direct headcount reduction / AI substitution compressing labor share",
+      "published": "2026-12-04T21:08:00Z",
+      "summary": "Goldman Sachs: 208,000 layoffs blamed on AI, 319,000 data-center construction jobs Fortune"
+    },
+    {
+      "title": "Wage growth at lowest level since the height of the pandemic",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWnRkcEVNLXBscUkzRWxqVVdHUTJUV0VEcVFxdDBUMktnNVJOMjJjb0p0VTJra3dib25iX3FPU2I4dUQ5eElfZUR5WGZVeV9DZUN4UldPZjZaSzZnQThIMmxtMEtYVG84ZWIyRHVvUzFIaktUbmZVN2N2bFBDLTlIUnpvUzk2cnp5TklNNVVHWE1fNHRoMWs4UkJkWXBPUDg?oc=5",
+      "source": "The Washington Post",
+      "category": "labor",
+      "signal": "labor-positive",
+      "reason": "Wage or bargaining-power resilience supporting labor income share",
+      "published": "2026-12-04T19:51:42Z",
+      "summary": "Wage growth at lowest level since the height of the pandemic The Washington Post"
     },
     {
       "title": "Watch Slow Wage Growth Driving Affordability Crisis, Economic Anxiety, Says Heather Boushey",
@@ -183,12 +232,12 @@
     {
       "title": "US payrolls fall amidst weak wage growth",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03MVJ2SXh6WXlTNk80OVdHaG9MNFpScWZ2RVlCTmJRS2xDREpFQkhZek94Z2hOV25tTDdVeWtuU1llVFNzZW15VmljaDVEaG9UT2IyWXlldmRzV0I4YnBKcXpZUjl5MG9DdVc2NlNTZS10b0QyamQxTm9INjg?oc=5",
-      "source": "ING Think",
+      "source": "ing think",
       "category": "labor",
       "signal": "labor-positive",
       "reason": "Wage or bargaining-power resilience supporting labor income share",
       "published": "2026-12-04T16:17:52Z",
-      "summary": "US payrolls fall amidst weak wage growth ING Think"
+      "summary": "US payrolls fall amidst weak wage growth ing think"
     },
     {
       "title": "U.S. hiring stalls as employers cut 6,000 jobs in November and wage growth was weak",
@@ -233,12 +282,12 @@
     {
       "title": "AI Chip Loan Worth $3.1 Billion Stalls Despite Nvidia Backstop",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdDVYbTJnTVQtaDVFRmNmX0c5blBQR2VxQlpYRGJISE94clhObUNtQWJtclNNNG1WQTg2NG1xejR6Qm9iTjlQUmVfcFNWRER5Zk02dG96UzVqYzV6ZDViejZCY2ZFbVAtcGJDcDV3eDltdEFDV0xRNmJBZzB2NGduSk9penB5aUlzMlU0dTFTSUIzN1dYb1hERG40UE9POFhhTU1CNU1mZTdkVUNQZWpBRGNn?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "category": "ai_capex",
       "signal": "capital-positive",
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-12-04T00:43:00Z",
-      "summary": "AI Chip Loan Worth $3.1 Billion Stalls Despite Nvidia Backstop Bloomberg.com"
+      "summary": "AI Chip Loan Worth $3.1 Billion Stalls Despite Nvidia Backstop Bloomberg"
     },
     {
       "title": "CMU professor tries to temper fears around mass AI layoffs",
@@ -249,56 +298,6 @@
       "reason": "Direct headcount reduction / AI substitution compressing labor share",
       "published": "2026-12-03T23:45:03Z",
       "summary": "CMU professor tries to temper fears around mass AI layoffs CBS News"
-    },
-    {
-      "title": "AI-related job cuts resurge in November",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFFhQUcyOVBqaVIxNHdrMHdlMmd2enlRZkQxZ24wNHhfbUY0V0NYYWpQcHMxQ3BqMGxWZ3ZvVlFlUVdpanZxS25mSFBKbnl4R2tGWmt1T2oxM0FzczVPQ2lfM0dBZWFHcGp1T2NnRlBxUUljQXRmbmhKNnlHTnhhVnREWjU5akt1?oc=5",
-      "source": "CFO Dive",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-03T21:39:41Z",
-      "summary": "AI-related job cuts resurge in November CFO Dive"
-    },
-    {
-      "title": "Under Governor Newsom, California’s job and wage growth is outpacing the nation",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1ZFZWNsdlN0eUtiNnU4TUhCMkJ0dHN0cEdJWUZITVkwdDVHSWg0RUNqbmdPdWFyYTEtVDVaU1VfcDNYRG4xSndxUzQ2TGNDRDFmckRXRGpOYW9VNUw5X3ZTT1R5Uk1abVlXN3pXdXpRb09sNWFMUjM5VUdGMGZKSUlYQmJwT1JOQ3NkazVDMUVfekQ0cFctSlFDaVdfbGRjMzFKWTBINHk2UDBZT1RXczZR?oc=5",
-      "source": "California State Portal | CA.gov",
-      "category": "labor",
-      "signal": "labor-positive",
-      "reason": "Wage or bargaining-power resilience supporting labor income share",
-      "published": "2026-12-03T20:50:49Z",
-      "summary": "Under Governor Newsom, California’s job and wage growth is outpacing the nation California State Portal | CA.gov"
-    },
-    {
-      "title": "As Corporate Profits Surge, a 'Crisis' for Workers",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeVZ4N0E0OWlzcXA2d24yYmJ1cXJBVEdYM1VIXzRTMUJ1cFBCUno1Vm1DalExcFVBM2oyODVhNldrTkRnYzVFNGt6ZWJrYnpUN1A0eEV0bGZvX3ZQWXptcGY5d05BcVl6Rmd2ZW5kanM3YmNOWlRtZDFFSzR3cF9OUGl2azc5cTNqUl9SN2ltQzB5UQ?oc=5",
-      "source": "Newser",
-      "category": "macro",
-      "signal": "capital-positive",
-      "reason": "Output & margin expansion decoupling from payroll growth",
-      "published": "2026-12-03T15:34:00Z",
-      "summary": "As Corporate Profits Surge, a 'Crisis' for Workers Newser"
-    },
-    {
-      "title": "November layoffs highest in years: Report",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM19fM2ZQOGJmcnpDaXl6ektQUXE0TEtwNlBIVlpndnVoYVV5VGlwTnJNX0JWMVBzSWRLWldUU0Rpb2tDUWZTYVl3YWR0NjB6VDhkdks5bEhzbVVZeEFVc1R1X3lzQTZ6eXFRLUxtdXFPaWRMRVAzbnd2Q0FzaFV5SnVZRHp2RGw2anEyZ0930gGTAUFVX3lxTE5yZ1gweS11VXhleHNXVFpzT0tPZ2tidGNoNzdpYmdJX2NXWkc4NGpaNGxxQi1ieE1mMWV5ZUZvMzVHenBtQXd2SlVKbEhuc0tJcFE3WDNuZkVkV0V1aW9Va2Q0ODY5cWFqcEFvYVh2cUtMckVnbXYtOWwzY3NaN0dESU1ZdGhubXMwMnh4b2JjS2ExYw?oc=5",
-      "source": "The Hill",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-03T14:48:00Z",
-      "summary": "November layoffs highest in years: Report The Hill"
-    },
-    {
-      "title": "Peak Growth in AI Capex May Be Behind Us | The Daily Spark",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ1dDMXBWYXd0TWU5M3NqUVk1ZUR2bHh2bGJVM3hsWldNWUVhdHM4VzdDWkl3NDVIYTI0YjdQZ0xhZ0dkWjVodkdzZWxiTzladGdub2VkNzZhT0FVZnpONUZGbDYzX0w1alN4YkRRYTZrbzNTakZlVl9ZRDloNGM3OUVGQTJNR0NQU3Z3OTFLOUlMQmVVSzhjdHNmbXVFY05ReWo4TjB3aDk?oc=5",
-      "source": "Apollo Global Management",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-03T13:11:51Z",
-      "summary": "Peak Growth in AI Capex May Be Behind Us | The Daily Spark Apollo Global Management"
     }
   ]
 }
