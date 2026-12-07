@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:25:31Z",
+  "generated_at": "2026-12-07T18:48:42Z",
   "max_age_days": 7,
   "feeds": [
     {
@@ -23,7 +23,7 @@
       "category": "ai_capex",
       "url": "https://www.datacenterdynamics.com/en/rss/",
       "status": "ok",
-      "items_returned": 7,
+      "items_returned": 10,
       "entries_seen": 20
     },
     {
@@ -60,14 +60,114 @@
   "total": 24,
   "items": [
     {
-      "title": "Why every CFO in the data center industry is suddenly worried about energy",
-      "link": "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/",
+      "title": "Building the intelligent data center",
+      "link": "https://www.datacenterdynamics.com/en/whitepapers/building-the-intelligent-data-center/",
       "source": "Data Center Dynamics",
       "category": "ai_capex",
       "signal": "capital-positive",
-      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
-      "published": "2026-12-06T11:00:36Z",
-      "summary": "An immense energy challenge"
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-07T17:19:55Z",
+      "summary": "This report examines how the value of intelligent operations is evolving and how operator priorities are shifting"
+    },
+    {
+      "title": "An introduction to 800VDC in the data center",
+      "link": "https://www.datacenterdynamics.com/en/analysis/800vdc-power-data-center/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-07T17:08:41Z",
+      "summary": "The industry is rushing to embrace high-power solutions, but standards, protection methods, and operating practices are still catching up"
+    },
+    {
+      "title": "Total data center integrity in the AI era",
+      "link": "https://www.datacenterdynamics.com/en/opinions/total-data-center-integrity-in-the-ai-era/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-07T17:01:02Z",
+      "summary": "An integrated management system for security, quality, and reliability"
+    },
+    {
+      "title": "NTT Data turns to debt and equity markets to fund data center projects",
+      "link": "https://www.datacenterdynamics.com/en/news/ntt-data-data-center-financing-debt-equity/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-07T16:52:54Z",
+      "summary": "Firm has previously relied on balance sheet to finance build-out"
+    },
+    {
+      "title": "Anthropic is recruiting data center community engagement managers across Australia, Canada, and the US",
+      "link": "https://www.datacenterdynamics.com/en/news/anthropic-is-recruiting-data-center-community-engagement-managers-across-australia-canada-and-the-us/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-07T16:45:12Z",
+      "summary": "Successful applicants would serve as an “on-the-ground presence” in the communities where Anthropic’s data centers are built and operated"
+    },
+    {
+      "title": "Koç to acquire majority stake in data center cooling company Güntner",
+      "link": "https://www.datacenterdynamics.com/en/news/ko%C3%A7-to-acquire-majority-stake-in-data-center-cooling-company-g%C3%BCntner/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-07T15:50:33Z",
+      "summary": "Company hopes water stress concerns will lead to more dry cooling system sales"
+    },
+    {
+      "title": "Nebius adds ex-Vantage duo to data center leadership team",
+      "link": "https://www.datacenterdynamics.com/en/news/nebius-adds-ex-vantage-duo-to-data-center-leadership-team/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-07T15:39:29Z",
+      "summary": "Will help lead neocloud's data center expansion"
+    },
+    {
+      "title": "Norwegian state administrator voids environmental permit for GreenScale's €2.4bn Tonstad data center",
+      "link": "https://www.datacenterdynamics.com/en/news/norwegian-state-administrator-voids-environmental-permit-for-greenscales-24bn-tonstad-data-center/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-07T15:15:28Z",
+      "summary": "Plans for 300MW data center now up in the air"
+    },
+    {
+      "title": "Oxbridge Re targets 30MW of US data center power capacity in 2027",
+      "link": "https://www.datacenterdynamics.com/en/news/oxbridge-re-targets-30mw-of-us-data-center-power-capacity-in-2027/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-07T14:57:53Z",
+      "summary": "Advancing three sites in North America"
+    },
+    {
+      "title": "Axelera AI and SiPearl co-develop first European-designed AI server",
+      "link": "https://www.datacenterdynamics.com/en/news/axelera-ai-and-sipearl-co-develop-first-european-designed-ai-server/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-07T14:57:49Z",
+      "summary": "Shipments to start this week"
+    },
+    {
+      "title": "AI layoffs surge in November as P&G targets thousands of roles",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM0RyWlBhdnRRUUdrQ25lcEFxWjR3aXQyUnNtZFJKbmJZNGcxd3RpNjBzaUIyTjZtVDRJdmVhNkpMZk1zNDdGQjcxRzJJQ1VKekQ5alltTmI1ZjdEMnNLaHNrS1kxRFJLWjkyWkZ5VDNaMzhzTFpxamhEZThYZ3FFd0dxNTh3UVFYTkMwbGZudw?oc=5",
+      "source": "HR Executive",
+      "category": "labor",
+      "signal": "capital-positive",
+      "reason": "Direct headcount reduction / AI substitution compressing labor share",
+      "published": "2026-12-07T12:33:31Z",
+      "summary": "AI layoffs surge in November as P&G targets thousands of roles HR Executive"
     },
     {
       "title": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day",
@@ -78,6 +178,16 @@
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-12-05T16:27:54Z",
       "summary": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day Yahoo Finance"
+    },
+    {
+      "title": "TSMC reiterates US$265 billion investment in US",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFTXRaaGdUemVVdENHZzhSV3BEMEdEVWYxZWVqbHlWQ1RkM0RKR3lZaUxvcElIM0IwdGJGdFdPbFNTNUxPOTdLYkNNSEhtZUYyaEdsZ013Z3E0SkRrUnZWU0s0eE1vMXdYN3drNU1TdWczMmhSUVVzQw?oc=5",
+      "source": "Taipei Times",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-05T16:00:00Z",
+      "summary": "TSMC reiterates US$265 billion investment in US Taipei Times"
     },
     {
       "title": "Jensen Huang has $120 billion net worth—but fellow Nvidia cofounder Curtis Priem sold out in 2006",
@@ -91,7 +201,7 @@
     },
     {
       "title": "Congressman Hamadeh Welcomes TSMC’s Historic Additional $100 Billion Investment in American Manufacturing",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YTnk2bWpQQ2pHVFFJZHhFU1NzbFFhZTRkQUxlc3MyN1hzb1E4czJEbWNFRl94V25GRzh2eTVjT0t2RG1DdEIzU0l6aGVhX192bktMQk9mLXk1bjFzcl8ybXNfUXpOWTNtUGtVOXZIcERJSGM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uZXNRMU9GOUR0Zko1M2xpd3d3aVk4aTlHelN5TG5rZnA2REtPNGU0ZVZubE9BN09EYlE4RVY2cEdRdVA4LVBGWDVVQXptWXFmLUdKbnk5Q3Z6ZTFOYTFSLUpMTTJBVWRSdFpRWWdVR0RkZHFj?oc=5",
       "source": "Congressman Abe Hamadeh (.gov)",
       "category": "ai_capex",
       "signal": "capital-positive",
@@ -150,56 +260,6 @@
       "summary": "Watch Slow Wage Growth Driving Affordability Crisis, Economic Anxiety, Says Heather Boushey Bloomberg.com"
     },
     {
-      "title": "Drax in discussions with hyperscalers for planned data center at 2.6GW Selby biomass power station in North Yorkshire",
-      "link": "https://www.datacenterdynamics.com/en/news/drax-in-discussions-with-hyperscalers-for-planned-data-center-at-26gw-selby-biomass-power-station-in-north-yorkshire-report/",
-      "source": "report",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-04T19:39:36Z",
-      "summary": "Data center expected to be operational in 2028"
-    },
-    {
-      "title": "ACS/BlackRock data center firm Coravel files to develop two more buildings at campus in Fort Worth, Texas",
-      "link": "https://www.datacenterdynamics.com/en/news/acsblackrock-data-center-firm-coravel-files-to-develop-two-more-buildings-at-campus-in-fort-worth-texas/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-04T19:37:25Z",
-      "summary": "Company planning five-building campus, leased to unnamed hyperscaler"
-    },
-    {
-      "title": "Fluidstack files for two data center buildings in Cameron County, Texas",
-      "link": "https://www.datacenterdynamics.com/en/news/fluidstack-files-for-two-data-center-buildings-in-cameron-county-texas/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-04T19:34:42Z",
-      "summary": "Project located in Harlingen"
-    },
-    {
-      "title": "Microsoft and Adani Group partner on data center in Dholera, India",
-      "link": "https://www.datacenterdynamics.com/en/news/microsoft-and-adani-group-partner-on-data-center-in-dholera-india/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-04T19:27:41Z",
-      "summary": "Details not yet shared"
-    },
-    {
-      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94bEE2RzZvX3FjaTZvT3FfVWN6dTNYaFdSTkpnWDhzc1dod1E1bW5ScWQ0S0dZQjFxenBIWlBpMjFkaFpyMzJOZ0lsSXp2UnRRb1NObTlfUGlzRW1UUHMxY194VmFCNFdMaVlJMFVUZl9ZSGpxaURDNlVKTG5QUdIBgwFBVV95cUxOeFV3dmNqckxoQXRDdGlaTnJkNXlQeUFuZzFHZEl5U254UzBqR3YyYURZMWZjdUx1VnRwUE9iSTk1ZWhOQ2pybmNOb3JtempJcjdKTkR3a2Rkb0t3LU1pb3FaNHBrVU56QldHWm1QXzVaQ09ZUzNiNjRGZTc0X2J6VVV1Zw?oc=5",
-      "source": "CNBC",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-04T19:08:07Z",
-      "summary": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech CNBC"
-    },
-    {
       "title": "The Economy Lost 6,000 Jobs in November, Wage Growth Edges Down to 3.0%",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVzVrYXhESGZXYkl0Nk5hUGMzMi02VVZsUmdENXJ0MTYzWGR6RGhmbTNDN3VKNXJacXVaTDg2dzV0YXliVEozYjU3SS1SUGsyX0hMNDNmcF8ycE5POS0wOE93aHRJVEtzT0NCOHh1ZHl3Q09haDF1eWxraGZhcXItVVhXeHAtYjc2S0tScGc3NC1YSVBZcUh6QjBablVxQUFG?oc=5",
       "source": "Center for Economic and Policy Research",
@@ -208,26 +268,6 @@
       "reason": "Wage or bargaining-power resilience supporting labor income share",
       "published": "2026-12-04T18:25:31Z",
       "summary": "The Economy Lost 6,000 Jobs in November, Wage Growth Edges Down to 3.0% Center for Economic and Policy Research"
-    },
-    {
-      "title": "Google acquires property for data center project in Rincon, Georgia",
-      "link": "https://www.datacenterdynamics.com/en/news/google-acquires-property-for-data-center-project-in-rincon-georgia/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-04T18:05:47Z",
-      "summary": "Joins other Google projects in Georgia"
-    },
-    {
-      "title": "AWS reduces data center development timeline to 12 months",
-      "link": "https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-04T17:20:36Z",
-      "summary": "Also claims to have eked out 750MW of capacity through optimization efforts"
     },
     {
       "title": "US payrolls fall amidst weak wage growth",
@@ -258,46 +298,6 @@
       "reason": "Wage or bargaining-power resilience supporting labor income share",
       "published": "2026-12-04T13:30:00Z",
       "summary": "A Central NY county led the state in wage growth in the second quarter. See which one Syracuse.com"
-    },
-    {
-      "title": "AI Capex Slowdown Risk: Is Your Portfolio Priced For It?",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWTdzcjJLN1p6ZGEwX3VPQnA3WUxnYjg4ZElsZXh5dURqSm5xaVZRMTd0SXFOTzk4YWFWOWFBc0dnTW1fM2t1NFQxYVBGWkhqUk9RV0l5eHhJWWNVU0R0eUFNY3VSSDlwbHdoajNSY1dvbTdjM1JUMmNrS1dwTGVSMEF4WXNleHR3a29qemRTT3hBblRCMkFwRGVNcFg5dnhYR1VEbXJn?oc=5",
-      "source": "Real Investment Advice",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-04T09:23:59Z",
-      "summary": "AI Capex Slowdown Risk: Is Your Portfolio Priced For It? Real Investment Advice"
-    },
-    {
-      "title": "TSMC’s $22.6 billion Brazos County proposal raises questions about water, power and roads",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS0wxWFJkd0xBUnlaTi1vUDVvSW9RZzdMR0ZBcC10RUo1TzFlTXQyWnVuUC1LQmswaXVBSGxtNWI4VnFwT2pRUXR4dWMxRGJXOFp6eHRmNDJoX0JnbVI1QXVBN1M3WFNHYk1NVFRNUVA0am5zeDljMUwwQUkxZ2lRUkxKVXdKZmxnY2V4dFM3UnQ2TUhKbUpBTGgxZ3h1SnVRa2FNYl9jRXNCTXlqbFVXLVBvNjDSAcgBQVVfeXFMTVNsWWw0anloUm9tREx1SlhhRXRZbGd1WjVqbXUwSVJNRlI0ZWtEOURTTjVFaWpETnQ1MzlKODA0Xzk1VXZCNS1FWU9IbldhbzhCRTNibWtoNTFTd1ZpUTNrWW9CR0hseFJrRFlfOThYXzZpWTFmM3lXSV85ZWpCaTVLaTB0UGlxWFN6RThnOUJzdUVsX1JKV2ZOSmx3XzFGWmdGNUJnR2lHbWhZdjZORjlFNW1kd2VsWjJmNFV4clRIRk1ITjZEZDE?oc=5",
-      "source": "KBTX News 3",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-04T05:16:00Z",
-      "summary": "TSMC’s $22.6 billion Brazos County proposal raises questions about water, power and roads KBTX News 3"
-    },
-    {
-      "title": "AI Chip Loan Worth $3.1 Billion Stalls Despite Nvidia Backstop",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdDVYbTJnTVQtaDVFRmNmX0c5blBQR2VxQlpYRGJISE94clhObUNtQWJtclNNNG1WQTg2NG1xejR6Qm9iTjlQUmVfcFNWRER5Zk02dG96UzVqYzV6ZDViejZCY2ZFbVAtcGJDcDV3eDltdEFDV0xRNmJBZzB2NGduSk9penB5aUlzMlU0dTFTSUIzN1dYb1hERG40UE9POFhhTU1CNU1mZTdkVUNQZWpBRGNn?oc=5",
-      "source": "Bloomberg",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-04T00:43:00Z",
-      "summary": "AI Chip Loan Worth $3.1 Billion Stalls Despite Nvidia Backstop Bloomberg"
-    },
-    {
-      "title": "CMU professor tries to temper fears around mass AI layoffs",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE91Z2l2M0l3eHNaNTk4QzdTb3dPRE5zWTJKV1hMVE1lN3VDVmtMVzh6ckxGTWJkTWlWRmpobDR1djY5aFFCcHhhSkxVSzdwcEpNUGVid3VVNlBJNTRYYmtjWEIwVkc0YmFuLU0zWlZid1RmZw?oc=5",
-      "source": "CBS News",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-03T23:45:03Z",
-      "summary": "CMU professor tries to temper fears around mass AI layoffs CBS News"
     }
   ]
 }
