@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:02:37Z",
+  "generated_at": "2026-12-12T21:48:49Z",
   "max_age_days": 7,
   "feeds": [
     {
@@ -48,28 +48,48 @@
       "url": "https://news.google.com/rss/search?q=(%22labor%20share%22%20OR%20%22wage%20growth%22%20OR%20%22corporate%20profits%22%20OR%20%22worker%20productivity%22%20OR%20%22nonfarm%20payrolls%22)%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "items_returned": 10,
-      "entries_seen": 70
+      "entries_seen": 63
     }
   ],
   "feed_failures": 0,
   "carried_over": false,
   "counts": {
-    "labor": 10,
-    "ai_capex": 11,
+    "ai_capex": 13,
+    "labor": 9,
     "macro": 1,
-    "fed": 2
+    "fed": 1
   },
   "total": 24,
   "items": [
     {
-      "title": "Tech layoffs 2026: Tracking the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUFZxWkdDTUxoMm42TlVvUnhvbWN2MUV4LUJXcEJJdU1pX0g5TFZnU3NvY21zVnF6Q0hCMTV2RXVXNEJhYm0ycHZGUmhHdmlDazNTeFJDU0xNUmo5SVpuVWtLbFRNV21CakpPY3Q3ZnZiWUhkeE1CTjN4MDRIVVVvQnBGdWRhVzZfcUZVb1BkZWYtc0l0QVUtR3NZcHh5dU1KWktqZkZYc3NrVGc1NUdWcmpOOVZnXzN0X1UzOWJSSkR1aENyZlN2MzlrcVZ2NE15clRDbVp4c1lsRFcxd2tTLUNxZllfZzN5NFNmWWE4TEdidmxqNVJiU3BR?oc=5",
-      "source": "Yahoo Tech",
-      "category": "labor",
+      "title": "“$1.6 Trillion in Hyperscaler Capex” in 2027, Up From About $1 Trillion, per Morgan Stanley’s Mike Gapen",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMzdCUFcyZnZBRlFnZS1yNE1sTmpIeGw4M0w2YTdFb0FuaXNKS0JDOWd1S3lVODNrVXhuSzFDbUxyb21FUmgyc3ZKUEo5dXZzcFZia1NENTBZalcxY3doM1FqUzBiRUVoSkVQVDRLcFVKYVhxc2dXT0l5U3d1aHZ0MEZKNW1lbE1CNnJfTW5GN1hFd2llYmdQX0FiNWg0aG05YVJCeER5NjhscjU5d2JoUFdMdjY3ZDM4VUxlVmVVanNYSUxERHVMUHhxaUVWc0VPOHc?oc=5",
+      "source": "TIKR.com",
+      "category": "ai_capex",
       "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-11T20:27:56Z",
-      "summary": "Tech layoffs 2026: Tracking the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others Yahoo Tech"
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-12T19:47:23Z",
+      "summary": "“$1.6 Trillion in Hyperscaler Capex” in 2027, Up From About $1 Trillion, per Morgan Stanley’s Mike Gapen TIKR.com"
+    },
+    {
+      "title": "Week in Politics: Government spending bill passes; Nvidia CEO testifies to House",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV3Rkc25vTjVDQWpfN3RfZ2Jnb0lLVzd3SUk5S2daVGlfamR4S1hsRHptajlmdHVRaU9PWjlFbXNMZHhOZkJ2eGlGc0NzcVN4VkZUTHZyMDdXVUczMEJrN09PbkQ5SGk0MDk5elhhY05qd2hfUU1TZGl4d3BEeHUzS3RaQ05fbEsxcVB2SmpzbjVSUU14aThHZ2poY2IxX2JlSG1HbVpsUFZJbVZwM2RQU1hNSVhGa0lSZkRrTG45UnM?oc=5",
+      "source": "NPR",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-12T12:40:31Z",
+      "summary": "Week in Politics: Government spending bill passes; Nvidia CEO testifies to House NPR"
+    },
+    {
+      "title": "Anthropic's Daniela Amodei took Nvidia's $10 billion—and is still fighting Jensen Huang over chips for China",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORENjQXRtS2dDNWdHT1Z3eW1DNHJpdUlSSXVGRzlaX2JCWjhTWmtTMU15SWd3aURwXzFPSjFVVmZOUU1aVW9GTDRaM1czRWRNTVJOZFc2bWlqdTdjSHdMZFVNU1JIWkdZNFlkdzBfWmF2WGhOOW9MT2lxR2RKbUp4ZXVXVDdMczlwVDlqMk5oSzZDZw?oc=5",
+      "source": "Fortune",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-12T10:17:00Z",
+      "summary": "Anthropic's Daniela Amodei took Nvidia's $10 billion—and is still fighting Jensen Huang over chips for China Fortune"
     },
     {
       "title": "Sea gets approval for 40MW data center in Singapore",
@@ -152,6 +172,16 @@
       "summary": "Vantage to continue to operate facility, AIIM eyes further data center investments in SA"
     },
     {
+      "title": "Tech layoffs 2026: Tracking the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUFZxWkdDTUxoMm42TlVvUnhvbWN2MUV4LUJXcEJJdU1pX0g5TFZnU3NvY21zVnF6Q0hCMTV2RXVXNEJhYm0ycHZGUmhHdmlDazNTeFJDU0xNUmo5SVpuVWtLbFRNV21CakpPY3Q3ZnZiWUhkeE1CTjN4MDRIVVVvQnBGdWRhVzZfcUZVb1BkZWYtc0l0QVUtR3NZcHh5dU1KWktqZkZYc3NrVGc1NUdWcmpOOVZnXzN0X1UzOWJSSkR1aENyZlN2MzlrcVZ2NE15clRDbVp4c1lsRFcxd2tTLUNxZllfZzN5NFNmWWE4TEdidmxqNVJiU3BR?oc=5",
+      "source": "Yahoo Tech",
+      "category": "labor",
+      "signal": "capital-positive",
+      "reason": "Direct headcount reduction / AI substitution compressing labor share",
+      "published": "2026-12-11T14:26:10Z",
+      "summary": "Tech layoffs 2026: Tracking the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others Yahoo Tech"
+    },
+    {
       "title": "AWS buys 150 acres for data center project in Aurora, Colorado",
       "link": "https://www.datacenterdynamics.com/en/news/aws-buys-150-acres-for-data-center-project-in-aurora-colorado/",
       "source": "Data Center Dynamics",
@@ -202,6 +232,16 @@
       "summary": "AI is hurting the U.S. economy by taking over thousands of entry-level jobs, new analysis finds CBS News"
     },
     {
+      "title": "Wells Fargo CEO signals more layoffs as bank pursues AI efficiency - Philadelphia Business Journal",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1uY1hvRU9DN3hCZFh0ZFktSHhBSHZ2TmMta2kxX21hMWhLc0JXSkVjTzE5T3hDX2hrZEhF?oc=5",
+      "source": "Howl.Link",
+      "category": "labor",
+      "signal": "capital-positive",
+      "reason": "Direct headcount reduction / AI substitution compressing labor share",
+      "published": "2026-12-10T20:33:00Z",
+      "summary": "Wells Fargo CEO signals more layoffs as bank pursues AI efficiency - Philadelphia Business Journal Howl.Link"
+    },
+    {
       "title": "US Real Wages Fall but Corporate Profits Hit New Records, BLS Data Show",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM1ZVb0tkZnNXNFRCOGExTFFtelNCUW9pZlFWMVMzeUtyQ2VNdDFxcFBKNGNzTFF3b1QybnEtSEdWVUhTRFZQcGhwN0VtOXBQQlZRd3FnMWhXY3QzczM5OEEwU3dmT3BJakhYUUpFajdkWFN0b2dEY3FkajREWmMwUkctZVJYdEN0bGF3V2JBOHdzSS1ObnB0MkRLRmYxSzQ?oc=5",
       "source": "Benzinga",
@@ -232,16 +272,6 @@
       "summary": "Real personal consumption expenditures (PCE) by state increased in 47 states and the District of Columbia in 2025, with the percent change ranging from 5.6 percent in Florida to –0.1 percent in Nebraska and Utah and rem…"
     },
     {
-      "title": "Data Center Capex Surged 95 Percent in 3Q 2026 as AI Infrastructure Investments Broadened, According to Dell'Oro Group",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMHozazdNcks5YW55V1h5LTFSMzNqUVlKLUFzbmk4WTBHYTNNb2NveHQxSERKT0dPdWRZYVpBWlFVUnozLXdyY2N0bHBsX0NvY3hxT3VqekRQTzI5Vjl2T2poRUZCRkQ4aVFObnF6bklKUnNzemUzVnFvT1VVcEtWdkNOLW5WT3lPTjY4amVMaTJYU0N5MEJZelY3N1pfQkRBUUt6ZnozazBZWC1NeklJZVZsTWhYM2lvQWdNOW5ZSWgxYlU0QVdTM1FDM3plcl84Mk9NLTdDVHQzWGlOVmMyN1VTQkJtS3hyeFpfVHE1T3gxbmZoUS1ySFl0a3JHMzg0VElBVVRuTHo?oc=5",
-      "source": "Morningstar",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-10T13:30:00Z",
-      "summary": "Data Center Capex Surged 95 Percent in 3Q 2026 as AI Infrastructure Investments Broadened, According to Dell'Oro Group Morningstar"
-    },
-    {
       "title": "How is AI impacting Utah jobs? New state data sheds light — and it doesn’t show mass layoffs",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRkNyQ0dxMi10cEZRenFvNGkyNXd0MlYwMnJsa2VHWnExSmZITWJVcTQ2WTBZdEN0YVNEZXJTQkJCR2VUQlZBVXNadERral9lZHUzX3Jqc3dfSERDU0hxRlNwY2VaM2NZY3pYdW96b0RpZWlVYzNDemhhSWRxeWgzZHVHTjUtaE81alNfUkt6Q1gybHVYWS02b19aLXhmMUlQVUVybm9fMzF1SjdaZ3UyRkplR1dFVXZwRWJVQVVTOUZmYl91ckxtcQ?oc=5",
       "source": "Utah News Dispatch",
@@ -270,36 +300,6 @@
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-12-10T09:05:19Z",
       "summary": "Big Tech’s 2026 AI Capex Reaches $725B After Earnings shattered.io"
-    },
-    {
-      "title": "Wells Fargo signals job cuts after Christmas as CEO touts AI efficiency",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMFFIcW1RUEZ5MlRnc2lKRlJLWEU3OXVtV1pRUi1vOVhBTERxM3JId1NkQnNZaXd3M2RYQmZUWXZNdV9PaGVUQ2xkQV9BdW5vUk9zLWYzSC1IeEVXcEtDT2JkY0pHaVZhc1ZHdE9TTUFsdkxpSFJRR1JRa3JJSGZYZU9VXzlQVWVXZ200azMtRQ?oc=5",
-      "source": "San Francisco Chronicle",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-10T00:26:17Z",
-      "summary": "Wells Fargo signals job cuts after Christmas as CEO touts AI efficiency San Francisco Chronicle"
-    },
-    {
-      "title": "Wells Fargo CEO plans more layoffs as he touts AI-driven efficiencies - San Francisco Business Times",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNHVxakROU0x3SnpWSlAzdEVKY3pHZ192M0pzUnFQd0xxMTNiWU1KUnBtbFZWOS0wUFpGX3phWWhRWWhLbFJJSm9sVmlCVHppMEtDLS1IdUlxc2JOUU1yUTJZOURrYmQtMzVmTU9oVmVtUVhobG5JWHA0RFhMV3hfQURFYmVEWEw4Qm15ckxXYTh2SDQ0X2kzbmdKM1ZiTEpUOEMxcUU0dDIwM1k?oc=5",
-      "source": "The Business Journals",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-09T22:27:00Z",
-      "summary": "Wells Fargo CEO plans more layoffs as he touts AI-driven efficiencies - San Francisco Business Times The Business Journals"
-    },
-    {
-      "title": "Federal Reserve issues FOMC statement",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "source": "Federal Reserve",
-      "category": "fed",
-      "signal": "neutral",
-      "reason": "Macro / cost-of-capital policy shift affecting capex vs. hiring",
-      "published": "2026-12-09T19:00:00Z",
-      "summary": "Federal Reserve issues FOMC statement"
     }
   ]
 }
