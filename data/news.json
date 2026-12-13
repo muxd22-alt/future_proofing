@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:48:49Z",
+  "generated_at": "2026-12-13T21:06:02Z",
   "max_age_days": 7,
   "feeds": [
     {
@@ -48,28 +48,28 @@
       "url": "https://news.google.com/rss/search?q=(%22labor%20share%22%20OR%20%22wage%20growth%22%20OR%20%22corporate%20profits%22%20OR%20%22worker%20productivity%22%20OR%20%22nonfarm%20payrolls%22)%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "items_returned": 10,
-      "entries_seen": 63
+      "entries_seen": 55
     }
   ],
   "feed_failures": 0,
   "carried_over": false,
   "counts": {
-    "ai_capex": 13,
-    "labor": 9,
-    "macro": 1,
-    "fed": 1
+    "ai_capex": 16,
+    "fed": 1,
+    "labor": 6,
+    "macro": 1
   },
   "total": 24,
   "items": [
     {
-      "title": "“$1.6 Trillion in Hyperscaler Capex” in 2027, Up From About $1 Trillion, per Morgan Stanley’s Mike Gapen",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMzdCUFcyZnZBRlFnZS1yNE1sTmpIeGw4M0w2YTdFb0FuaXNKS0JDOWd1S3lVODNrVXhuSzFDbUxyb21FUmgyc3ZKUEo5dXZzcFZia1NENTBZalcxY3doM1FqUzBiRUVoSkVQVDRLcFVKYVhxc2dXT0l5U3d1aHZ0MEZKNW1lbE1CNnJfTW5GN1hFd2llYmdQX0FiNWg0aG05YVJCeER5NjhscjU5d2JoUFdMdjY3ZDM4VUxlVmVVanNYSUxERHVMUHhxaUVWc0VPOHc?oc=5",
+      "title": "Investors Were Asked to “Suspend Our Collective Disbelief” on Hyperscaler Spending, per a Halftime Panelist. Now Microsoft Must Show Returns",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQd09YRVJjUDBRWE1SNDcwejFDWk4ycE9PNWdFZ1ZuOXM5UzFvX0V1TEdaVFhiS19tMDNSRVpzcjhZZ0hYNlRPWVAwUUx1N2ZjZEtNQzVLRDZQWnZJUU1PMWFDY25GMXVVcGxZTGtCZmFpaXFGQU9nMTNzUmh0TkZubXdtNFZjRWNVT08wWEVKN0lobFVYY25FRFJMR0RGc3VkMkswT3pzaldDY0F6NFpEa25YVzF3Ym9oRnFnc2g4WW1wajNlSFFUeWlmcnRRcnRKclFBWHdESm5wNUlXWGJwQUFFNTBPbzFOdGFjU0JNOTluVVVmYXlqTndja3Fld0dyeTc0UXhn?oc=5",
       "source": "TIKR.com",
       "category": "ai_capex",
       "signal": "capital-positive",
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-12-12T19:47:23Z",
-      "summary": "“$1.6 Trillion in Hyperscaler Capex” in 2027, Up From About $1 Trillion, per Morgan Stanley’s Mike Gapen TIKR.com"
+      "summary": "Investors Were Asked to “Suspend Our Collective Disbelief” on Hyperscaler Spending, per a Halftime Panelist. Now Microsoft Must Show Returns TIKR.com"
     },
     {
       "title": "Week in Politics: Government spending bill passes; Nvidia CEO testifies to House",
@@ -80,6 +80,16 @@
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-12-12T12:40:31Z",
       "summary": "Week in Politics: Government spending bill passes; Nvidia CEO testifies to House NPR"
+    },
+    {
+      "title": "Jensen Huang Says Nvidia's Vera Rubin Platform Will Generate $40 Billion in Revenue Per Gigawatt, Up From $25 Billion for Grace Blackwell. What That Means for Nvidia's Growth Runway.",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeW13UENWS0pLRHduSnNYNmFpOU1MS01GbXI3M0JYaHcybmhtY1RIbE5mRzhqRkNURGx0OV8tcXE3VTRMa0o5SDRWVVp4ck1BSzNqeTVjeUJTemlIQTMwMjcxbW5xcmhMRlJFRXhFV2VMc01YcTYyNHlidEhOdzdtR2Vpa0lFcldsY09zNG9vSThKeldveVlFeXB4ZHBnR2JaMEhRb3I3MnQtSHBBNHRNNnNDVUdSSXM2V3dkQTk5RQ?oc=5",
+      "source": "Nasdaq",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
+      "published": "2026-12-12T12:27:00Z",
+      "summary": "Jensen Huang Says Nvidia's Vera Rubin Platform Will Generate $40 Billion in Revenue Per Gigawatt, Up From $25 Billion for Grace Blackwell. What That Means for Nvidia's Growth Runway. Nasdaq"
     },
     {
       "title": "Anthropic's Daniela Amodei took Nvidia's $10 billion—and is still fighting Jensen Huang over chips for China",
@@ -100,6 +110,26 @@
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-12-11T17:23:37Z",
       "summary": "Will be located in Jurong Island Data Center Park"
+    },
+    {
+      "title": "Applied Digital (APLD) Lands $1 Billion AI Data Center Lease",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakphR2JGZjZqbDFMY3pNa05TVUJMU3pPWW9Dd2FvRFlQbHFwaTlpcWFfOGpvWlNzXzF3VlQxcS1mNENGVm1IVlZlTkFaNUZhcmdYc082TkR1MTlJLTZvU0lJMHJkVHJ6U0UyRVJ3Vmdmbk5sSXlnNzljVG00eTRUZ2gzbTR2T2FyMU9waUFHbjlDdUY1S2VZ?oc=5",
+      "source": "Yahoo Finance",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-11T17:17:16Z",
+      "summary": "Applied Digital (APLD) Lands $1 Billion AI Data Center Lease Yahoo Finance"
+    },
+    {
+      "title": "Are wages keeping up with inflation?",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVNUZVlsckVsS2hNbnZOMWh1cEpUU3BGQVFuRXpWNVd0TFpidVhlQmxMcHVTdFBramtNM1VoZHVWVzdHaERMQjczMnhucFlmUk9wc0IyQTJxNGl1amdwTEl5Z3lHRVdaVnBXN0hTMzhiMjFubVpQbUVFQjNIbGd0SV8ydk1Pd1U0Vm8wM2tGSFc?oc=5",
+      "source": "USAFacts",
+      "category": "fed",
+      "signal": "neutral",
+      "reason": "Macro / cost-of-capital policy shift affecting capex vs. hiring",
+      "published": "2026-12-11T16:58:31Z",
+      "summary": "Are wages keeping up with inflation? USAFacts"
     },
     {
       "title": "Data center project in Reșița, Romania, canceled",
@@ -182,6 +212,16 @@
       "summary": "Tech layoffs 2026: Tracking the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others Yahoo Tech"
     },
     {
+      "title": "Credit Is Signaling an AI Capex Slowdown | The Daily Spark",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcnJEdE53dUx1YmFMMnFkcTItb0k0OGNjQ1JCcWdEUmFVZ2Z0QV9NNWJTbThQcGFBNERXMkhYTUJUQ1JDSTF4bzFHRHJTbmdGYVd4TnVTeER5MGhsZGNmeTFWeEdiNXNFRERRdmEzR0pRWVZFdER0cmZodVkxUVlWdjhfWXFFT3l2bWprSjBVa2wwcWR4d1pwRTU4WDFUbGF2VEZBM0Fwb1Y?oc=5",
+      "source": "Apollo Global Management",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-11T13:46:30Z",
+      "summary": "Credit Is Signaling an AI Capex Slowdown | The Daily Spark Apollo Global Management"
+    },
+    {
       "title": "AWS buys 150 acres for data center project in Aurora, Colorado",
       "link": "https://www.datacenterdynamics.com/en/news/aws-buys-150-acres-for-data-center-project-in-aurora-colorado/",
       "source": "Data Center Dynamics",
@@ -212,13 +252,23 @@
       "summary": "AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds Infosecurity Magazine"
     },
     {
+      "title": "KY economic incentive board gives $1 billion sales tax break to Carroll County data center",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdUNPU2s5eDNLaVhIdDd6ZmVVWTllcElDSHM0cm0tdjdJTWRWaU9uenRtd3dkc25YUTk0QlhzdXZDOFZ4RXFUbWhBaHVidjBCVHkyaThNWmxqTWxLdDhod1hyR25MZzJ2N3lEU2VrVC1sZklGS2lTM1Iza25TTS12U3pMaEU4OEtRWDVwZ0pkQ1lYSDc2d2xpSzdtRkNYNXRKWEU0bmlETlNReXZyc2xrbkE1YkYwV2pqQmdDRW5naDlRVGxWTjlVRg?oc=5",
+      "source": "Kentucky Lantern",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-11T02:14:21Z",
+      "summary": "KY economic incentive board gives $1 billion sales tax break to Carroll County data center Kentucky Lantern"
+    },
+    {
       "title": "AI is reshaping the entry-level job landscape, poll finds",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaGxhQzhfZnRxTFdHdlFRbW1ZbXo2WnVIYlQ1bC10MDFCY085WHF4bU5rdndIbDMwb3U4bTZjLUFVWnhZaDFISG9QelJURTNxelc3dHc0UkJudG1wYVZrREFBY2RGRU5jUVZSNE1TdE5ySFMzc2FtS1doUERqOTFkcUpodi11UTk1SHo5Ti1uWVNLaXlZWUxaZU1UYzdNanM?oc=5",
       "source": "Higher Ed Dive",
       "category": "labor",
       "signal": "capital-positive",
       "reason": "Entry-level cognitive hiring compression as firms automate routine work",
-      "published": "2026-12-11T00:45:00Z",
+      "published": "2026-12-11T01:49:35Z",
       "summary": "AI is reshaping the entry-level job landscape, poll finds Higher Ed Dive"
     },
     {
@@ -250,56 +300,6 @@
       "reason": "Output & margin expansion decoupling from payroll growth",
       "published": "2026-12-10T18:55:36Z",
       "summary": "US Real Wages Fall but Corporate Profits Hit New Records, BLS Data Show Benzinga"
-    },
-    {
-      "title": "Cameron County Ranks No. 1 in Texas, No. 5 in U.S. for Wage Growth",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNnFvYWJrcWx6NEV2cEx5NzBOX2N1cjJUdkNJbnliSTVOQmZZd3JxVElBeUNlenQwYWhiWnJ4ak9BWEVVLTA0VG8xa3pjT2RUZVN6ZVRrbzRTUDItLUhNM3hmRXNSOWpSQ29rSTRESWFHbVgwMVAyNDB1amRYQUk3bTJLRDExUnpaQjZaZlJCcHpkaVVidm8wLXYwTQ?oc=5",
-      "source": "Texas Border Business",
-      "category": "labor",
-      "signal": "labor-positive",
-      "reason": "Wage or bargaining-power resilience supporting labor income share",
-      "published": "2026-12-10T14:26:55Z",
-      "summary": "Cameron County Ranks No. 1 in Texas, No. 5 in U.S. for Wage Growth Texas Border Business"
-    },
-    {
-      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
-      "link": "http://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
-      "source": "BEA Macro Releases",
-      "category": "fed",
-      "signal": "neutral",
-      "reason": "Macro / cost-of-capital policy shift affecting capex vs. hiring",
-      "published": "2026-12-10T13:30:00Z",
-      "summary": "Real personal consumption expenditures (PCE) by state increased in 47 states and the District of Columbia in 2025, with the percent change ranging from 5.6 percent in Florida to –0.1 percent in Nebraska and Utah and rem…"
-    },
-    {
-      "title": "How is AI impacting Utah jobs? New state data sheds light — and it doesn’t show mass layoffs",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRkNyQ0dxMi10cEZRenFvNGkyNXd0MlYwMnJsa2VHWnExSmZITWJVcTQ2WTBZdEN0YVNEZXJTQkJCR2VUQlZBVXNadERral9lZHUzX3Jqc3dfSERDU0hxRlNwY2VaM2NZY3pYdW96b0RpZWlVYzNDemhhSWRxeWgzZHVHTjUtaE81alNfUkt6Q1gybHVYWS02b19aLXhmMUlQVUVybm9fMzF1SjdaZ3UyRkplR1dFVXZwRWJVQVVTOUZmYl91ckxtcQ?oc=5",
-      "source": "Utah News Dispatch",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-10T12:11:08Z",
-      "summary": "How is AI impacting Utah jobs? New state data sheds light — and it doesn’t show mass layoffs Utah News Dispatch"
-    },
-    {
-      "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAycWFMVGRfZ25sSjF0Z080dldaRHJjTFh0QTZsVFE1dmlZZ3Jwblo5UWwyY0hrQUxSc21mMDluN3BYSlpKTUZfbldaV2ItTDhPek9CY2dkanY4Ml9DUkhvMVA4WE12WTJSaG5aM3pmajB3UER1UHfSAXtBVV95cUxNYU8tczQ3dnBaak5FODVJUkpaekRjWTlBZkFyT2lnT2RwdGtUMVpqV2JOaUtPaV9YNlUzT3BqaDd1Sm1Ra1Bpd0d0cWp1QkJ0ZXZhdjduT3pScHBQUVpfdmJfUVBFbjBpc0xTNnc0V3hNZ0otMFZUY2c4UWM?oc=5",
-      "source": "CNBC",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Entry-level cognitive hiring compression as firms automate routine work",
-      "published": "2026-12-10T12:00:01Z",
-      "summary": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says CNBC"
-    },
-    {
-      "title": "Big Tech’s 2026 AI Capex Reaches $725B After Earnings",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZEJfRS02LThMZ21MdWp3OWVyS3BzSmZFemR2QWtsWG00enJaNTdGbWY4X010WjVpVUFHWEt0TW9NcDhEcWpmNTZMUmZCcTI5ZW9KdkFWMkplY3pYOC1XWWNPUEZsSG12anRETEVxVFVNVGE3UXRJRkRTNnNlR0dmcmpDRzJpM3QyYkhNR3pOWEdFaU5XRjNteS1td2dTSXM?oc=5",
-      "source": "shattered.io",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-10T09:05:19Z",
-      "summary": "Big Tech’s 2026 AI Capex Reaches $725B After Earnings shattered.io"
     }
   ]
 }
