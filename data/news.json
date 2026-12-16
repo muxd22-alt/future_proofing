@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:02:58Z",
+  "generated_at": "2026-12-16T16:52:33Z",
   "max_age_days": 7,
   "feeds": [
     {
@@ -23,7 +23,7 @@
       "category": "ai_capex",
       "url": "https://www.datacenterdynamics.com/en/rss/",
       "status": "ok",
-      "items_returned": 7,
+      "items_returned": 6,
       "entries_seen": 20
     },
     {
@@ -48,18 +48,118 @@
       "url": "https://news.google.com/rss/search?q=(%22labor%20share%22%20OR%20%22wage%20growth%22%20OR%20%22corporate%20profits%22%20OR%20%22worker%20productivity%22%20OR%20%22nonfarm%20payrolls%22)%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "items_returned": 10,
-      "entries_seen": 89
+      "entries_seen": 99
     }
   ],
   "feed_failures": 0,
   "carried_over": false,
   "counts": {
-    "labor": 9,
-    "ai_capex": 14,
+    "ai_capex": 13,
+    "labor": 10,
     "macro": 1
   },
   "total": 24,
   "items": [
+    {
+      "title": "Nscale in talks with Google for possible equity investment",
+      "link": "https://www.datacenterdynamics.com/en/news/nscale-in-talks-with-google-for-possible-equity-investment-report/",
+      "source": "report",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-16T16:41:40Z",
+      "summary": "Also spoke with Broadcom"
+    },
+    {
+      "title": "UK's Norfolk and Norwich NHS Trust requests to keep data center on-site",
+      "link": "https://www.datacenterdynamics.com/en/news/uks-norfolk-and-norwich-nhs-trust-requests-to-keep-data-center-on-site/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-16T16:24:32Z",
+      "summary": "Norfolk and Norwich University Hospital NHS Foundation Trust wants to remain on-prem"
+    },
+    {
+      "title": "TSMC to invest $22.6bn in chip manufacturing hub in Brazos County, Texas",
+      "link": "https://www.datacenterdynamics.com/en/news/tsmc-to-invest-226bn-in-chip-manufacturing-hub-in-brazos-county-texas/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-16T16:23:44Z",
+      "summary": "Company filed application last month"
+    },
+    {
+      "title": "GPU power management start-up Neuralwatt raises $7m in seed funding",
+      "link": "https://www.datacenterdynamics.com/en/news/gpu-power-management-start-up-neuralwatt-raises-7m-in-seed-funding/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-16T13:47:50Z",
+      "summary": "Funding will support company's transition from pilot to full-stage deployment"
+    },
+    {
+      "title": "Microsoft recruiting for carbon-free energy director",
+      "link": "https://www.datacenterdynamics.com/en/news/microsoft-recruiting-for-carbon-free-energy-director/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
+      "published": "2026-12-16T12:19:18Z",
+      "summary": "Will sit within the hyperscalers' cloud operations & innovation team"
+    },
+    {
+      "title": "AWS signs agreement to establish 100MW of data center capacity in Singapore",
+      "link": "https://www.datacenterdynamics.com/en/news/aws-signs-agreement-to-establish-100mw-of-data-center-capacity-in-singapore/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-16T10:58:21Z",
+      "summary": "Agreement signed with Singapore Economic Development Board"
+    },
+    {
+      "title": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEw1Vmc1NUlEOElJR0JYa1ZHVmdLb3h1VUR1Uno1bUR6bVFmWTBQLVM1aHdmNXZic2hVcTZqUkcyUVlMRzFrNVVRUE9raU9kd2M2WGdyTXhKTkNUV1NRa2FSNmpYb2I2ckdBOVFqOUJJWlA5OGJXNE94Q3NHcHN4eEs3UmVuVHQyMWJRUUcyNV8yQVh2cjFJ?oc=5",
+      "source": "WSJ",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-16T10:42:00Z",
+      "summary": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus WSJ"
+    },
+    {
+      "title": "TSMC Picks Texas for New $22.6 Billion U.S. Chip Plant",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTI4QUVQZmZYUHc5YmdHbnpwVlc0VzlWM0FJMXpGMXlJUnVtb253ekEya21xbmZReWEtMFpBdlN1OXpHM2dXeEcwandSMDBrVUo4SEJrSjFjckJDTG1wLXRTRzc3aU5rcXgxWUdmdExBWENKTXRyV0xLV3dBUXd6bzZPbnV1VExJdC14Z0xRMWJXSk0?oc=5",
+      "source": "The Information",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-16T09:04:00Z",
+      "summary": "TSMC Picks Texas for New $22.6 Billion U.S. Chip Plant The Information"
+    },
+    {
+      "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
+      "source": "Reuters",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-16T03:32:02Z",
+      "summary": "TSMC picks Texas for new $22.6 billion chip campus, governor says Reuters"
+    },
+    {
+      "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5",
+      "source": "Bloomberg.com",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-16T01:42:00Z",
+      "summary": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas Bloomberg.com"
+    },
     {
       "title": "The Real AI Job Destroyer Isn’t Mass Layoffs, but a Silent Hiring Freeze",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91RFlHM3RjNXFPVmVBYm02Y24teFNpbVdwd1kzTFZvbUZFSmZJTXF5NW1WLWlTd0d4N25NeTRwOXNhSDAzNUFQT3NPLVpGUGs0RlFFWTNjZFlfM3VkWTdr?oc=5",
@@ -69,16 +169,6 @@
       "reason": "Direct headcount reduction / AI substitution compressing labor share",
       "published": "2026-12-16T00:00:00Z",
       "summary": "The Real AI Job Destroyer Isn’t Mass Layoffs, but a Silent Hiring Freeze WSJ"
-    },
-    {
-      "title": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNGlRcDc1aXNlVk93SVdWeGFJZkxpSmg1ZXBOYzgtN0VUTlZ1cEpmcTB0OUZvSXBpcGVXWkxiV1lVcGhMMWh1NEFyaXVyS2pac2JYZ3ZpVkprMHFHeW04dTI2TGY4TC1vOTFUZXpvWTk1YTRRM1cwX1pkTVpfclM5QlE3OW85a2UzTlhKdGs5TTFzOFlDMUMxc1NUQkk0RDhBQjhfVm1Va2YwbG1EWDdseVV4Y3hUZktfTmdlR3RIWmJNZ2Zib0g5Q2kyR0Y?oc=5",
-      "source": "Reuters",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-15T22:05:49Z",
-      "summary": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports Reuters"
     },
     {
       "title": "UK Employment Figures, December 2026: Wage Growth Cools",
@@ -101,16 +191,6 @@
       "summary": "Belarusian wage growth has stalled. What comes next? Belsat"
     },
     {
-      "title": "Visa to establish data center in France",
-      "link": "https://www.datacenterdynamics.com/en/news/visa-to-establish-data-center-in-france/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-15T16:42:39Z",
-      "summary": "Will be home to the payment card services' European data center"
-    },
-    {
       "title": "Data center capex jumps 95% in Q3 on strong AI infrastructure deployments",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVFJGY0FBNWVYWHF4WUhjbzZ0aEpMOF9sdXcyN1FVWlhCZzJmeWR5WlVJeFJBSUhQQU5iTURBR0ZZX3BabWVKVlByM215TzN1RWhIR3hiZm01LWxrOVVXMERCVjNOc1RYTlNNalk1M0tVSUFTTmh6RnlFZWVxeGlTZ3hQUGVDRUF1dDJqVWxZVTYzTjJiZFBvNkRQZXJYWU90Um84Q1hRVXRHdVF4S2lrQll0bFFkM0htX3hpOWpieFQ?oc=5",
       "source": "Lightwave Online",
@@ -121,74 +201,14 @@
       "summary": "Data center capex jumps 95% in Q3 on strong AI infrastructure deployments Lightwave Online"
     },
     {
-      "title": "Omantel partners with Brookfield’s Radiant for 150MW data center in Salalah",
-      "link": "https://www.datacenterdynamics.com/en/news/omantel-partners-with-brookfields-radiant-for-150mw-data-center-in-salalah/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-15T15:00:17Z",
-      "summary": "First 50MW phase due live 2028"
-    },
-    {
-      "title": "Glesys brings first 4MW live at Oulu data center, Finland",
-      "link": "https://www.datacenterdynamics.com/en/news/glesys-brings-first-4mw-live-at-oulu-data-center-finland/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-15T14:52:20Z",
-      "summary": "Company brings capacity online at former Nokia site"
-    },
-    {
-      "title": "Tokyo Tatemono joins CapitaLand on Osaka data center development",
-      "link": "https://www.datacenterdynamics.com/en/news/tokyo-tatemono-joins-capitaland-on-osaka-data-center-development/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-15T14:40:43Z",
-      "summary": "50MW project due live in 2029"
-    },
-    {
-      "title": "CoreWeave secures further $4.3 billion credit facility for GPU purchases",
-      "link": "https://www.datacenterdynamics.com/en/news/coreweave-secures-further-43-billion-credit-facility-for-gpu-purchases/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-15T14:20:37Z",
-      "summary": "Adds to more than $14 billion already secured this year"
-    },
-    {
-      "title": "Taiwanese plastics company Formosa partners with Fubon for 80MW data center",
-      "link": "https://www.datacenterdynamics.com/en/news/taiwanese-plastics-company-formosa-partners-with-fubon-for-80mw-data-center/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-15T14:00:56Z",
-      "summary": "Capacity to be deployed at Yilan plant"
-    },
-    {
-      "title": "State Data Center Electricity Taxes Could Circuit $13.6 Billion Back to Communities - Institute on Taxation and Economic Policy",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xcUI4SG02SFdlcHZaOWdXNnVZR0tjU0ZNX0JWR1ZwWU5SQjZ4MDdMdC1Pd3Z4Wi0wR0hEOEsxTVpERWdVMk55OTJRZG96Yms2M3BrN21NVTBJSFJ4SlI3NQ?oc=5",
-      "source": "Hyperscaler & AI Capex",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-15T13:48:55Z",
-      "summary": "State Data Center Electricity Taxes Could Circuit $13.6 Billion Back to Communities Institute on Taxation and Economic Policy"
-    },
-    {
-      "title": "Nscale and Ionic Digital briefly explored merger",
-      "link": "https://www.datacenterdynamics.com/en/news/nscale-and-ionic-digital-briefly-explored-merger/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-15T12:44:46Z",
-      "summary": "Could have been a quick route to public markets for data center firm"
+      "title": "UK Pound Faces Test as Slowing Wage Growth Complicates BOE Rate Outlook",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUU1CcmtXOUdUaHdxQkNsc0VNdnc2Z2tnUV9jMlltQ3BUNjh5Y3ZqR0VzSldYOFphY1VLV25yNnpHZWVsRmZxand1U0Z1a3VQRThfMXFESmNZX0Vka1RqS1FDeG8wcnRtdEJkVjRFUjlWbnpWTkowYkJNckp0SUZmSTlRLVlBZnRmVHVFV2VTWVJJM1l1Q2ZuTVAxWUM0WFcyenNzOHNydmxBZXhxdVJhV19xMmNPR0o4UjJhQS0td1ZKU0U?oc=5",
+      "source": "Bloomberg.com",
+      "category": "labor",
+      "signal": "labor-positive",
+      "reason": "Wage or bargaining-power resilience supporting labor income share",
+      "published": "2026-12-15T07:44:00Z",
+      "summary": "UK Pound Faces Test as Slowing Wage Growth Complicates BOE Rate Outlook Bloomberg.com"
     },
     {
       "title": "UK wage growth grinds to halt and unemployment rises",
@@ -261,16 +281,6 @@
       "summary": "Tech layoffs 2026 and the AI job market: the year in review Revelio Labs"
     },
     {
-      "title": "Investors Were Asked to “Suspend Our Collective Disbelief” on Hyperscaler Spending, per a Halftime Panelist. Now Microsoft Must Show Returns",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQd09YRVJjUDBRWE1SNDcwejFDWk4ycE9PNWdFZ1ZuOXM5UzFvX0V1TEdaVFhiS19tMDNSRVpzcjhZZ0hYNlRPWVAwUUx1N2ZjZEtNQzVLRDZQWnZJUU1PMWFDY25GMXVVcGxZTGtCZmFpaXFGQU9nMTNzUmh0TkZubXdtNFZjRWNVT08wWEVKN0lobFVYY25FRFJMR0RGc3VkMkswT3pzaldDY0F6NFpEa25YVzF3Ym9oRnFnc2g4WW1wajNlSFFUeWlmcnRRcnRKclFBWHdESm5wNUlXWGJwQUFFNTBPbzFOdGFjU0JNOTluVVVmYXlqTndja3Fld0dyeTc0UXhn?oc=5",
-      "source": "TIKR.com",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-12T19:47:23Z",
-      "summary": "Investors Were Asked to “Suspend Our Collective Disbelief” on Hyperscaler Spending, per a Halftime Panelist. Now Microsoft Must Show Returns TIKR.com"
-    },
-    {
       "title": "AI Layoff-Reporting Law Goes Into Effect in California Jan. 1",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzVNNU5ZbjE2bDRoM3ZIVkNhUUswR0oxTjJLZk9VdkhpWHgwSURlYUNLd3IwU3FfSXhuNjh2Yk9VS01yVFpBVFFGOXpjOGJOdTBWbVBHMG1DbEpCb1lHLUc0Njd5ZjBLekRpMmRvblBYV0hZZGU0aERQdDlxMlpyU0hjcTdTajRCTU1OMVJ4ZFFCTHY0RjhHOWhqbEVWaVdrQnpGbFNDMlhGXzg?oc=5",
       "source": "Gizmodo",
@@ -289,16 +299,6 @@
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-12-12T12:40:31Z",
       "summary": "Week in Politics: Government spending bill passes; Nvidia CEO testifies to House NPR"
-    },
-    {
-      "title": "Jensen Huang Says Nvidia's Vera Rubin Platform Will Generate $40 Billion in Revenue Per Gigawatt, Up From $25 Billion for Grace Blackwell. What That Means for Nvidia's Growth Runway.",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeW13UENWS0pLRHduSnNYNmFpOU1MS01GbXI3M0JYaHcybmhtY1RIbE5mRzhqRkNURGx0OV8tcXE3VTRMa0o5SDRWVVp4ck1BSzNqeTVjeUJTemlIQTMwMjcxbW5xcmhMRlJFRXhFV2VMc01YcTYyNHlidEhOdzdtR2Vpa0lFcldsY09zNG9vSThKeldveVlFeXB4ZHBnR2JaMEhRb3I3MnQtSHBBNHRNNnNDVUdSSXM2V3dkQTk5RQ?oc=5",
-      "source": "Nasdaq",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
-      "published": "2026-12-12T12:27:00Z",
-      "summary": "Jensen Huang Says Nvidia's Vera Rubin Platform Will Generate $40 Billion in Revenue Per Gigawatt, Up From $25 Billion for Grace Blackwell. What That Means for Nvidia's Growth Runway. Nasdaq"
     }
   ]
 }
