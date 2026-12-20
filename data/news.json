@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:40:59Z",
+  "generated_at": "2026-12-20T11:49:10Z",
   "max_age_days": 7,
   "feeds": [
     {
@@ -38,9 +38,8 @@
       "name": "AI Automation & Layoffs",
       "category": "labor",
       "url": "https://news.google.com/rss/search?q=(AI%20OR%20automation)%20(layoffs%20OR%20%22job%20cuts%22%20OR%20headcount%20OR%20%22hiring%20freeze%22%20OR%20%22entry-level%22%20OR%20workforce)%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "items_returned": 10,
-      "entries_seen": 100
+      "status": "error",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(AI%20OR%20automation)%20(layoffs%20OR%20%22job%20cuts%22%20OR%20headcount%20OR%20%22hiring%20freeze%22%20OR%20%22entr"
     },
     {
       "name": "Wages, Productivity & Labor Share",
@@ -48,27 +47,27 @@
       "url": "https://news.google.com/rss/search?q=(%22labor%20share%22%20OR%20%22wage%20growth%22%20OR%20%22corporate%20profits%22%20OR%20%22worker%20productivity%22%20OR%20%22nonfarm%20payrolls%22)%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "items_returned": 10,
-      "entries_seen": 94
+      "entries_seen": 84
     }
   ],
-  "feed_failures": 0,
+  "feed_failures": 1,
   "carried_over": false,
   "counts": {
-    "labor": 5,
-    "ai_capex": 17,
+    "labor": 3,
+    "ai_capex": 19,
     "macro": 2
   },
   "total": 24,
   "items": [
     {
-      "title": "Tech layoffs 2026: Tracking all the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVXNQT0NlVHdybUxuTURyN1puQ1NCRklrdjVfVzFZQVhNbnZaVDdGdllfZVc3N1Q1bmRuYlN6REw1ZG9ad0FnUlJQakNwQkd4Vm81RW9VdTlkODZEUFc2Yk4yRWYwQ3RsLXJxd19wZTVNdjRtMWFOR2NBYWR1Y1haclRXOWpzQWpOYXF4YXkwd1hZaXhucWdkOFRXM25XX2lLT0hUN1JsOVN0YkZHaGZBeFFiemFMemdKVTZoWl8zT21ScUJ0WV9yd01qdjFtNDBBc0ZCSFBEMFA5UjRESWFnR3Ntc1Jtbkl1cXdlNFl0TzR3dndSLXlJZWlndmtxcVU?oc=5",
-      "source": "Yahoo Tech",
+      "title": "Waiting for wage growth",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pWTBZWmU1dklCV2l2dGFjMldkN2JGWkp0Z3lLUGJteVdENlV6R3F4T21wc2tSZmZQM2VxenN4VlprdXB5S19OTzlQNDNkeDlkaUhpYk5CUWxtR3EyZUVrM3FhTWoxeDZhUVowR1o1M2NIVHNSRk9kVUpDRQ?oc=5",
+      "source": "Equitable Growth",
       "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-19T01:11:15Z",
-      "summary": "Tech layoffs 2026: Tracking all the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others Yahoo Tech"
+      "signal": "labor-positive",
+      "reason": "Wage or bargaining-power resilience supporting labor income share",
+      "published": "2026-12-19T16:30:04Z",
+      "summary": "Waiting for wage growth Equitable Growth"
     },
     {
       "title": "Indonesia's MettaDC partners with local real estate firm for two data center projects",
@@ -181,6 +180,16 @@
       "summary": "AI companies cut stock buybacks as data center spending hits a record Quartz"
     },
     {
+      "title": "Real wage growth has been slow for much of the past 50 years",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUktzNlNCaGtaOGdfX3VEc1JfeVFhTUU5T0MxdW9RZXhqZXAtQ1FETmlxaHNkVFo3RTJkNnpBWmVvODI0VlJuV1d6cGxfcl9BSm84OGVpRnlpaVJCRXllWmtxbVg5Rm1ORE5GNmR0Smp5NDdZS08wc0Y0MUo1VFY1OHpPeGJJWkROT2NsRWo3SXBpYmlVejFhWkhPR214OXZnQzAwM1I5TkphYmRnVmVXMFEwWDRkS1U?oc=5",
+      "source": "Equitable Growth",
+      "category": "labor",
+      "signal": "labor-positive",
+      "reason": "Wage or bargaining-power resilience supporting labor income share",
+      "published": "2026-12-18T10:55:54Z",
+      "summary": "Real wage growth has been slow for much of the past 50 years Equitable Growth"
+    },
+    {
       "title": "Bryan Business Council backs proposed $22.6 billion TSMC chip factory in Brazos County",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnhvTHY4Q09SY2tSdWg2LTNaNnFxR3VtUmswTkF4THJGSU9SVFctYmtnaVdseGdkaTFabkxMUlFUcU5fZGYzd051MVBIeFF0U0NDbVJUcVhIVkdoc1VkLUp0MzAzbURLTm1Mb0FoWHNVTThwSVd6S0JpSFh4QTNFZnVVRklMa1lEbEI1TXM3bGdZSERLTk16cHpfRi15RWppZ2Q2eVduRE1scE9hdjNjZ0poaFTSAcgBQVVfeXFMTlhfVC1wUzladUp3aXJ3UUNudHg5NTVEVGkwVnZlTklYUFlBVjN4Yl85cWdOQ3owallKcUl2UzYyQnhNWVpGeURRSVRQZUxEcXNZSXBEZG5aVUM1emJ1cFhubEs0N3BrUkJTeVBRR3RBUUM0NEl4c1dNcW00emxFQ2d1cEVsMkxtbGJvUWZkSUk3X3drZG91MDBuODhzRlFScHNPc3ZzY0hBUGdHQ0FhMmd4cWl1YzJHVGpOeEpvc2x2ZWFtN0lEY1Y?oc=5",
       "source": "KBTX News 3",
@@ -189,16 +198,6 @@
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-12-18T03:21:00Z",
       "summary": "Bryan Business Council backs proposed $22.6 billion TSMC chip factory in Brazos County KBTX News 3"
-    },
-    {
-      "title": "ConnectWise CEO Manny Rivelo On Agentic AI, Layoffs And Lessons From The Security Breach",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNHFGTlZPdmV4SHdLRVBNY0poSW05WHpHOU5PQ0NyQS1DRmMyS2FRVEd2S3JtQ21yNWpOTlo1ZlhhUVdfc09uMDJYekxoQ0V3VmQzeHRHa0ZqV0NEY0NsSDFBUEhSY3lDdjBvdU1XYWVtUzdWdjUxNnRfN3ZqVFFxMXN4RFRyMnpGR19NczZvRnc1cDV3Ulk1bUR5ME5Lbk5GdDcxamowbWFDeXcyMllOY2xmRnd3VlNTVXlvTm1qTVBHMW5nRGZ5eXZn?oc=5",
-      "source": "CRN",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-17T21:40:00Z",
-      "summary": "ConnectWise CEO Manny Rivelo On Agentic AI, Layoffs And Lessons From The Security Breach CRN"
     },
     {
       "title": "Inflation is pumping up asset prices and corporate profits",
@@ -229,16 +228,6 @@
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-12-17T16:16:30Z",
       "summary": "After the Year of Billion-Dollar Subsidy Costs, 2027 Could Be the Year States End Data Center Giveaways Good Jobs First"
-    },
-    {
-      "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXJQZ2VaTk5rVmY4VGNnZl9FdWsxb0NQcWI1NXIyTjNFOGNkbkYydEFheDhIMEYzdTlmQzJOV2FNcTNqM3BTeDVCTUhWVVR2aElSeG1jQzI2b05QNWUyVmpLSWhabTJONWFWcWp1Z3R1R2lWMW1iVkRGSmdLYVljbnRrVDIwQQ?oc=5",
-      "source": "NPR",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-17T10:00:00Z",
-      "summary": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI? NPR"
     },
     {
       "title": "Anthropic in talks to buy $17 billion in Nvidia chips",
@@ -291,14 +280,24 @@
       "summary": "The U.S. current-account deficit resulting from international economic transactions widened by $101.5 billion, or 39.0 percent, to $361.4 billion in the third quarter of 2026, according to statistics released today by t…"
     },
     {
-      "title": "As AI takes entry-level SOC work, who trains future senior analysts?",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTlJxT0E3VjNwYnpnZGI5WmNsdDJQWTltNkhXVENvZTMyZmIzWFVTb0REWHlJcXZidzNGdldrMmNIWXZhVUdxdlFUVXV3Ul91RVhGUU5Ed3IxVjVtalo4ZDBnUXNEVDMzZS1aaHJoSTF1MEFnU29wRkx1QkZjMjVOeUFiZUlzU2NyanpXaXZnMXdoMDlKVm9mMjJMVHBUVjdGOUhjaWtWWm1MZw?oc=5",
-      "source": "TechTarget",
-      "category": "labor",
+      "title": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEw1Vmc1NUlEOElJR0JYa1ZHVmdLb3h1VUR1Uno1bUR6bVFmWTBQLVM1aHdmNXZic2hVcTZqUkcyUVlMRzFrNVVRUE9raU9kd2M2WGdyTXhKTkNUV1NRa2FSNmpYb2I2ckdBOVFqOUJJWlA5OGJXNE94Q3NHcHN4eEs3UmVuVHQyMWJRUUcyNV8yQVh2cjFJ?oc=5",
+      "source": "WSJ",
+      "category": "ai_capex",
       "signal": "capital-positive",
-      "reason": "Entry-level cognitive hiring compression as firms automate routine work",
-      "published": "2026-12-16T13:40:46Z",
-      "summary": "As AI takes entry-level SOC work, who trains future senior analysts? TechTarget"
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-16T10:42:00Z",
+      "summary": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus WSJ"
+    },
+    {
+      "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5",
+      "source": "Bloomberg.com",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-16T01:42:00Z",
+      "summary": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas Bloomberg.com"
     }
   ]
 }
