@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:49:10Z",
+  "generated_at": "2026-12-21T14:37:19Z",
   "max_age_days": 7,
   "feeds": [
     {
@@ -23,7 +23,7 @@
       "category": "ai_capex",
       "url": "https://www.datacenterdynamics.com/en/rss/",
       "status": "ok",
-      "items_returned": 10,
+      "items_returned": 8,
       "entries_seen": 20
     },
     {
@@ -38,8 +38,9 @@
       "name": "AI Automation & Layoffs",
       "category": "labor",
       "url": "https://news.google.com/rss/search?q=(AI%20OR%20automation)%20(layoffs%20OR%20%22job%20cuts%22%20OR%20headcount%20OR%20%22hiring%20freeze%22%20OR%20%22entry-level%22%20OR%20workforce)%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "error",
-      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(AI%20OR%20automation)%20(layoffs%20OR%20%22job%20cuts%22%20OR%20headcount%20OR%20%22hiring%20freeze%22%20OR%20%22entr"
+      "status": "ok",
+      "items_returned": 10,
+      "entries_seen": 100
     },
     {
       "name": "Wages, Productivity & Labor Share",
@@ -47,18 +48,128 @@
       "url": "https://news.google.com/rss/search?q=(%22labor%20share%22%20OR%20%22wage%20growth%22%20OR%20%22corporate%20profits%22%20OR%20%22worker%20productivity%22%20OR%20%22nonfarm%20payrolls%22)%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "items_returned": 10,
-      "entries_seen": 84
+      "entries_seen": 91
     }
   ],
-  "feed_failures": 1,
+  "feed_failures": 0,
   "carried_over": false,
   "counts": {
-    "labor": 3,
-    "ai_capex": 19,
+    "ai_capex": 13,
+    "labor": 9,
     "macro": 2
   },
   "total": 24,
   "items": [
+    {
+      "title": "DCD Magazine #63",
+      "link": "https://www.datacenterdynamics.com/en/magazines/dcd-magazine-63-the-virginia-demand-dilemma/",
+      "source": "The Virginia demand dilemma",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-21T14:01:16Z",
+      "summary": "The biggest data center stories"
+    },
+    {
+      "title": "EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZlpidzhSSm5NX2FEbWJRd3NCNUNPRUFWZG1QWUpqb25Zb1E4RlRIOU1mOW5KZ1BSOHJXeTBFNjlseFZEYUZOYTRnWUgtd2steUE2V3dNb2xTSFdBdXo3ZEJoQkF3UUN1Q3Nhb1dFY2tRRUxzMmdob0tySHJsM2I2N25vcG5yRURsOUpfQWlsVV84dnl1ZC1oclZ0eXdoODNHZmZB?oc=5",
+      "source": "WSJ",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-21T13:36:00Z",
+      "summary": "EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal WSJ"
+    },
+    {
+      "title": "Aggreko launches UPS rental fleet for North American data center customers",
+      "link": "https://www.datacenterdynamics.com/en/news/aggreko-launches-ups-rental-fleet-for-north-american-data-center-customers/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-21T12:35:27Z",
+      "summary": "Offering units in six different capacities"
+    },
+    {
+      "title": "Dallas County wage growth is outpacing Texas. Does your pay stack up?",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdE5xU2p5RVp4eE9VU21vZ19qZE9LVEVISGgzRC1wenlSU2pSdTk2aEtzclFaN0luN0lLNjRwYjFsQzEyeV9zTTJVQ3J2OU5qUUdaTEhBTTZOeE94ZVBVUmZlOWtxb25mNERQQkx4YTZ5MS1UYkNpQ2IxT2RfQVB4dGx0UkJHdThfMDZqemdJbDRmTnRFTmwzSDJoQjhNdFRROWxPaw?oc=5",
+      "source": "Dallas News",
+      "category": "labor",
+      "signal": "labor-positive",
+      "reason": "Wage or bargaining-power resilience supporting labor income share",
+      "published": "2026-12-21T11:42:27Z",
+      "summary": "Dallas County wage growth is outpacing Texas. Does your pay stack up? Dallas News"
+    },
+    {
+      "title": "The Mighty Dollar Will Dent Corporate Profits",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY3I3TmFfVFZHOWlqeHk0Si01QUlpTFM4c01oc0JCTlZheEI3TlRRRDlWMXltQ18wUTdYTUc4dG9SVDM1Z3doLXpFVU1nQmNUNGp4RE8ta0l1SDRwZExNZERHQWluZTNUbDd5a0Z3R05oQzVSNTgwb0ROWlNTRE5hQTBEUUhoVUFZU1lTaXhlWUFTZ0k?oc=5",
+      "source": "WSJ",
+      "category": "macro",
+      "signal": "capital-positive",
+      "reason": "Output & margin expansion decoupling from payroll growth",
+      "published": "2026-12-21T11:41:00Z",
+      "summary": "The Mighty Dollar Will Dent Corporate Profits WSJ"
+    },
+    {
+      "title": "Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania",
+      "link": "https://www.datacenterdynamics.com/en/news/amazon-partners-with-vistra-and-x-energy-on-960mw-smr-project-at-beaver-valley-nuclear-plant-in-pennsylvania/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
+      "published": "2026-12-21T10:00:00Z",
+      "summary": "Signs 1.872GW PPA with Vistra for entire capacity of existing Beaver Valley nuclear plant"
+    },
+    {
+      "title": "Granite deploys containerized data center in Copenhagen, Denmark",
+      "link": "https://www.datacenterdynamics.com/en/news/granite-deploys-containerized-data-center-in-copenhagen-denmark/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-21T09:37:25Z",
+      "summary": "Company's first container deployment"
+    },
+    {
+      "title": "Japan PM urges firms to maintain strong wage growth, outpace inflation",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV21jUkFvbzVSTTJmSEJWc2V6WHZyZXlGZDc2SC05am41WFZQYV9vT3A5eHN3Z1czUE5mT0xOekw4YjFPVlZhdV9sSk1HcEIxdFk4bUNzNWY1eWg5eUg0ZVhGR1F5UV9wZWI2R21VOW9aa2h5bDBucERNbEtpNjFzd0NjRjhnQ1NjbF9MdC13aWJzV2lTT3pSNUc5MTAwaUVHdi1GdDhHZVZLOTFTU1BBdVNvcXBzZjhPTVhoNTJ2dHZmbWs?oc=5",
+      "source": "Reuters",
+      "category": "labor",
+      "signal": "labor-positive",
+      "reason": "Wage or bargaining-power resilience supporting labor income share",
+      "published": "2026-12-21T09:35:43Z",
+      "summary": "Japan PM urges firms to maintain strong wage growth, outpace inflation Reuters"
+    },
+    {
+      "title": "Nvidia stock faces an $80 billion question",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWjlEbWJEZHp6VHNsaGV5LV9SdUZzVjBBYldFVlliaTJtNGxvT0J0LUJtZkhHTU5QWHFITWZadkFJdkJnakthV0UzNWFFZG1zc0UxcUpjSGVmTDJGRUhVRGpDVDA0NmswQVVhTDNTNzQ4LWc4RW9rSGJBNjRyaVRHWWFPRHZWOEZfek1uXw?oc=5",
+      "source": "TheStreet",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-21T02:03:00Z",
+      "summary": "Nvidia stock faces an $80 billion question TheStreet"
+    },
+    {
+      "title": "New Layoff Data Show Job Cuts Down 41% So Far This Year",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tRUQ3eGRWZVptRTlGZFB0TlFkS2dtWEZ3Tm4zeDBYeHFOQ1dyUm5nQ2J2TmtNWERob2s5TmlMQVg1aXNFaC1tSk5abVNKOHpsYXQ0bTNRT01ob3Vsb0lqUVNldDJEZWVrMzctdDlhSQ?oc=5",
+      "source": "WSJ",
+      "category": "labor",
+      "signal": "capital-positive",
+      "reason": "Direct headcount reduction / AI substitution compressing labor share",
+      "published": "2026-12-20T13:34:21Z",
+      "summary": "New Layoff Data Show Job Cuts Down 41% So Far This Year WSJ"
+    },
+    {
+      "title": "Hungarian wage growth holds at 7.7% in October, but productivity must catch up - ING",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTDJXWkxNQW1uXzZxcjlzeXJPYmk0NVROTFlkVnlWOV9weGN2RHZoNmZ1eVc0a0RRUXJNMTZ6WlNrdmhyek5xeTNDNHNIRmFzRlQ0cEd2NFVHeUtIb2UwRGdJRk5GQkNiazZqT0dScGhENUUxaXg5WTUzTHE2YTNkVklEdGVnaGtVMzFJUTcwTTFWSEE3enNmMkt3?oc=5",
+      "source": "Yahoo Finance",
+      "category": "macro",
+      "signal": "capital-positive",
+      "reason": "Output & margin expansion decoupling from payroll growth",
+      "published": "2026-12-19T16:36:20Z",
+      "summary": "Hungarian wage growth holds at 7.7% in October, but productivity must catch up - ING Yahoo Finance"
+    },
     {
       "title": "Waiting for wage growth",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pWTBZWmU1dklCV2l2dGFjMldkN2JGWkp0Z3lLUGJteVdENlV6R3F4T21wc2tSZmZQM2VxenN4VlprdXB5S19OTzlQNDNkeDlkaUhpYk5CUWxtR3EyZUVrM3FhTWoxeDZhUVowR1o1M2NIVHNSRk9kVUpDRQ?oc=5",
@@ -68,6 +179,16 @@
       "reason": "Wage or bargaining-power resilience supporting labor income share",
       "published": "2026-12-19T16:30:04Z",
       "summary": "Waiting for wage growth Equitable Growth"
+    },
+    {
+      "title": "AI Is Shrinking Entry-Level Jobs: 4 Ways College Students Can Prepare",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWVJlak5ROWMxNlROY0dkSy1mcnJKOEhFQkEtY0VMQVRCWTZRZ1A2eEUwT05qUk9Mb1c4bEdKX1k3Wkt6dFVIeUFHT1NXSVJfMDRkNWtWdHdhMU1XR3V1cEVVSS1XY0liMHhiV1BVaUZSbERsNHZBSnJySC1lSlQzS0s0ZFVYZXRoYjhsbVBfLUszSkhONDM3UmhhRFdINXFDR3ZNNjBNZHgxR05qNjhnZ2poU2lLbWVoOVNPOXV3?oc=5",
+      "source": "Forbes",
+      "category": "labor",
+      "signal": "capital-positive",
+      "reason": "Entry-level cognitive hiring compression as firms automate routine work",
+      "published": "2026-12-19T12:00:00Z",
+      "summary": "AI Is Shrinking Entry-Level Jobs: 4 Ways College Students Can Prepare Forbes"
     },
     {
       "title": "Indonesia's MettaDC partners with local real estate firm for two data center projects",
@@ -110,66 +231,6 @@
       "summary": "Chip company is planning to lease systems rather than sell Vera Rubin GPUs to providers"
     },
     {
-      "title": "Carrier Connect leases data center in Toronto, Canada",
-      "link": "https://www.datacenterdynamics.com/en/news/carrier-connect-leases-data-center-in-toronto-canada/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-18T15:58:38Z",
-      "summary": "Edge firm takes over 2.75MW facility in North York"
-    },
-    {
-      "title": "Locals warn about lack of impact assessment on planned Lombardy data center",
-      "link": "https://www.datacenterdynamics.com/en/news/locals-warn-about-lack-of-impact-assessment-on-planned-lombardy-data-center/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-18T15:51:30Z",
-      "summary": "Mayor said talks are ongoing with the local health authority and other municipalities"
-    },
-    {
-      "title": "ERCOT pushes Texas data center grid connection study results back to October 2027",
-      "link": "https://www.datacenterdynamics.com/en/news/ercot-pushes-texas-data-center-grid-connection-study-results-back-to-october-2027/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-18T15:06:38Z",
-      "summary": "Expects to undertake the studies from April to October next year"
-    },
-    {
-      "title": "Google launches $850m data center in Uruguay",
-      "link": "https://www.datacenterdynamics.com/en/news/google-launches-850m-data-center-in-uruguay/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-18T14:51:14Z",
-      "summary": "Construction began in 2024"
-    },
-    {
-      "title": "Power requirements for AI data center in Maritsa, Bulgaria, rise to 1.05GW",
-      "link": "https://www.datacenterdynamics.com/en/news/power-requirements-for-ai-data-center-in-maritsa-bulgaria-rise-to-105gw/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-18T14:38:59Z",
-      "summary": "Named ‘Titan,’ the project is expected to be constructed in two phases"
-    },
-    {
-      "title": "Apple files to build second data center in Waukee, Iowa",
-      "link": "https://www.datacenterdynamics.com/en/news/apple-files-to-build-second-data-center-in-waukee-iowa/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-18T14:24:14Z",
-      "summary": "Company expanding campus that launched in 2024"
-    },
-    {
       "title": "AI companies cut stock buybacks as data center spending hits a record",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54NDQ3Q1ZJNU84clF4eDJULWkxQVcwdm1MMnMyVlVVektUbVE0YjA3VV9UOGU0UHZBUWt0b2t0MWNuVEV5S3R1QWpvZGw5c2RMOWZ4cEdvUE1CVVFNZ01jVERZcXBnM1dCWFdpQjgxcGVHQ2IzeWc?oc=5",
       "source": "Quartz",
@@ -180,14 +241,24 @@
       "summary": "AI companies cut stock buybacks as data center spending hits a record Quartz"
     },
     {
-      "title": "Real wage growth has been slow for much of the past 50 years",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUktzNlNCaGtaOGdfX3VEc1JfeVFhTUU5T0MxdW9RZXhqZXAtQ1FETmlxaHNkVFo3RTJkNnpBWmVvODI0VlJuV1d6cGxfcl9BSm84OGVpRnlpaVJCRXllWmtxbVg5Rm1ORE5GNmR0Smp5NDdZS08wc0Y0MUo1VFY1OHpPeGJJWkROT2NsRWo3SXBpYmlVejFhWkhPR214OXZnQzAwM1I5TkphYmRnVmVXMFEwWDRkS1U?oc=5",
-      "source": "Equitable Growth",
+      "title": "Tech layoffs 2026: Tracking all the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVXNQT0NlVHdybUxuTURyN1puQ1NCRklrdjVfVzFZQVhNbnZaVDdGdllfZVc3N1Q1bmRuYlN6REw1ZG9ad0FnUlJQakNwQkd4Vm81RW9VdTlkODZEUFc2Yk4yRWYwQ3RsLXJxd19wZTVNdjRtMWFOR2NBYWR1Y1haclRXOWpzQWpOYXF4YXkwd1hZaXhucWdkOFRXM25XX2lLT0hUN1JsOVN0YkZHaGZBeFFiemFMemdKVTZoWl8zT21ScUJ0WV9yd01qdjFtNDBBc0ZCSFBEMFA5UjRESWFnR3Ntc1Jtbkl1cXdlNFl0TzR3dndSLXlJZWlndmtxcVU?oc=5",
+      "source": "Yahoo Tech",
       "category": "labor",
-      "signal": "labor-positive",
-      "reason": "Wage or bargaining-power resilience supporting labor income share",
-      "published": "2026-12-18T10:55:54Z",
-      "summary": "Real wage growth has been slow for much of the past 50 years Equitable Growth"
+      "signal": "capital-positive",
+      "reason": "Direct headcount reduction / AI substitution compressing labor share",
+      "published": "2026-12-18T13:03:10Z",
+      "summary": "Tech layoffs 2026: Tracking all the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others Yahoo Tech"
+    },
+    {
+      "title": "How layoffs may be hiding AI’s quieter job-market impact",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMlJZUmNKY3Q3Tlh2aGktTFhHOUZzbVVWNzI1Y1VxVGlXZTVfU3ZNcERSbDdZWmp6ZmdqYW04SUk1Yk8zZjBxZG1wekhYa2dIdUhJU3cwa2J0TFlxeHZQeC1kR3IzeGlxVGt0a1VTR2I0Z0lRS2JzVzhqVXF0R2djbG1HejJrc0c3SjlwOXZtN19sVko5WXJGbHBpOA?oc=5",
+      "source": "Business Insider",
+      "category": "labor",
+      "signal": "capital-positive",
+      "reason": "Direct headcount reduction / AI substitution compressing labor share",
+      "published": "2026-12-18T10:25:00Z",
+      "summary": "How layoffs may be hiding AI’s quieter job-market impact Business Insider"
     },
     {
       "title": "Bryan Business Council backs proposed $22.6 billion TSMC chip factory in Brazos County",
@@ -200,34 +271,24 @@
       "summary": "Bryan Business Council backs proposed $22.6 billion TSMC chip factory in Brazos County KBTX News 3"
     },
     {
-      "title": "Inflation is pumping up asset prices and corporate profits",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdEo3WnRQbWszenlEOGR4WU5Da0ZoR1pBSlpteTVud094NVRRTVZRQVY2aEk0Nnl3UGFzSFo0cmtpWmw4a2tuTm1qcld3eUI0N1NDbDRjY1RxQ3F0eloxek9NWUhuMVIzaXFucGZlWXFmZW5JaWhhYThtWDVPMnBvcjdQbWtQS211UGlWRU41T0xYUm9melg4MnU0cHpNRHR0N0w2M0hwQ2g?oc=5",
-      "source": "FXStreet",
-      "category": "macro",
-      "signal": "capital-positive",
-      "reason": "Output & margin expansion decoupling from payroll growth",
-      "published": "2026-12-17T21:31:20Z",
-      "summary": "Inflation is pumping up asset prices and corporate profits FXStreet"
-    },
-    {
-      "title": "Wage Growth Data Challenge JD Vance’s Trade Deficit Argument",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcVd6cjIzd1hmczZBUi1nLXlfRkVsWW01UXFwbERBTXFHMWlzaVlxdDhhdC1mSlpTa3lRa0lPVFhBZ2dOOE5tSm0zbk1PZmtnLThBWF90eGdqRnd6YWwyM1dTdWRyQ1JMOXlJWi16LVZUc2ljQW9KWjhET2NobmZTUUdR?oc=5",
-      "source": "National Review",
+      "title": "ConnectWise CEO Manny Rivelo On Agentic AI, Layoffs And Lessons From The Security Breach",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNHFGTlZPdmV4SHdLRVBNY0poSW05WHpHOU5PQ0NyQS1DRmMyS2FRVEd2S3JtQ21yNWpOTlo1ZlhhUVdfc09uMDJYekxoQ0V3VmQzeHRHa0ZqV0NEY0NsSDFBUEhSY3lDdjBvdU1XYWVtUzdWdjUxNnRfN3ZqVFFxMXN4RFRyMnpGR19NczZvRnc1cDV3Ulk1bUR5ME5Lbk5GdDcxamowbWFDeXcyMllOY2xmRnd3VlNTVXlvTm1qTVBHMW5nRGZ5eXZn?oc=5",
+      "source": "CRN",
       "category": "labor",
-      "signal": "labor-positive",
-      "reason": "Wage or bargaining-power resilience supporting labor income share",
-      "published": "2026-12-17T19:02:59Z",
-      "summary": "Wage Growth Data Challenge JD Vance’s Trade Deficit Argument National Review"
+      "signal": "capital-positive",
+      "reason": "Direct headcount reduction / AI substitution compressing labor share",
+      "published": "2026-12-17T21:40:00Z",
+      "summary": "ConnectWise CEO Manny Rivelo On Agentic AI, Layoffs And Lessons From The Security Breach CRN"
     },
     {
-      "title": "After the Year of Billion-Dollar Subsidy Costs, 2027 Could Be the Year States End Data Center Giveaways",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLXN4N19uVk9hbDNYcjk4UHMybkRITWowS2hUQzVpRFdYeGQ0TFZXTjNjbzNVazVkMzNfOEpmMTQ2ZGtZZG1HYXZKTk53YmtQSVpGaGJpdVN4WXhfbjh5NXRxQjRMZGhRaUNsZGNvYjdNVUlCVnpBcXZYSE1PQmZ4R3R1ODhTOGFiMWFOLVdDX1IwS0J4T09ZdEFVc011QXVjLUgzanJuQXNiLUppYkprazFfLXE0cUE2d0lOR1lWSGh4VnlyaVNHMQ?oc=5",
-      "source": "Good Jobs First",
-      "category": "ai_capex",
+      "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXJQZ2VaTk5rVmY4VGNnZl9FdWsxb0NQcWI1NXIyTjNFOGNkbkYydEFheDhIMEYzdTlmQzJOV2FNcTNqM3BTeDVCTUhWVVR2aElSeG1jQzI2b05QNWUyVmpLSWhabTJONWFWcWp1Z3R1R2lWMW1iVkRGSmdLYVljbnRrVDIwQQ?oc=5",
+      "source": "NPR",
+      "category": "labor",
       "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-17T16:16:30Z",
-      "summary": "After the Year of Billion-Dollar Subsidy Costs, 2027 Could Be the Year States End Data Center Giveaways Good Jobs First"
+      "reason": "Direct headcount reduction / AI substitution compressing labor share",
+      "published": "2026-12-17T10:00:00Z",
+      "summary": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI? NPR"
     },
     {
       "title": "Anthropic in talks to buy $17 billion in Nvidia chips",
@@ -238,66 +299,6 @@
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-12-17T09:38:17Z",
       "summary": "Anthropic in talks to buy $17 billion in Nvidia chips Yahoo Finance"
-    },
-    {
-      "title": "TSMC confirms new $22.6 billion factory in Texas",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3V6ckRPNkUwSXVEUlBCZXZUeHM0X0hXVnoyM2tablBvY3Y3RTBLOEFnc0ZGdHJ3QTllOG5CamYtaG94SldzQnpqbVh5TFNZb01fV1A3eU9LOE5UNi1sZkhwZmVSQmJBQzdtbmZiWUtvcGlXSTVRYUhnQUx4eWhsTk9DV2MwRjhDQ2dBWkhPdlo2VFVqRzFHVEFtTmNnWWM?oc=5",
-      "source": "Reuters",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-16T23:30:00Z",
-      "summary": "TSMC confirms new $22.6 billion factory in Texas Reuters"
-    },
-    {
-      "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXRySmtmYXpUcUozZjJLSkh2RVBDQ0hJX1Eza0xRUTlYSzRac3FvV0UwclUybF9ZYWowZmRiWGc4ZU1VNnZOZGhDa0otLWsyeXV2UjhEWWlIcXJjbkdvcWdCVTVkZU9OZWJxNndWeEdGWkNmUzJnU004dHNBWVJXaWxEdmJQUXQyTVNQZHJtZkxRWWtWVDBDU2tqNFJNZ1FzV1NJ0gGoAUFVX3lxTFBtWHY1eDl2andkZ0YzclQ1bHZzMGM3VV9lQnZDVi04S0tuNjJGVTc1Skk0MGlLLTNRZ2YwUFFvcFJXUVpZTVVoY0Y0MnBMSC1TLXdYTEZyOXhEWUZERkFhMHZnS2FPTU81cUtVYnAzQnd6VXE4SEZUdnRza0JlUmdHZTVFTXhjN2hSdjJwR3NlMmtqOWN0YnAybjBKelk2Q0Q5NFV1bC1zRQ?oc=5",
-      "source": "CNBC",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-16T23:10:47Z",
-      "summary": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan CNBC"
-    },
-    {
-      "title": "Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaktjcHR5V2JMWXZndWtvTFJISVc0TmhNaFREcmY0enVuRl9rY2lqMDRIZXpHVkxmYVhmUlNmMVNXbjhlU3NnNlZSN1VWZS0tUUxXM0JHVDlQMnNqNEk4LU1UTmpuUk1TS3g3MFdhbFgtVk5UYlExWVdTN2s2UzFEa183OGhXa2psNndzdWRLQmZueEJuVE91anY0R2ZOQjBoUVUzQ2xESGQ0M3RkVkM2NUptQmdUZw?oc=5",
-      "source": "The Information",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-16T22:34:00Z",
-      "summary": "Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work The Information"
-    },
-    {
-      "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
-      "link": "http://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
-      "source": "BEA Macro Releases",
-      "category": "macro",
-      "signal": "neutral",
-      "reason": "Official macro / monetary release impacting capital & labor",
-      "published": "2026-12-16T21:52:57Z",
-      "summary": "The U.S. current-account deficit resulting from international economic transactions widened by $101.5 billion, or 39.0 percent, to $361.4 billion in the third quarter of 2026, according to statistics released today by t…"
-    },
-    {
-      "title": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEw1Vmc1NUlEOElJR0JYa1ZHVmdLb3h1VUR1Uno1bUR6bVFmWTBQLVM1aHdmNXZic2hVcTZqUkcyUVlMRzFrNVVRUE9raU9kd2M2WGdyTXhKTkNUV1NRa2FSNmpYb2I2ckdBOVFqOUJJWlA5OGJXNE94Q3NHcHN4eEs3UmVuVHQyMWJRUUcyNV8yQVh2cjFJ?oc=5",
-      "source": "WSJ",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-16T10:42:00Z",
-      "summary": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus WSJ"
-    },
-    {
-      "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5",
-      "source": "Bloomberg.com",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-16T01:42:00Z",
-      "summary": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas Bloomberg.com"
     }
   ]
 }
