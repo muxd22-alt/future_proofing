@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T14:37:19Z",
-  "headline": "Macro favors Capital (Labor Share 93.3, Profits/Wages +7.5%); Equities show 3M pullback in AI hardware (-9.38%) vs. IT/Staffing bounce (-2.48%)",
+  "generated_at": "2026-12-22T13:42:36Z",
+  "headline": "Macro favors Capital (Labor Share 93.3, Profits/Wages +7.5%); Equities show 3M pullback in AI hardware (-9.18%) vs. IT/Staffing bounce (-2.57%)",
   "bullets": [
     {
       "tag": "capital-positive",
@@ -17,20 +17,20 @@
     {
       "tag": "labor-positive",
       "title": "Watchlist Spread Drivers",
-      "text": "3M Watchlist Spread is -6.90pp (Capital Enablers -9.38% vs. Labor-Heavy -2.48%).",
-      "reason": "Short-term multiple compression hit AI hardware/power names (NVDA (-37.3%), SMCI (-36.7%), ETN (-23.4%)), while oversold IT outsourcers & staffing rebounded (EPAM (+38.1%), INFY (+12.5%), VNO (+5.5%)). Over 1Y, hardware/grid winners (ANET (+74.1%), PWR (+55.8%), TSM (+26.0%)) still anchor the capex cycle."
+      "text": "3M Watchlist Spread is -6.61pp (Capital Enablers -9.18% vs. Labor-Heavy -2.57%).",
+      "reason": "Short-term multiple compression hit AI hardware/power names (NVDA (-38.1%), SMCI (-36.3%), ETN (-23.6%)), while oversold IT outsourcers & staffing rebounded (EPAM (+39.9%), INFY (+12.7%), VNO (+6.2%)). Over 1Y, hardware/grid winners (ANET (+75.9%), PWR (+55.4%), TSM (+25.3%)) still anchor the capex cycle."
     },
     {
       "tag": "capital-positive",
       "title": "AI & Power Capex Catalyst",
-      "text": "\"DCD Magazine #63\" (The Virginia demand dilemma).",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners. Also tracked: \"EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal\" (WSJ)."
+      "text": "\"Rocket firm Blue Origin closes $10bn+ funding round\" (Data Center Dynamics).",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners. Also tracked: \"Energy storage strategies for the data center power chain\" (Data Center Dynamics)."
     },
     {
-      "tag": "labor-positive",
+      "tag": "capital-positive",
       "title": "Workforce & Macro Signal",
-      "text": "\"Dallas County wage growth is outpacing Texas. Does your pay stack up?\" (Dallas News) — with U.S. unemployment at 4.0% (2026-11-01).",
-      "reason": "Wage or bargaining-power resilience supporting labor income share."
+      "text": "\"2027 Market Outlook: The Shortening Shelf Life Of Corporate Profits (NYSEARCA:SPY)\" (Seeking Alpha) — with U.S. unemployment at 4.0% (2026-11-01).",
+      "reason": "Output & margin expansion decoupling from payroll growth."
     }
   ],
   "model": "causal-quant-engine",
@@ -38,5 +38,5 @@
   "news_items_considered": 24,
   "macro_as_of": "2026-07-01",
   "markets_as_of": "2026-12-21",
-  "snapshot_used": "AS OF: macro 2026-07-01, markets 2026-12-21\n- Labor Share Index (PRS85006173): 93.28 (2026-07-01), QoQ -0.90%, YoY -2.07%\n- Corporate Profits (CP): $4,419.0B SAAR (2026-07-01), QoQ +3.25%, YoY +23.08%\n- Annualized Wage Bill: $10,850.6B (2026-11-01), MoM +0.21%, YoY +3.77%\n- Profits/Wages Ratio: 0.414, QoQ +2.56%, YoY +18.65%\n- Unemployment: 4.0% (2026-11-01), MoM -2.44%\n- Capital Enablers (AI capex / HALO): 1M +20.66%, 3M -9.38%, 1Y +11.14% | 3M leaders: ANET (+11.3%), AVGO (+9.0%), CEG (+6.6%) | 3M laggards: NVDA (-37.3%), SMCI (-36.7%), ETN (-23.4%) | 1Y leaders: ANET (+74.1%), PWR (+55.8%), TSM (+26.0%)\n- Labor-Heavy (staffing / office / per-seat SaaS): 1M +2.81%, 3M -2.48%, 1Y +5.36% | 3M leaders: EPAM (+38.1%), INFY (+12.5%), VNO (+5.5%) | 3M laggards: TEAM (-31.6%), KELYA (-26.2%), MAN (-19.2%) | 1Y leaders: MAN (+59.7%), KELYA (+42.5%), RHI (+38.7%)\n- [ai_capex] DCD Magazine #63 (The Virginia demand dilemma) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [ai_capex] EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal (WSJ) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [ai_capex] Aggreko launches UPS rental fleet for North American data center customers (Data Center Dynamics) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [labor] Dallas County wage growth is outpacing Texas. Does your pay stack up? (Dallas News) -> Reason: Wage or bargaining-power resilience supporting labor income share\n- [macro] The Mighty Dollar Will Dent Corporate Profits (WSJ) -> Reason: Output & margin expansion decoupling from payroll growth\n- [ai_capex] Amazon partners with Vistra and X-energy on 960MW SMR project at Beaver Valley nuclear plant in Pennsylvania (Data Center Dynamics) -> Reason: Physical power & cooling bottleneck driving HALO infrastructure capex\n- [ai_capex] Granite deploys containerized data center in Copenhagen, Denmark (Data Center Dynamics) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [labor] Japan PM urges firms to maintain strong wage growth, outpace inflation (Reuters) -> Reason: Wage or bargaining-power resilience supporting labor income share\n- [ai_capex] Nvidia stock faces an $80 billion question (TheStreet) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [labor] New Layoff Data Show Job Cuts Down 41% So Far This Year (WSJ) -> Reason: Direct headcount reduction / AI substitution compressing labor share\n- [macro] Hungarian wage growth holds at 7.7% in October, but productivity must catch up - ING (Yahoo Finance) -> Reason: Output & margin expansion decoupling from payroll growth\n- [labor] Waiting for wage growth (Equitable Growth) -> Reason: Wage or bargaining-power resilience supporting labor income share"
+  "snapshot_used": "AS OF: macro 2026-07-01, markets 2026-12-21\n- Labor Share Index (PRS85006173): 93.28 (2026-07-01), QoQ -0.90%, YoY -2.07%\n- Corporate Profits (CP): $4,419.0B SAAR (2026-07-01), QoQ +3.25%, YoY +23.08%\n- Annualized Wage Bill: $10,850.6B (2026-11-01), MoM +0.21%, YoY +3.77%\n- Profits/Wages Ratio: 0.414, QoQ +2.56%, YoY +18.65%\n- Unemployment: 4.0% (2026-11-01), MoM -2.44%\n- Capital Enablers (AI capex / HALO): 1M +20.86%, 3M -9.18%, 1Y +11.29% | 3M leaders: ANET (+12.4%), AVGO (+9.9%), CEG (+6.7%) | 3M laggards: NVDA (-38.1%), SMCI (-36.3%), ETN (-23.6%) | 1Y leaders: ANET (+75.9%), PWR (+55.4%), TSM (+25.3%)\n- Labor-Heavy (staffing / office / per-seat SaaS): 1M +2.58%, 3M -2.57%, 1Y +4.71% | 3M leaders: EPAM (+39.9%), INFY (+12.7%), VNO (+6.2%) | 3M laggards: TEAM (-31.3%), KELYA (-29.0%), MAN (-20.9%) | 1Y leaders: MAN (+56.3%), KELYA (+37.0%), RHI (+36.6%)\n- [ai_capex] Rocket firm Blue Origin closes $10bn+ funding round (Data Center Dynamics) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [ai_capex] Energy storage strategies for the data center power chain (Data Center Dynamics) -> Reason: Physical power & cooling bottleneck driving HALO infrastructure capex\n- [ai_capex] EXPLAINER - Why US data center spending has surged nearly 11-fold in 5 years (Anadolu Ajansı) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [ai_capex] Maryland’s Data Center Tax Breaks Could Cost the State $14 Billion (Governing) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [macro] 2027 Market Outlook: The Shortening Shelf Life Of Corporate Profits (NYSEARCA:SPY) (Seeking Alpha) -> Reason: Output & margin expansion decoupling from payroll growth\n- [ai_capex] $45 Billion Data Center Collapses in on Itself During High Winds (Futurism) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [macro] The Mighty Dollar Will Dent Corporate Profits (WSJ) -> Reason: Output & margin expansion decoupling from payroll growth\n- [labor] Are companies 'AI-washing' layoff announcements? These economists think so. (Business Insider) -> Reason: Direct headcount reduction / AI substitution compressing labor share\n- [ai_capex] DCD Magazine issue 63 out now: The Virginia demand dilemma (Data Center Dynamics) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [ai_capex] AI’s next hardware race is in the mechanical room (Data Center Dynamics) -> Reason: Compute & silicon capex expansion shifting income toward capital owners\n- [labor] Anthropic warns AI could erode students' thinking skills, disrupt entry-level jobs (Anadolu Ajansı) -> Reason: Entry-level cognitive hiring compression as firms automate routine work\n- [labor] The White House's new AI jobs hub sees no mass layoffs. Stanford data shows young workers 19% behind (Fortune) -> Reason: Direct headcount reduction / AI substitution compressing labor share"
 }

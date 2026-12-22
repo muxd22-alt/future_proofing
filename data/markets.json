@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-21",
-  "generated_at": "2026-12-21T14:37:17Z",
+  "generated_at": "2026-12-22T13:42:33Z",
   "stale": false,
   "source": "yfinance",
   "watchlists": {
@@ -9,132 +9,132 @@
       "rationale": "Semiconductors, data-center power/cooling, grid buildout and industrial automation: heavy-asset, low-obsolescence beneficiaries of the capex boom.",
       "count": 12,
       "basket_returns": {
-        "ret_1m": 20.656,
-        "ret_3m": -9.381,
-        "ret_6m": -10.715,
-        "ret_1y": 11.144,
-        "ret_ytd": 6.85
+        "ret_1m": 20.863,
+        "ret_3m": -9.176,
+        "ret_6m": -10.516,
+        "ret_1y": 11.294,
+        "ret_ytd": 7.007
       },
       "holdings": [
         {
           "ticker": "NVDA",
-          "price": 143.29,
+          "price": 141.44,
           "as_of": "2026-12-21",
-          "ret_1m": 14.326,
-          "ret_3m": -37.295,
-          "ret_6m": -27.802,
-          "ret_1y": -20.521,
-          "ret_ytd": -23.829
+          "ret_1m": 12.854,
+          "ret_3m": -38.102,
+          "ret_6m": -28.731,
+          "ret_1y": -21.544,
+          "ret_ytd": -24.809
         },
         {
           "ticker": "AVGO",
-          "price": 397.49,
+          "price": 399.79,
           "as_of": "2026-12-21",
-          "ret_1m": 30.577,
-          "ret_3m": 9.039,
-          "ret_6m": 4.225,
-          "ret_1y": 17.654,
-          "ret_ytd": 14.976
+          "ret_1m": 31.575,
+          "ret_3m": 9.872,
+          "ret_6m": 5.022,
+          "ret_1y": 18.553,
+          "ret_ytd": 15.855
         },
         {
           "ticker": "TSM",
-          "price": 360.21,
+          "price": 358.04,
           "as_of": "2026-12-21",
-          "ret_1m": 13.373,
-          "ret_3m": -20.059,
-          "ret_6m": -17.814,
-          "ret_1y": 26.033,
-          "ret_ytd": 13.943
+          "ret_1m": 12.69,
+          "ret_3m": -20.541,
+          "ret_6m": -18.309,
+          "ret_1y": 25.274,
+          "ret_ytd": 13.256
         },
         {
           "ticker": "VRT",
-          "price": 195.59,
+          "price": 195.08,
           "as_of": "2026-12-21",
-          "ret_1m": 17.718,
-          "ret_3m": -22.791,
-          "ret_6m": -38.14,
-          "ret_1y": 22.532,
-          "ret_ytd": 11.514
+          "ret_1m": 17.411,
+          "ret_3m": -22.992,
+          "ret_6m": -38.301,
+          "ret_1y": 22.212,
+          "ret_ytd": 11.224
         },
         {
           "ticker": "ANET",
-          "price": 228.31,
+          "price": 230.67,
           "as_of": "2026-12-21",
-          "ret_1m": 36.207,
-          "ret_3m": 11.268,
-          "ret_6m": 41.159,
-          "ret_1y": 74.123,
-          "ret_ytd": 70.891
+          "ret_1m": 37.615,
+          "ret_3m": 12.418,
+          "ret_6m": 42.618,
+          "ret_1y": 75.923,
+          "ret_ytd": 72.657
         },
         {
           "ticker": "SMCI",
-          "price": 26.28,
+          "price": 26.45,
           "as_of": "2026-12-21",
-          "ret_1m": 21.386,
-          "ret_3m": -36.736,
-          "ret_6m": -19.014,
-          "ret_1y": -15.526,
-          "ret_ytd": -15.116
+          "ret_1m": 22.171,
+          "ret_3m": -36.326,
+          "ret_6m": -18.49,
+          "ret_1y": -14.979,
+          "ret_ytd": -14.567
         },
         {
           "ticker": "ETN",
-          "price": 338.08,
+          "price": 337.04,
           "as_of": "2026-12-21",
-          "ret_1m": 8.591,
-          "ret_3m": -23.363,
-          "ret_6m": -15.977,
-          "ret_1y": 7.599,
-          "ret_ytd": 4.473
+          "ret_1m": 8.258,
+          "ret_3m": -23.597,
+          "ret_6m": -16.234,
+          "ret_1y": 7.27,
+          "ret_ytd": 4.153
         },
         {
           "ticker": "PWR",
-          "price": 664.07,
+          "price": 662.64,
           "as_of": "2026-12-21",
-          "ret_1m": 18.79,
-          "ret_3m": 3.354,
-          "ret_6m": -5.356,
-          "ret_1y": 55.765,
-          "ret_ytd": 51.113
+          "ret_1m": 18.534,
+          "ret_3m": 3.131,
+          "ret_6m": -5.56,
+          "ret_1y": 55.43,
+          "ret_ytd": 50.788
         },
         {
           "ticker": "GEV",
-          "price": 826.62,
+          "price": 822.17,
           "as_of": "2026-12-21",
-          "ret_1m": 18.202,
-          "ret_3m": -12.962,
-          "ret_6m": -21.798,
-          "ret_1y": 25.879,
-          "ret_ytd": 21.939
+          "ret_1m": 17.565,
+          "ret_3m": -13.431,
+          "ret_6m": -22.219,
+          "ret_1y": 25.201,
+          "ret_ytd": 21.283
         },
         {
           "ticker": "VST",
-          "price": 146.56,
+          "price": 148.9,
           "as_of": "2026-12-21",
-          "ret_1m": 27.167,
-          "ret_3m": 4.38,
-          "ret_6m": -9.867,
-          "ret_1y": -9.58,
-          "ret_ytd": -10.908
+          "ret_1m": 29.197,
+          "ret_3m": 6.047,
+          "ret_6m": -8.428,
+          "ret_1y": -8.137,
+          "ret_ytd": -9.486
         },
         {
           "ticker": "NRG",
-          "price": 108.4,
+          "price": 109.08,
           "as_of": "2026-12-21",
-          "ret_1m": 23.462,
-          "ret_3m": 6.023,
-          "ret_6m": -23.124,
-          "ret_1y": -29.576,
-          "ret_ytd": -33.797
+          "ret_1m": 24.237,
+          "ret_3m": 6.688,
+          "ret_6m": -22.642,
+          "ret_1y": -29.134,
+          "ret_ytd": -33.382
         },
         {
           "ticker": "CEG",
-          "price": 280.33,
+          "price": 280.73,
           "as_of": "2026-12-21",
-          "ret_1m": 18.078,
-          "ret_3m": 6.566,
-          "ret_6m": 4.933,
-          "ret_1y": -20.652,
-          "ret_ytd": -23.002
+          "ret_1m": 18.247,
+          "ret_3m": 6.718,
+          "ret_6m": 5.083,
+          "ret_1y": -20.539,
+          "ret_ytd": -22.893
         }
       ]
     },
@@ -143,122 +143,122 @@
       "rationale": "Staffing agencies, IT outsourcers, commercial office REITs and per-seat software: revenue scales with headcount and is exposed to AI substitution.",
       "count": 10,
       "basket_returns": {
-        "ret_1m": 2.815,
-        "ret_3m": -2.478,
-        "ret_6m": 28.626,
-        "ret_1y": 5.363,
-        "ret_ytd": 6.882
+        "ret_1m": 2.579,
+        "ret_3m": -2.567,
+        "ret_6m": 28.378,
+        "ret_1y": 4.712,
+        "ret_ytd": 6.216
       },
       "holdings": [
         {
           "ticker": "MAN",
-          "price": 45.87,
+          "price": 44.89,
           "as_of": "2026-12-21",
-          "ret_1m": 6.008,
-          "ret_3m": -19.156,
-          "ret_6m": 42.96,
-          "ret_1y": 59.665,
-          "ret_ytd": 58.602
+          "ret_1m": 3.743,
+          "ret_3m": -20.883,
+          "ret_6m": 39.906,
+          "ret_1y": 56.254,
+          "ret_ytd": 55.214
         },
         {
           "ticker": "RHI",
-          "price": 35.94,
+          "price": 35.39,
           "as_of": "2026-12-21",
-          "ret_1m": -2.569,
-          "ret_3m": -2.932,
-          "ret_6m": 22.877,
-          "ret_1y": 38.741,
-          "ret_ytd": 41.735
+          "ret_1m": -4.047,
+          "ret_3m": -4.404,
+          "ret_6m": 21.013,
+          "ret_1y": 36.636,
+          "ret_ytd": 39.585
         },
         {
           "ticker": "KELYA",
-          "price": 12.23,
+          "price": 11.76,
           "as_of": "2026-12-21",
-          "ret_1m": -4.751,
-          "ret_3m": -26.177,
-          "ret_6m": 6.234,
-          "ret_1y": 42.485,
-          "ret_ytd": 45.289
+          "ret_1m": -8.411,
+          "ret_3m": -29.014,
+          "ret_6m": 2.151,
+          "ret_1y": 37.01,
+          "ret_ytd": 39.706
         },
         {
           "ticker": "EPAM",
-          "price": 154.04,
+          "price": 156.07,
           "as_of": "2026-12-21",
-          "ret_1m": 0.522,
-          "ret_3m": 38.103,
-          "ret_6m": 96.505,
-          "ret_1y": -26.357,
-          "ret_ytd": -23.157
+          "ret_1m": 1.847,
+          "ret_3m": 39.923,
+          "ret_6m": 99.094,
+          "ret_1y": -25.386,
+          "ret_ytd": -22.144
         },
         {
           "ticker": "INFY",
-          "price": 12.1,
+          "price": 12.13,
           "as_of": "2026-12-21",
-          "ret_1m": 0.582,
-          "ret_3m": 12.454,
-          "ret_6m": 10.704,
-          "ret_1y": -38.865,
-          "ret_ytd": -31.892
+          "ret_1m": 0.831,
+          "ret_3m": 12.732,
+          "ret_6m": 10.979,
+          "ret_1y": -38.713,
+          "ret_ytd": -31.723
         },
         {
           "ticker": "CTSH",
-          "price": 60.05,
+          "price": 60.24,
           "as_of": "2026-12-21",
-          "ret_1m": 3.427,
-          "ret_3m": 2.867,
-          "ret_6m": 46.516,
-          "ret_1y": -28.046,
-          "ret_ytd": -24.39
+          "ret_1m": 3.755,
+          "ret_3m": 3.193,
+          "ret_6m": 46.98,
+          "ret_1y": -27.819,
+          "ret_ytd": -24.151
         },
         {
           "ticker": "BXP",
-          "price": 62.81,
+          "price": 62.99,
           "as_of": "2026-12-21",
-          "ret_1m": 2.572,
-          "ret_3m": -1.204,
-          "ret_6m": 0.103,
-          "ret_1y": -4.309,
-          "ret_ytd": -4.033
+          "ret_1m": 2.858,
+          "ret_3m": -0.929,
+          "ret_6m": 0.381,
+          "ret_1y": -4.042,
+          "ret_ytd": -3.765
         },
         {
           "ticker": "VNO",
-          "price": 37.24,
+          "price": 37.48,
           "as_of": "2026-12-21",
-          "ret_1m": 14.746,
-          "ret_3m": 5.542,
-          "ret_6m": -1.961,
-          "ret_1y": 11.583,
-          "ret_ytd": 11.316
+          "ret_1m": 15.501,
+          "ret_3m": 6.236,
+          "ret_6m": -1.316,
+          "ret_1y": 12.316,
+          "ret_ytd": 12.048
         },
         {
           "ticker": "SLG",
-          "price": 50.45,
+          "price": 51.2,
           "as_of": "2026-12-21",
-          "ret_1m": 11.84,
-          "ret_3m": -2.638,
-          "ret_6m": 4.19,
-          "ret_1y": 18.667,
-          "ret_ytd": 12.021
+          "ret_1m": 13.5,
+          "ret_3m": -1.193,
+          "ret_6m": 5.736,
+          "ret_1y": 20.428,
+          "ret_ytd": 13.684
         },
         {
           "ticker": "TEAM",
-          "price": 128.96,
+          "price": 129.55,
           "as_of": "2026-12-21",
-          "ret_1m": -4.226,
-          "ret_3m": -31.641,
-          "ret_6m": 58.136,
-          "ret_1y": -19.935,
-          "ret_ytd": -16.671
+          "ret_1m": -3.788,
+          "ret_3m": -31.328,
+          "ret_6m": 58.86,
+          "ret_1y": -19.569,
+          "ret_ytd": -16.29
         }
       ]
     }
   },
   "spread": {
-    "ret_1m": 17.841,
-    "ret_3m": -6.903,
-    "ret_6m": -39.341,
-    "ret_1y": 5.781,
-    "ret_ytd": -0.032
+    "ret_1m": 18.284,
+    "ret_3m": -6.609,
+    "ret_6m": -38.894,
+    "ret_1y": 6.582,
+    "ret_ytd": 0.791
   },
   "normalized": {
     "window_days": 365,
@@ -766,7 +766,7 @@
       100.22,
       106.93,
       108.51,
-      110.16
+      110.32
     ],
     "labor_heavy": [
       100.0,
@@ -1019,7 +1019,7 @@
       101.28,
       103.7,
       104.98,
-      105.65
+      104.98
     ]
   }
 }
