@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:21:38Z",
+  "generated_at": "2026-12-24T13:30:20Z",
   "max_age_days": 7,
   "feeds": [
     {
@@ -15,7 +15,7 @@
       "category": "macro",
       "url": "https://www.bea.gov/news/rss",
       "status": "ok",
-      "items_returned": 1,
+      "items_returned": 2,
       "entries_seen": 11
     },
     {
@@ -48,18 +48,159 @@
       "url": "https://news.google.com/rss/search?q=(%22labor%20share%22%20OR%20%22wage%20growth%22%20OR%20%22corporate%20profits%22%20OR%20%22worker%20productivity%22%20OR%20%22nonfarm%20payrolls%22)%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "items_returned": 10,
-      "entries_seen": 53
+      "entries_seen": 51
     }
   ],
   "feed_failures": 0,
   "carried_over": false,
   "counts": {
-    "ai_capex": 16,
-    "labor": 6,
-    "macro": 2
+    "ai_capex": 13,
+    "labor": 7,
+    "macro": 3,
+    "fed": 1
   },
   "total": 24,
   "items": [
+    {
+      "title": "Megaspeed to face criminal charges in Singapore",
+      "link": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/",
+      "source": "report",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-24T10:51:00Z",
+      "summary": "Firm has been linked to illegal supply of Nvidia GPUs to China"
+    },
+    {
+      "title": "Out now: The End of Year Supplement 2026",
+      "link": "https://www.datacenterdynamics.com/en/news/out-now-the-end-of-year-supplement-2026/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-24T10:41:00Z",
+      "summary": "Reflecting on a tumultuous 12 months for the data center sector"
+    },
+    {
+      "title": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
+      "link": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-24T09:23:00Z",
+      "summary": "139 percent higher than the 6.8GW deficit that it recorded in its previous auction in July"
+    },
+    {
+      "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUVlVRUVxeC14N09QYzVZOVBjWjFXTG1YSmROZDB0M19wdXpQMFdsX1lCOWhUV2x2X29ncWhDbWxGWG13OFp1cnI2cjJPemF3Y3cxeUVTYVpHOUJWWkhMWWt0SlV3eDl0RTZTb3VqMGlIX2twRGFUVWgtQzJtcjczSGZlX3RZbWNCZ2xoT2ozRE01ZWVTQnYzUWplNWdpRXdxTGpCc0cycWtZU3VQS0ZWdndQWHhxOWNZY3JBNXZHZWFlS1B1clVkeGlBdnB5M0k0ZHpBbXBJNmUtbzkzSlhwMzV1anpWSWQtR0ZnczNoUjl4SXR5U092UURfNjh1YlVN?oc=5",
+      "source": "Yahoo Tech",
+      "category": "labor",
+      "signal": "capital-positive",
+      "reason": "Direct headcount reduction / AI substitution compressing labor share",
+      "published": "2026-12-23T23:19:56Z",
+      "summary": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others Yahoo Tech"
+    },
+    {
+      "title": "Japan's consumer spending falls despite 5% wage growth",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVy14RFpzMDJjNExINE5DNm0ydHp0XzQxYm15TUxfUDFfSXY5cEhUdlFyUGFUeU1lYWtmTTZoc1ZLZU5US2hpRTVWLThmZy14SEtHZXZQM09keDZpMWplOTd6UmN0SThnQ1BMSzdoYTZ2YmJ5bi1WQWxWdzB1aVNDNUpBQ3lDLVRXWmdiSHUxYUpveUdJYjlSSU5KeHByb2s4elRtSkdaZDRRTlZSOFE?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "category": "labor",
+      "signal": "labor-positive",
+      "reason": "Wage or bargaining-power resilience supporting labor income share",
+      "published": "2026-12-23T23:13:07Z",
+      "summary": "Japan's consumer spending falls despite 5% wage growth NewsBreak: Local News & Alerts"
+    },
+    {
+      "title": "Senator Baldwin Calls on Trump Admin to Investigate Skyrocketing Fertilizer Prices, Corporate Profits",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQVNvaDNzdGp0aXJHSm5jOUw1NjNQRVBfejctVWUzck9HcXhETU9WNVQ0MkxibWlzN2NnMS1vVzZJd09XMTB2YXRhbTlLZXV2WnhUcWc4cmdMMTRoZzRhZUxEbHNQbVJqTVpYekJ5NzJ3M2RxYmNZeDJzUzNqX2l2bXY2ekt0bEdSWkQ3d2FOZG9MR1hoU2IzSlFEeHpRbnQxbzJjdEpKTDd4RDZCa2lRdFYweTMzVXUzalpZVGN5ZEpMZ3VZWnlaUm0wWW1RelE0ay0ybW9kU3M2QnlrMWpv?oc=5",
+      "source": "American Ag Network",
+      "category": "macro",
+      "signal": "capital-positive",
+      "reason": "Output & margin expansion decoupling from payroll growth",
+      "published": "2026-12-23T22:17:11Z",
+      "summary": "Senator Baldwin Calls on Trump Admin to Investigate Skyrocketing Fertilizer Prices, Corporate Profits American Ag Network"
+    },
+    {
+      "title": "Entry-level workers are already feeling AI in the job market",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQk1iZ0lpUm1kTC1tYk1WMkJPU1MtUk1oSTJzbGJOU3Nvc2V0dk9Zajhkbm5EaGNMZE1PeWxJUzlYY2swYUt3ZGFfamo4ZDJMMWZWXzVFODdpV3VHaDdrQ1FFOEhBYkxtckVXWXJIdVUweGNvRHZoaS0xakZnYkNPV0Ezb3hyZw?oc=5",
+      "source": "NBC News",
+      "category": "labor",
+      "signal": "capital-positive",
+      "reason": "Entry-level cognitive hiring compression as firms automate routine work",
+      "published": "2026-12-23T17:30:23Z",
+      "summary": "Entry-level workers are already feeling AI in the job market NBC News"
+    },
+    {
+      "title": "Private-Sector Wage Growth Just Hit a Nearly 6-Year Low. Government Payroll Growth Is Moving in the Opposite Direction.",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRFZCbDFTaGxTUS10UTFYMTE0SUZXQ1M3WGNpWDFIOU5CWUNnU1pxeTVqYlVzNHlDUmluNHpVbUxoTmdmcUpXNmhFZ3gwVVpkMm1ya05HVmdhX3I1RmVQZ2JhSVpUTlQyclhNNFdQeU1JMUVTT3QySmJLSWhvcFdIV2VRbmd6cDdEYnZCT2wtQ3FwQXJ6NXJlenczSzJKWllWMHNxbnI1MzFhMkxXUEcyd1hkYWZja3N6dXk3b21oczVjRmQtTkU5alBxMWdhTFN5RDdQQmd2Q3RIMmJHcGgtWEkyVUMzZ1BJMEtlVHBfYlNIMzg?oc=5",
+      "source": "24/7 Wall St.",
+      "category": "labor",
+      "signal": "labor-positive",
+      "reason": "Wage or bargaining-power resilience supporting labor income share",
+      "published": "2026-12-23T16:13:00Z",
+      "summary": "Private-Sector Wage Growth Just Hit a Nearly 6-Year Low. Government Payroll Growth Is Moving in the Opposite Direction. 24/7 Wall St."
+    },
+    {
+      "title": "SpaceX's Reported $250 Billion Nvidia Chip Buying Plan Includes Discounts And Priority Access",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWWpSMWgwWGRXYVN2Vk5CdDZOQnhyS2tPbzNQSGNqcGNnTmpKc1pFN25kaVVtZ3FmeUhGcnhWUTRMOGwzeWR2SzZzZFB2Y0NXNmRWTU1WcmZMWWFvMGI3dHRTWkdFZjZmS1Z6RTNWYUxFakp0UkR3UU9PVy0xSUNWSXRBU0U3b2tVSVNyazMtOHJuQkxpYW5yazFXZ3NFX0EzWF9FLURnYjhVOUlzMEIxbENVdnpaSnpHd0VjZUVMRzJ4MGpGMkhWYm9OcnU2X1pGUy1laEo4M2JETVFqMmc?oc=5",
+      "source": "Forbes",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-23T15:36:32Z",
+      "summary": "SpaceX's Reported $250 Billion Nvidia Chip Buying Plan Includes Discounts And Priority Access Forbes"
+    },
+    {
+      "title": "Data center contractors aren’t short on work, they’re short on visibility",
+      "link": "https://www.datacenterdynamics.com/en/opinions/data-center-contractors-arent-short-on-work-theyre-short-on-visibility/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-23T15:30:47Z",
+      "summary": "Remote sites, compressed schedules, and ever-larger prefab assemblies are testing how contractors plan, coordinate, and track the work"
+    },
+    {
+      "title": "Humain signs deals for AI data center power infrastructure",
+      "link": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-23T15:06:54Z",
+      "summary": "CEO says AI complex as big as a third of Manhattan may open in Q1 2027"
+    },
+    {
+      "title": "US Gross Domestic Product (Third Estimate), Corporate Profits (Revised Estimate), and GDP by Industry, Third Quarter 2026",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbjdxRTlETkFaOTJfZmRBV1UtUXUySXhEWEtfVWVHWXc0eVJSd0wyUzMwZ0JGX2Y5NzZvQmoxaGRZZjhrSlJlU1ZlcmtseWFhcVVWRU12blNORjhweWh5VkFIUkdNcUl4LUZkZllLSUtFWlc2Ti13c3hRTm9XQ25kSmh2c3hzc1lqY18zOUtzaTctYTI4eklrOWNFSjZ4WUU2dmfSAacBQVVfeXFMUDljMzRaUk9yVWZpdVFVSUhHcjUwOHZyMnlHcU52SGRqd2JBcjRYMG5sOHE5NW5DQnJOZzZUZ3JUZ05EdlRrVld0OGcwNHBab2tieC1jZEs3N2hJN29BWTUydlRNTzhUeGNrZ252Q0RRbDVvdXVhQXU0d0VrVlR4M3VjZllTaXF3R25jRW9fMExLMHN3RHNfeEw2TVVYNElBZ2MxdEIzYTQ?oc=5",
+      "source": "Forex Factory",
+      "category": "macro",
+      "signal": "capital-positive",
+      "reason": "Output & margin expansion decoupling from payroll growth",
+      "published": "2026-12-23T14:33:41Z",
+      "summary": "US Gross Domestic Product (Third Estimate), Corporate Profits (Revised Estimate), and GDP by Industry, Third Quarter 2026 Forex Factory"
+    },
+    {
+      "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+      "link": "http://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "source": "BEA Macro Releases",
+      "category": "macro",
+      "signal": "capital-positive",
+      "reason": "Output & margin expansion decoupling from payroll growth",
+      "published": "2026-12-23T13:30:00Z",
+      "summary": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026 (July, August, and September), according to the third estimate released today by the U.S. Bureau of Economic Anal…"
+    },
+    {
+      "title": "Personal Income and Outlays, November 2026",
+      "link": "http://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "source": "BEA Macro Releases",
+      "category": "fed",
+      "signal": "neutral",
+      "reason": "Macro / cost-of-capital policy shift affecting capex vs. hiring",
+      "published": "2026-12-23T13:30:00Z",
+      "summary": "Personal income increased $94.3 billion (0.3 percent at a monthly rate) in November, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)—personal income…"
+    },
     {
       "title": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
       "link": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/",
@@ -79,6 +220,16 @@
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-12-23T12:22:49Z",
       "summary": "First phase of the project will have a capacity of 135MW"
+    },
+    {
+      "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN2NfNTV5bFVuclBmd1M2dmY3T0hCSEk2aU9rUlBveW9Mb0RPVkRnVy1vamp6dzZmd3BCSTVUcER1TEVyWm1JWnJlbVRHS2NzTTRiVkJZUnJhc2NadDZSS2RrSnZoVzRkRjUxQ0tLWml6THhUamdHNFdQRVlObE42SGRzaFpybTJncFV2bm9kRFI4Mk9VOG9fVDFrY1FTUWlPcEtOelF4clUySmJ0RUM5RjllcFRlVlZUWkRidmtObl9ucVF5eE5PdW5uU2U5Mlp3SzV4NEFadGRsZw?oc=5",
+      "source": "MarketWatch",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-23T12:20:00Z",
+      "summary": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet. MarketWatch"
     },
     {
       "title": "eBay plans 24.9MW data center in Carson City, Nevada",
@@ -149,156 +300,6 @@
       "reason": "Direct headcount reduction / AI substitution compressing labor share",
       "published": "2026-12-22T22:48:00Z",
       "summary": "A new California law will require companies to disclose AI-related layoffs KALW"
-    },
-    {
-      "title": "Nvidia’s $300 billion day meets a 331-0 vote — and a $150 billion dip",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWUhQU3hDSFl3UlJ3cG1SUTNGNDRoOXVOaldPajZ3eHJmX2tvTE1vRGtuck5iWkIzQndSTUgxbEY3cGQ0N3dfZlZUUk1mMUFJSzBxMHFyV2NNcGM0bTBnaTdjbmFMcGk2NG16bzZJcmg3VGpEMXNpYko2ZmRodkptTEhhQ1NWTGFNX2haTEpqaEMwdzVtUVJIV3RoU1NJTlN5MFZLTnEyTXB5VFBOMERuRUYwakhpcUVfOFp5V2xHcmJCdTQ?oc=5",
-      "source": "Fortune",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-22T21:45:00Z",
-      "summary": "Nvidia’s $300 billion day meets a 331-0 vote — and a $150 billion dip Fortune"
-    },
-    {
-      "title": "Senator Baldwin Calls on Trump Admin to Investigate Skyrocketing Fertilizer Prices, Corporate Profits",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZm84YzNXdXdUYzNkZllKYjFwRUNMZU03eDBwdVJPa29yc2g3WnNYNHN3akhBMlM4SXAwWm5aSFY2a0NxTk50MHBrRjE3bUhCTTlZcXIwVU1xT3Q5WXY4RFZOYk11Z3hVQTh0Y3MzUC1UM3BGZVNmT1N6bUg0QlRJU3JrZU9ma3p1MmhiZUtGWUJSVmtaZ1ctV085X2p5YlMwUml6YW80REdEd3I2N0gzaGNmcXBTN3J2TjFwQ3c0ZnpBMTItM1JDLXpWWUR3Nm5IUE5SNEJlRm0?oc=5",
-      "source": "Urban Milwaukee",
-      "category": "macro",
-      "signal": "capital-positive",
-      "reason": "Output & margin expansion decoupling from payroll growth",
-      "published": "2026-12-22T19:03:00Z",
-      "summary": "Senator Baldwin Calls on Trump Admin to Investigate Skyrocketing Fertilizer Prices, Corporate Profits Urban Milwaukee"
-    },
-    {
-      "title": "Nebius signs $778m GPU deal with State of Israel",
-      "link": "https://www.datacenterdynamics.com/en/news/nebius-signs-778m-gpu-deal-with-state-of-israel/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-22T17:38:45Z",
-      "summary": "Part of broader move to boost Israeli AI capabilities"
-    },
-    {
-      "title": "UK government could pause post-2030 grid connection offers, threatening data center development",
-      "link": "https://www.datacenterdynamics.com/en/news/uk-government-could-pause-post-2030-grid-connection-offers-threatening-data-center-development-report/",
-      "source": "report",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-22T17:10:32Z",
-      "summary": "Could be announced as early as Thursday"
-    },
-    {
-      "title": "DataOne hit with $2m fine for operating gas generators at Vineland, New Jersey, data center without a permit",
-      "link": "https://www.datacenterdynamics.com/en/news/dataone-hit-with-2m-fine-for-operating-gas-generators-at-vineland-new-jersey-data-center-without-a-permit/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-22T16:28:24Z",
-      "summary": "Firm is building data center for neocloud Nebius"
-    },
-    {
-      "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3TTk1d3djQmt2RXBOdjBOX25iZXBvbXhmeS15ekZCN2JxZGU1WE9vWGxRVjMweUs3VDU3TUR0MEM0TFhoYk5lcTRLYjJUUS05OUxWa2RjeXhzWDU4QUpxeDNpV2JJeG1YTVU4ekdfX1l0TkdUT3pHdUpGZ2p4enc?oc=5",
-      "source": "The Guardian",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Entry-level cognitive hiring compression as firms automate routine work",
-      "published": "2026-12-22T16:03:00Z",
-      "summary": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’ The Guardian"
-    },
-    {
-      "title": "EIA: Data center demand drives planned 1GW expansion of US nuclear capacity through uprates",
-      "link": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
-      "published": "2026-12-22T14:44:01Z",
-      "summary": "Number could in fact be much bigger"
-    },
-    {
-      "title": "AI layoffs could deprive the UK of enough tax to pay all the bills",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaF9UNUc5U3Yya2x4R19yck5oV0hoTUF2LVJPMDNvY0pCMU9iY1lBb0lEOTVrVDdrOVhnSXpzNm9vbHN6UE0xY3RRcU9QT2dyLV9GWXBoZ0xNQUV5NmRQYmVxazlrbUV1ZTJVQXVOX2Q3WTQ0RFBDeFFQWmZjLUFUSUhDU1dWc1ZuOHV3Szh4dFZ0elFIOElWQ21uNE1mQ2UxV0tTZ0NGRjNzSElaZzRzT1VZZ2FHYzB4Vm9mRHdVSXA?oc=5",
-      "source": "The Register",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-22T13:30:00Z",
-      "summary": "AI layoffs could deprive the UK of enough tax to pay all the bills The Register"
-    },
-    {
-      "title": "Investors See AI Capex Peaking by 2028, Barclays Survey Shows",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPamZUcnpEdU9uaVZKTXBWMTFuYU52cXJpamJoZXoyZXBmSk96ZjExVzhaNEtmUjRRd251TkQ2MW84ZjNEUk5aMDVKRURQWE5HNjVtOEdKTVZTelM0R1BWODMzM0RXZEZYV0tSNllxUGJsSGhFNXZSUEs4RS1KbTZMNTJEMG9vV2xucWROTFpLeVRWRlU3ZktsMTdMdzd5TlViVmRGWW84c3JERXctdHJqZQ?oc=5",
-      "source": "Bloomberg",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-22T12:35:09Z",
-      "summary": "Investors See AI Capex Peaking by 2028, Barclays Survey Shows Bloomberg"
-    },
-    {
-      "title": "Rocket firm Blue Origin closes $10bn+ funding round",
-      "link": "https://www.datacenterdynamics.com/en/news/rocket-firm-blue-origin-closes-10bn-funding-round/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-22T11:06:39Z",
-      "summary": "Nvidia and OpenAI among backers of Bezos's SpaceX competitor"
-    },
-    {
-      "title": "EXPLAINER - Why US data center spending has surged nearly 11-fold in 5 years",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2dlTkd3MkZLMXY0dElRamJENzdoMzdvSjRWOWVmYlpCYk5CQmJINm94ZHhYSzVNVEItQzdyWWF2TjdLMjBNV0NMYmptS3JZMVFlWVRGR2t2R3BkeVloOVpDOTBzY050aW15VWdGcVZBVWx1RlJfb21hV1JfQVFGSHd5bTM3anZWeWRMVzZCYURoT2xwc05CTGxKTHdYTVFJNDBfYnhrYUNjYm9pc293Zg?oc=5",
-      "source": "Anadolu Ajansı",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-22T08:51:05Z",
-      "summary": "EXPLAINER - Why US data center spending has surged nearly 11-fold in 5 years Anadolu Ajansı"
-    },
-    {
-      "title": "2027 Market Outlook: The Shortening Shelf Life Of Corporate Profits (NYSEARCA:SPY)",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNajdEYW5XdWJwWGs1N3RsbUVyMlg0eUJSNG9WbHBicDlRNWVUZ3ViTDZBSzlBc1Y4WUx5T0FRZlJ1VTlNQVE1QkFEbUJfMGlaUE03dlgxNHZMUkYwU3A5bW5VUU1lWXNkN2Y5WGJ5MVdUQ1hJVE90ak1pQmt2SDl1VmxURVZldHVpUGhiUUhSb1otd3RQQVg3SFFoVW1WSlZGMXJGSzhB?oc=5",
-      "source": "Seeking Alpha",
-      "category": "macro",
-      "signal": "capital-positive",
-      "reason": "Output & margin expansion decoupling from payroll growth",
-      "published": "2026-12-21T21:45:58Z",
-      "summary": "2027 Market Outlook: The Shortening Shelf Life Of Corporate Profits (NYSEARCA:SPY) Seeking Alpha"
-    },
-    {
-      "title": "$45 Billion Data Center Collapses in on Itself During High Winds",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMUFUdGthNmlFYzV4Z0dVVzFaV1hxUWFvZ0NRS1U1SDR4TTVFMjZ2d1habXZUWlhKY1BNZWdac3V3dW5zQ0RuaFJ1ZWFmMWZpYldiaW5ESEtJWUM0TXBneGJIZTNremJISVlxVmdkSktuX2tlRm5MdF9QaG9tbUttemlVTDY?oc=5",
-      "source": "Futurism",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-21T21:18:45Z",
-      "summary": "$45 Billion Data Center Collapses in on Itself During High Winds Futurism"
-    },
-    {
-      "title": "The White House's new AI jobs hub sees no mass layoffs. Stanford data shows young workers 19% behind",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtdkpDZ0NoSlNJWGVLa18yTE50c2xXWkpTTmVDbHRVRDI2T3h4NVl3Q04wN0Rqc0NFMFBmdVByV01iRkg2RXdIR01kQzczVjZGZXZRMGJZcHZ6UXlham9ZV3g5Z3dwelFudUpIdjlyb1huLXJoZHlRMEYxYw?oc=5",
-      "source": "Fortune",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-21T16:27:00Z",
-      "summary": "The White House's new AI jobs hub sees no mass layoffs. Stanford data shows young workers 19% behind Fortune"
-    },
-    {
-      "title": "EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZlpidzhSSm5NX2FEbWJRd3NCNUNPRUFWZG1QWUpqb25Zb1E4RlRIOU1mOW5KZ1BSOHJXeTBFNjlseFZEYUZOYTRnWUgtd2steUE2V3dNb2xTSFdBdXo3ZEJoQkF3UUN1Q3Nhb1dFY2tRRUxzMmdob0tySHJsM2I2N25vcG5yRURsOUpfQWlsVV84dnl1ZC1oclZ0eXdoODNHZmZB?oc=5",
-      "source": "WSJ",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-21T13:36:00Z",
-      "summary": "EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal WSJ"
     }
   ]
 }

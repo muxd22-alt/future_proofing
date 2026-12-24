@@ -1,6 +1,6 @@
 {
   "as_of": "2026-07-01",
-  "generated_at": "2026-12-23T13:21:34Z",
+  "generated_at": "2026-12-24T13:30:16Z",
   "stale": false,
   "source": "FRED (fredgraph CSV / FRED API)",
   "fred_api_used": true,
@@ -1321,7 +1321,7 @@
       "stats": {
         "latest": {
           "date": "2026-07-01",
-          "value": 4419.035
+          "value": 4424.05
         },
         "prev_month": {
           "date": "2026-04-01",
@@ -1331,8 +1331,8 @@
           "date": "2025-07-01",
           "value": 3590.334
         },
-        "delta_1m_pct": 3.25,
-        "delta_12m_pct": 23.081,
+        "delta_1m_pct": 3.367,
+        "delta_12m_pct": 23.221,
         "observations": 319,
         "frequency": "quarterly"
       },
@@ -2611,7 +2611,7 @@
         },
         {
           "date": "2026-07-01",
-          "value": 4419.035
+          "value": 4424.05
         }
       ]
     },
@@ -13816,7 +13816,7 @@
       "stats": {
         "latest": {
           "date": "2026-07-01",
-          "value": 0.4143
+          "value": 0.4148
         },
         "prev_month": {
           "date": "2026-04-01",
@@ -13826,8 +13826,8 @@
           "date": "2025-07-01",
           "value": 0.3492
         },
-        "delta_1m_pct": 2.565,
-        "delta_12m_pct": 18.653,
+        "delta_1m_pct": 2.681,
+        "delta_12m_pct": 18.788,
         "observations": 82,
         "frequency": "quarterly"
       },
@@ -14158,7 +14158,7 @@
         },
         {
           "date": "2026-07-01",
-          "value": 0.4143
+          "value": 0.4148
         }
       ]
     },
@@ -14243,7 +14243,7 @@
         184.96,
         193.01,
         209.22,
-        216.02
+        216.26
       ],
       "wage_bill": [
         100.0,
@@ -14298,8 +14298,8 @@
     "labor_share_change_12m_pct": -2.073,
     "profits_vs_wages_ratio_latest": {
       "date": "2026-07-01",
-      "value": 0.4143
+      "value": 0.4148
     },
-    "profits_vs_wages_ratio_change_1m_pct": 2.565
+    "profits_vs_wages_ratio_change_1m_pct": 2.681
   }
 }
