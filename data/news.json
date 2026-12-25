@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:30:20Z",
+  "generated_at": "2026-12-25T13:20:07Z",
   "max_age_days": 7,
   "feeds": [
     {
@@ -48,19 +48,29 @@
       "url": "https://news.google.com/rss/search?q=(%22labor%20share%22%20OR%20%22wage%20growth%22%20OR%20%22corporate%20profits%22%20OR%20%22worker%20productivity%22%20OR%20%22nonfarm%20payrolls%22)%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "items_returned": 10,
-      "entries_seen": 51
+      "entries_seen": 50
     }
   ],
   "feed_failures": 0,
   "carried_over": false,
   "counts": {
+    "macro": 4,
     "ai_capex": 13,
-    "labor": 7,
-    "macro": 3,
-    "fed": 1
+    "labor": 5,
+    "fed": 2
   },
   "total": 24,
   "items": [
+    {
+      "title": "Opinion: Corporate profits remain in the shadows, costing Canada billions as Ottawa fails to act",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSEJFdTRaa1diV04xWTEtcVcyZ0VXYTV5cWYyMXh2WlpURzNvTnhxcmNYZ1NPSi1CaEx1VERKWHFqWkg2SW5TTlJnQjBBLXR4VWkwdmVDSnRCSGxDZEpLNXhTTHdwcjdxaURmM0ZyczBLbE9pd1A0X2FnLUdYVnRiNGNwaVl5QmUyNl9VdjdGNDE2aUprWTZhS0MxeFhMM1NhcFVtNGNxRmU1N2pBYURqQzZGR0JIZjF3dmppOVhzZ3dKU0xxZ3c?oc=5",
+      "source": "The Globe and Mail",
+      "category": "macro",
+      "signal": "capital-positive",
+      "reason": "Output & margin expansion decoupling from payroll growth",
+      "published": "2026-12-24T11:00:00Z",
+      "summary": "Opinion: Corporate profits remain in the shadows, costing Canada billions as Ottawa fails to act The Globe and Mail"
+    },
     {
       "title": "Megaspeed to face criminal charges in Singapore",
       "link": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/",
@@ -92,16 +102,6 @@
       "summary": "139 percent higher than the 6.8GW deficit that it recorded in its previous auction in July"
     },
     {
-      "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUVlVRUVxeC14N09QYzVZOVBjWjFXTG1YSmROZDB0M19wdXpQMFdsX1lCOWhUV2x2X29ncWhDbWxGWG13OFp1cnI2cjJPemF3Y3cxeUVTYVpHOUJWWkhMWWt0SlV3eDl0RTZTb3VqMGlIX2twRGFUVWgtQzJtcjczSGZlX3RZbWNCZ2xoT2ozRE01ZWVTQnYzUWplNWdpRXdxTGpCc0cycWtZU3VQS0ZWdndQWHhxOWNZY3JBNXZHZWFlS1B1clVkeGlBdnB5M0k0ZHpBbXBJNmUtbzkzSlhwMzV1anpWSWQtR0ZnczNoUjl4SXR5U092UURfNjh1YlVN?oc=5",
-      "source": "Yahoo Tech",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-23T23:19:56Z",
-      "summary": "Tech layoffs tracker 2026: All the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others Yahoo Tech"
-    },
-    {
       "title": "Japan's consumer spending falls despite 5% wage growth",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVy14RFpzMDJjNExINE5DNm0ydHp0XzQxYm15TUxfUDFfSXY5cEhUdlFyUGFUeU1lYWtmTTZoc1ZLZU5US2hpRTVWLThmZy14SEtHZXZQM09keDZpMWplOTd6UmN0SThnQ1BMSzdoYTZ2YmJ5bi1WQWxWdzB1aVNDNUpBQ3lDLVRXWmdiSHUxYUpveUdJYjlSSU5KeHByb2s4elRtSkdaZDRRTlZSOFE?oc=5",
       "source": "NewsBreak: Local News & Alerts",
@@ -122,6 +122,16 @@
       "summary": "Senator Baldwin Calls on Trump Admin to Investigate Skyrocketing Fertilizer Prices, Corporate Profits American Ag Network"
     },
     {
+      "title": "Elon Musk's Massive Chip Spending Puts Nvidia in a Bind",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ2tSbXlabHFLTzNCcVF6Z1hraGpiSkU5RUk2RXJ1ZXFDcS1DS2VhbVh5dkQ1SjBkenRydW51Ql80REp6T0tBUmpzV0FrOENTNjhUU1VXR1BqRHM2aVZFS1dUOUVERFNCbUdPVjJtMGdsUS05cS03MmRVOFd1ZHd2eFBFTHdaODBIcmVWSEZJR3cwbll1Q3p6SWozVHI?oc=5",
+      "source": "Yahoo Finance",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-23T21:18:55Z",
+      "summary": "Elon Musk's Massive Chip Spending Puts Nvidia in a Bind Yahoo Finance"
+    },
+    {
       "title": "Entry-level workers are already feeling AI in the job market",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQk1iZ0lpUm1kTC1tYk1WMkJPU1MtUk1oSTJzbGJOU3Nvc2V0dk9Zajhkbm5EaGNMZE1PeWxJUzlYY2swYUt3ZGFfamo4ZDJMMWZWXzVFODdpV3VHaDdrQ1FFOEhBYkxtckVXWXJIdVUweGNvRHZoaS0xakZnYkNPV0Ezb3hyZw?oc=5",
       "source": "NBC News",
@@ -132,6 +142,16 @@
       "summary": "Entry-level workers are already feeling AI in the job market NBC News"
     },
     {
+      "title": "AI Is Killing Entry-Level Jobs. Give Gen Z Real Power or Watch Them Build Your Competitor.",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWXVQQmJSenMyVC00RGVYQTdpbHRMSlBUc3pKcjRzZHBqV0s4b1VmYkRmdnBXZDdQU0hfdzNmZEF4R2hTZlRNMW1aZ2pCc0RnLUNETnFWRDFZVC1NYVFNS2RmYXZkWkIyRHRoa1RLdWotcDUzQzN6bkEydkZsUVRYQzdXdlJsUUlPLVdOc2Uyd0pKQzM1MEhYUFFTZ3hZMTBzUUhoNm12aFBkZFptRXdWOVgzWWVkOEtvNGhMbFRlZ09ibUI1UFlJZEZaRQ?oc=5",
+      "source": "Entrepreneur",
+      "category": "labor",
+      "signal": "capital-positive",
+      "reason": "Entry-level cognitive hiring compression as firms automate routine work",
+      "published": "2026-12-23T16:30:00Z",
+      "summary": "AI Is Killing Entry-Level Jobs. Give Gen Z Real Power or Watch Them Build Your Competitor. Entrepreneur"
+    },
+    {
       "title": "Private-Sector Wage Growth Just Hit a Nearly 6-Year Low. Government Payroll Growth Is Moving in the Opposite Direction.",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRFZCbDFTaGxTUS10UTFYMTE0SUZXQ1M3WGNpWDFIOU5CWUNnU1pxeTVqYlVzNHlDUmluNHpVbUxoTmdmcUpXNmhFZ3gwVVpkMm1ya05HVmdhX3I1RmVQZ2JhSVpUTlQyclhNNFdQeU1JMUVTT3QySmJLSWhvcFdIV2VRbmd6cDdEYnZCT2wtQ3FwQXJ6NXJlenczSzJKWllWMHNxbnI1MzFhMkxXUEcyd1hkYWZja3N6dXk3b21oczVjRmQtTkU5alBxMWdhTFN5RDdQQmd2Q3RIMmJHcGgtWEkyVUMzZ1BJMEtlVHBfYlNIMzg?oc=5",
       "source": "24/7 Wall St.",
@@ -140,16 +160,6 @@
       "reason": "Wage or bargaining-power resilience supporting labor income share",
       "published": "2026-12-23T16:13:00Z",
       "summary": "Private-Sector Wage Growth Just Hit a Nearly 6-Year Low. Government Payroll Growth Is Moving in the Opposite Direction. 24/7 Wall St."
-    },
-    {
-      "title": "SpaceX's Reported $250 Billion Nvidia Chip Buying Plan Includes Discounts And Priority Access",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWWpSMWgwWGRXYVN2Vk5CdDZOQnhyS2tPbzNQSGNqcGNnTmpKc1pFN25kaVVtZ3FmeUhGcnhWUTRMOGwzeWR2SzZzZFB2Y0NXNmRWTU1WcmZMWWFvMGI3dHRTWkdFZjZmS1Z6RTNWYUxFakp0UkR3UU9PVy0xSUNWSXRBU0U3b2tVSVNyazMtOHJuQkxpYW5yazFXZ3NFX0EzWF9FLURnYjhVOUlzMEIxbENVdnpaSnpHd0VjZUVMRzJ4MGpGMkhWYm9OcnU2X1pGUy1laEo4M2JETVFqMmc?oc=5",
-      "source": "Forbes",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-23T15:36:32Z",
-      "summary": "SpaceX's Reported $250 Billion Nvidia Chip Buying Plan Includes Discounts And Priority Access Forbes"
     },
     {
       "title": "Data center contractors aren’t short on work, they’re short on visibility",
@@ -262,6 +272,16 @@
       "summary": "Comments follow a visit by an Nvidia-led delegation earlier this month to the cities of Elbasan and Durrës"
     },
     {
+      "title": "The “Trickle” Never Came: Why Workers’ Share of GDP Has Fallen Back to 1929 Levels",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pOWl6UWdzUmxQMlJsTmxSNlRXdGVVTmM1X3VnZThaX1E3SFFZRTVLc0lGSTRGNmFCY0tzZjdHeVFPbWtNWjNna3ltamVYSE1WWHc?oc=5",
+      "source": "Emerald Book",
+      "category": "fed",
+      "signal": "neutral",
+      "reason": "Macro / cost-of-capital policy shift affecting capex vs. hiring",
+      "published": "2026-12-23T10:59:37Z",
+      "summary": "The “Trickle” Never Came: Why Workers’ Share of GDP Has Fallen Back to 1929 Levels Emerald Book"
+    },
+    {
       "title": "Lessons learned when AI-driven layoffs backfire",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTFlKbndRMFhMLWlOUHE3ZmdiNzZRak02QzgwWUduMDIwOFNaMzQ4UzRVUlNYQWl5T2ZQdnFMSVV4T1Q0MnEyZjRXOElkYWJiaU9NXzQxMnVqemNVcmFmTHFrTlNTYlFlUUlPSzU4TGp2RUhyd01ycVJsWVhXOVdEbmRWQ0dXYXB1a2xHZkRZMVpBdw?oc=5",
       "source": "CIO",
@@ -280,26 +300,6 @@
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-12-23T06:00:01Z",
       "summary": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker CNBC"
-    },
-    {
-      "title": "The year in layoffs and job cuts: AI is having no impact (yet)",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRDM0aDFMcTRkQ3lMOHEzeGZGblV2YTZ3Q3YzMDVYNmpia20xTFh0LThBUVZtclpFUDVpTVZqTGJmTVQ4LTFQaFg1TExPVVl5d0ptdWNkZU5RUC1YU2lwVXIwd043Q0hnNGxxV0lNSm93OXpjTHhRQVFUY3M4UnpZT29Gd05tSzVGakh1bVVYV1p6cUdoU1MzZ2poTjZPT3hMRzZKQTI1MHkwMFV5eWc?oc=5",
-      "source": "Light Reading",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-22T23:53:53Z",
-      "summary": "The year in layoffs and job cuts: AI is having no impact (yet) Light Reading"
-    },
-    {
-      "title": "A new California law will require companies to disclose AI-related layoffs",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOb1RGOUo2X2k2U0dqN0swWmQ0RWlLUXdueVdncEYxU2hmUC1kYWNZVFVYZTNSSVdNQUlyM0Q3OWd4Y1RTSno5VUItM29DNDdheVQ1RzYxcjExeFBlZ05XZHc0SDhZbzhKNk50dzVQMjNadFlLLWhlVmRnTnQzeEZkNW9XdlI0SHdIVHo0cVM1WWtYX1lxUWE4ZVhPdUs4VVFSMzhDM1pWdTctSC1aOFdPSjZxN0ZzX3k0WkI3Qw?oc=5",
-      "source": "KALW",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-22T22:48:00Z",
-      "summary": "A new California law will require companies to disclose AI-related layoffs KALW"
     }
   ]
 }
