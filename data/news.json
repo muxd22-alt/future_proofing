@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:20:07Z",
+  "generated_at": "2026-12-26T12:39:40Z",
   "max_age_days": 7,
   "feeds": [
     {
@@ -48,28 +48,28 @@
       "url": "https://news.google.com/rss/search?q=(%22labor%20share%22%20OR%20%22wage%20growth%22%20OR%20%22corporate%20profits%22%20OR%20%22worker%20productivity%22%20OR%20%22nonfarm%20payrolls%22)%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "items_returned": 10,
-      "entries_seen": 50
+      "entries_seen": 52
     }
   ],
   "feed_failures": 0,
   "carried_over": false,
   "counts": {
-    "macro": 4,
+    "labor": 6,
     "ai_capex": 13,
-    "labor": 5,
+    "macro": 3,
     "fed": 2
   },
   "total": 24,
   "items": [
     {
-      "title": "Opinion: Corporate profits remain in the shadows, costing Canada billions as Ottawa fails to act",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSEJFdTRaa1diV04xWTEtcVcyZ0VXYTV5cWYyMXh2WlpURzNvTnhxcmNYZ1NPSi1CaEx1VERKWHFqWkg2SW5TTlJnQjBBLXR4VWkwdmVDSnRCSGxDZEpLNXhTTHdwcjdxaURmM0ZyczBLbE9pd1A0X2FnLUdYVnRiNGNwaVl5QmUyNl9VdjdGNDE2aUprWTZhS0MxeFhMM1NhcFVtNGNxRmU1N2pBYURqQzZGR0JIZjF3dmppOVhzZ3dKU0xxZ3c?oc=5",
-      "source": "The Globe and Mail",
-      "category": "macro",
+      "title": "Young South Koreans fear AI will eliminate entry-level jobs",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNakdtQmtaZ1BaVkF4bmk4Q2NyTjEtTG43bHNXajhOWlNNTS1DZnl1cENrMHNBaklMcWZlaU5UT2tOMG9GSU5nZ2tISDRlbTZXU1IyRHN4YmFQRDB2WVZiRXhNX2NwNXdkc0Q1bnFIRE1iMUFHMU04OGNVWnBpZkJpVHRqay1QMTRuUjMyRHBB0gGTAUFVX3lxTE94aS1FYVBSTXJoVXZRX0cyMXBReUxEeS1qVDMtNWgyekNYalJmT0J2Vm5GX1hVRHJUTkNQby1tRTE5Y1NiNzF0YWs4QmhSUzFmNkEwcHJfT2x3Nmo1OE54LU8wZ2syblJfZkpKczNTdmpGYTIzUXNKYUNEZDM0dFRPX3FwX2lKSTdhcU81bEZxclhFTQ?oc=5",
+      "source": "upi",
+      "category": "labor",
       "signal": "capital-positive",
-      "reason": "Output & margin expansion decoupling from payroll growth",
-      "published": "2026-12-24T11:00:00Z",
-      "summary": "Opinion: Corporate profits remain in the shadows, costing Canada billions as Ottawa fails to act The Globe and Mail"
+      "reason": "Entry-level cognitive hiring compression as firms automate routine work",
+      "published": "2026-12-24T21:22:07Z",
+      "summary": "Young South Koreans fear AI will eliminate entry-level jobs upi"
     },
     {
       "title": "Megaspeed to face criminal charges in Singapore",
@@ -108,7 +108,7 @@
       "category": "labor",
       "signal": "labor-positive",
       "reason": "Wage or bargaining-power resilience supporting labor income share",
-      "published": "2026-12-23T23:13:07Z",
+      "published": "2026-12-24T00:13:07Z",
       "summary": "Japan's consumer spending falls despite 5% wage growth NewsBreak: Local News & Alerts"
     },
     {
@@ -160,6 +160,16 @@
       "reason": "Wage or bargaining-power resilience supporting labor income share",
       "published": "2026-12-23T16:13:00Z",
       "summary": "Private-Sector Wage Growth Just Hit a Nearly 6-Year Low. Government Payroll Growth Is Moving in the Opposite Direction. 24/7 Wall St."
+    },
+    {
+      "title": "Elon Musk’s $250 Billion Nvidia Chip Buying Deal Includes Discounts And Priority Access, Report Says",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWWpSMWgwWGRXYVN2Vk5CdDZOQnhyS2tPbzNQSGNqcGNnTmpKc1pFN25kaVVtZ3FmeUhGcnhWUTRMOGwzeWR2SzZzZFB2Y0NXNmRWTU1WcmZMWWFvMGI3dHRTWkdFZjZmS1Z6RTNWYUxFakp0UkR3UU9PVy0xSUNWSXRBU0U3b2tVSVNyazMtOHJuQkxpYW5yazFXZ3NFX0EzWF9FLURnYjhVOUlzMEIxbENVdnpaSnpHd0VjZUVMRzJ4MGpGMkhWYm9OcnU2X1pGUy1laEo4M2JETVFqMmc?oc=5",
+      "source": "Forbes",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-23T15:36:32Z",
+      "summary": "Elon Musk’s $250 Billion Nvidia Chip Buying Deal Includes Discounts And Priority Access, Report Says Forbes"
     },
     {
       "title": "Data center contractors aren’t short on work, they’re short on visibility",
@@ -290,16 +300,6 @@
       "reason": "Direct headcount reduction / AI substitution compressing labor share",
       "published": "2026-12-23T10:04:18Z",
       "summary": "Lessons learned when AI-driven layoffs backfire CIO"
-    },
-    {
-      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BR21aVHV4dExpV3ppaUo0TGZPWmpCclY5Z3ZHbXJzZ0pOb215MjlvN2I1ZVR4RE9fY2xTYlRWaDBDSDZ0WWtzRWZGYWdUeEp3clhucjY2TnlQU3NkNnFkUVZjT0FVbW1NY2FaeE9tU2hlUnfSAXhBVV95cUxOZXBtY2pTZzNxeHZOTy1nVjQxUUFiZFJqeG5uaElSaFZyZmoyNVBsbnQwREcyZnc3Q292TTg2NnNHd1FBVVdhWXNWWnVhR2ZJc2s5RE9lbzNDQ05OTjdPTUppLWdwUGMwZ1oyLUlJUlVRZnZQVFhxTkQ?oc=5",
-      "source": "CNBC",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-23T06:00:01Z",
-      "summary": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker CNBC"
     }
   ]
 }
