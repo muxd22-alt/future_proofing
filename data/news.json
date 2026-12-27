@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:39:40Z",
+  "generated_at": "2026-12-27T12:52:07Z",
   "max_age_days": 7,
   "feeds": [
     {
@@ -48,15 +48,15 @@
       "url": "https://news.google.com/rss/search?q=(%22labor%20share%22%20OR%20%22wage%20growth%22%20OR%20%22corporate%20profits%22%20OR%20%22worker%20productivity%22%20OR%20%22nonfarm%20payrolls%22)%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "items_returned": 10,
-      "entries_seen": 52
+      "entries_seen": 53
     }
   ],
   "feed_failures": 0,
   "carried_over": false,
   "counts": {
     "labor": 6,
-    "ai_capex": 13,
-    "macro": 3,
+    "macro": 4,
+    "ai_capex": 12,
     "fed": 2
   },
   "total": 24,
@@ -70,6 +70,16 @@
       "reason": "Entry-level cognitive hiring compression as firms automate routine work",
       "published": "2026-12-24T21:22:07Z",
       "summary": "Young South Koreans fear AI will eliminate entry-level jobs upi"
+    },
+    {
+      "title": "Opinion: Corporate profits remain in the shadows, costing Canada billions as Ottawa fails to act",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSEJFdTRaa1diV04xWTEtcVcyZ0VXYTV5cWYyMXh2WlpURzNvTnhxcmNYZ1NPSi1CaEx1VERKWHFqWkg2SW5TTlJnQjBBLXR4VWkwdmVDSnRCSGxDZEpLNXhTTHdwcjdxaURmM0ZyczBLbE9pd1A0X2FnLUdYVnRiNGNwaVl5QmUyNl9VdjdGNDE2aUprWTZhS0MxeFhMM1NhcFVtNGNxRmU1N2pBYURqQzZGR0JIZjF3dmppOVhzZ3dKU0xxZ3c?oc=5",
+      "source": "The Globe and Mail",
+      "category": "macro",
+      "signal": "capital-positive",
+      "reason": "Output & margin expansion decoupling from payroll growth",
+      "published": "2026-12-24T11:00:00Z",
+      "summary": "Opinion: Corporate profits remain in the shadows, costing Canada billions as Ottawa fails to act The Globe and Mail"
     },
     {
       "title": "Megaspeed to face criminal charges in Singapore",
@@ -103,13 +113,13 @@
     },
     {
       "title": "Japan's consumer spending falls despite 5% wage growth",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVy14RFpzMDJjNExINE5DNm0ydHp0XzQxYm15TUxfUDFfSXY5cEhUdlFyUGFUeU1lYWtmTTZoc1ZLZU5US2hpRTVWLThmZy14SEtHZXZQM09keDZpMWplOTd6UmN0SThnQ1BMSzdoYTZ2YmJ5bi1WQWxWdzB1aVNDNUpBQ3lDLVRXWmdiSHUxYUpveUdJYjlSSU5KeHByb2s4elRtSkdaZDRRTlZSOFE?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX3NISWk1c2NkRjFuYTFFR0VwQ2hMbHZwX2dLcnpmdm5Cd3prMV9DeHM3Y3o0TGZrMHlob1lLN1BRcmpDUHQzTUd2S1NCV2NPZXotcVhPbzg0SnRGTnoxc3lzclBncTRVWGFGZTBsSEpNaTZLbVcydTY5SjA4VUFHLU5vMWJiZ9IBiwFBVV95cUxNdTBvdnFjMklIOWxDbExraC1sS3lwQmNhREFWLXJucUIxdFVwMlV3Y2l1Y0lTRFMzYjQtNkZSaV9rOWJ2cjZPbE9sRUNyWkRmY1pqUVZDUFFpbHRUeUxWNVd3Y1Rua0pMVVZGTllYU0ZFYjU3RXJxbHl6SzJEbDU3NTJlWTY2U2xObzAw?oc=5",
+      "source": "upi",
       "category": "labor",
       "signal": "labor-positive",
       "reason": "Wage or bargaining-power resilience supporting labor income share",
-      "published": "2026-12-24T00:13:07Z",
-      "summary": "Japan's consumer spending falls despite 5% wage growth NewsBreak: Local News & Alerts"
+      "published": "2026-12-23T23:07:37Z",
+      "summary": "Japan's consumer spending falls despite 5% wage growth upi"
     },
     {
       "title": "Senator Baldwin Calls on Trump Admin to Investigate Skyrocketing Fertilizer Prices, Corporate Profits",
@@ -120,16 +130,6 @@
       "reason": "Output & margin expansion decoupling from payroll growth",
       "published": "2026-12-23T22:17:11Z",
       "summary": "Senator Baldwin Calls on Trump Admin to Investigate Skyrocketing Fertilizer Prices, Corporate Profits American Ag Network"
-    },
-    {
-      "title": "Elon Musk's Massive Chip Spending Puts Nvidia in a Bind",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ2tSbXlabHFLTzNCcVF6Z1hraGpiSkU5RUk2RXJ1ZXFDcS1DS2VhbVh5dkQ1SjBkenRydW51Ql80REp6T0tBUmpzV0FrOENTNjhUU1VXR1BqRHM2aVZFS1dUOUVERFNCbUdPVjJtMGdsUS05cS03MmRVOFd1ZHd2eFBFTHdaODBIcmVWSEZJR3cwbll1Q3p6SWozVHI?oc=5",
-      "source": "Yahoo Finance",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-23T21:18:55Z",
-      "summary": "Elon Musk's Massive Chip Spending Puts Nvidia in a Bind Yahoo Finance"
     },
     {
       "title": "Entry-level workers are already feeling AI in the job market",
@@ -162,14 +162,14 @@
       "summary": "Private-Sector Wage Growth Just Hit a Nearly 6-Year Low. Government Payroll Growth Is Moving in the Opposite Direction. 24/7 Wall St."
     },
     {
-      "title": "Elon Musk’s $250 Billion Nvidia Chip Buying Deal Includes Discounts And Priority Access, Report Says",
+      "title": "SpaceX's Reported $250 Billion Nvidia Chip Buying Plan Includes Discounts And Priority Access",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWWpSMWgwWGRXYVN2Vk5CdDZOQnhyS2tPbzNQSGNqcGNnTmpKc1pFN25kaVVtZ3FmeUhGcnhWUTRMOGwzeWR2SzZzZFB2Y0NXNmRWTU1WcmZMWWFvMGI3dHRTWkdFZjZmS1Z6RTNWYUxFakp0UkR3UU9PVy0xSUNWSXRBU0U3b2tVSVNyazMtOHJuQkxpYW5yazFXZ3NFX0EzWF9FLURnYjhVOUlzMEIxbENVdnpaSnpHd0VjZUVMRzJ4MGpGMkhWYm9OcnU2X1pGUy1laEo4M2JETVFqMmc?oc=5",
       "source": "Forbes",
       "category": "ai_capex",
       "signal": "capital-positive",
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-12-23T15:36:32Z",
-      "summary": "Elon Musk’s $250 Billion Nvidia Chip Buying Deal Includes Discounts And Priority Access, Report Says Forbes"
+      "summary": "SpaceX's Reported $250 Billion Nvidia Chip Buying Plan Includes Discounts And Priority Access Forbes"
     },
     {
       "title": "Data center contractors aren’t short on work, they’re short on visibility",
@@ -190,16 +190,6 @@
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-12-23T15:06:54Z",
       "summary": "CEO says AI complex as big as a third of Manhattan may open in Q1 2027"
-    },
-    {
-      "title": "US Gross Domestic Product (Third Estimate), Corporate Profits (Revised Estimate), and GDP by Industry, Third Quarter 2026",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbjdxRTlETkFaOTJfZmRBV1UtUXUySXhEWEtfVWVHWXc0eVJSd0wyUzMwZ0JGX2Y5NzZvQmoxaGRZZjhrSlJlU1ZlcmtseWFhcVVWRU12blNORjhweWh5VkFIUkdNcUl4LUZkZllLSUtFWlc2Ti13c3hRTm9XQ25kSmh2c3hzc1lqY18zOUtzaTctYTI4eklrOWNFSjZ4WUU2dmfSAacBQVVfeXFMUDljMzRaUk9yVWZpdVFVSUhHcjUwOHZyMnlHcU52SGRqd2JBcjRYMG5sOHE5NW5DQnJOZzZUZ3JUZ05EdlRrVld0OGcwNHBab2tieC1jZEs3N2hJN29BWTUydlRNTzhUeGNrZ252Q0RRbDVvdXVhQXU0d0VrVlR4M3VjZllTaXF3R25jRW9fMExLMHN3RHNfeEw2TVVYNElBZ2MxdEIzYTQ?oc=5",
-      "source": "Forex Factory",
-      "category": "macro",
-      "signal": "capital-positive",
-      "reason": "Output & margin expansion decoupling from payroll growth",
-      "published": "2026-12-23T14:33:41Z",
-      "summary": "US Gross Domestic Product (Third Estimate), Corporate Profits (Revised Estimate), and GDP by Industry, Third Quarter 2026 Forex Factory"
     },
     {
       "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
@@ -230,6 +220,16 @@
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-12-23T13:14:29Z",
       "summary": "Will spend up to $6.1bn on the project"
+    },
+    {
+      "title": "US Gross Domestic Product (Third Estimate), Corporate Profits (Revised Estimate), and GDP by Industry, Third Quarter 2026",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbjdxRTlETkFaOTJfZmRBV1UtUXUySXhEWEtfVWVHWXc0eVJSd0wyUzMwZ0JGX2Y5NzZvQmoxaGRZZjhrSlJlU1ZlcmtseWFhcVVWRU12blNORjhweWh5VkFIUkdNcUl4LUZkZllLSUtFWlc2Ti13c3hRTm9XQ25kSmh2c3hzc1lqY18zOUtzaTctYTI4eklrOWNFSjZ4WUU2dmfSAacBQVVfeXFMUDljMzRaUk9yVWZpdVFVSUhHcjUwOHZyMnlHcU52SGRqd2JBcjRYMG5sOHE5NW5DQnJOZzZUZ3JUZ05EdlRrVld0OGcwNHBab2tieC1jZEs3N2hJN29BWTUydlRNTzhUeGNrZ252Q0RRbDVvdXVhQXU0d0VrVlR4M3VjZllTaXF3R25jRW9fMExLMHN3RHNfeEw2TVVYNElBZ2MxdEIzYTQ?oc=5",
+      "source": "Forex Factory",
+      "category": "macro",
+      "signal": "capital-positive",
+      "reason": "Output & margin expansion decoupling from payroll growth",
+      "published": "2026-12-23T12:31:00Z",
+      "summary": "US Gross Domestic Product (Third Estimate), Corporate Profits (Revised Estimate), and GDP by Industry, Third Quarter 2026 Forex Factory"
     },
     {
       "title": "Sovereign Green plots potential 1.2GW data center in Western Australia",
