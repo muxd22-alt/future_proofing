@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:52:07Z",
+  "generated_at": "2026-12-28T15:54:33Z",
   "max_age_days": 7,
   "feeds": [
     {
@@ -48,28 +48,88 @@
       "url": "https://news.google.com/rss/search?q=(%22labor%20share%22%20OR%20%22wage%20growth%22%20OR%20%22corporate%20profits%22%20OR%20%22worker%20productivity%22%20OR%20%22nonfarm%20payrolls%22)%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "items_returned": 10,
-      "entries_seen": 53
+      "entries_seen": 56
     }
   ],
   "feed_failures": 0,
   "carried_over": false,
   "counts": {
-    "labor": 6,
-    "macro": 4,
-    "ai_capex": 12,
-    "fed": 2
+    "ai_capex": 10,
+    "labor": 7,
+    "macro": 6,
+    "fed": 1
   },
   "total": 24,
   "items": [
     {
-      "title": "Young South Koreans fear AI will eliminate entry-level jobs",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNakdtQmtaZ1BaVkF4bmk4Q2NyTjEtTG43bHNXajhOWlNNTS1DZnl1cENrMHNBaklMcWZlaU5UT2tOMG9GSU5nZ2tISDRlbTZXU1IyRHN4YmFQRDB2WVZiRXhNX2NwNXdkc0Q1bnFIRE1iMUFHMU04OGNVWnBpZkJpVHRqay1QMTRuUjMyRHBB0gGTAUFVX3lxTE94aS1FYVBSTXJoVXZRX0cyMXBReUxEeS1qVDMtNWgyekNYalJmT0J2Vm5GX1hVRHJUTkNQby1tRTE5Y1NiNzF0YWs4QmhSUzFmNkEwcHJfT2x3Nmo1OE54LU8wZ2syblJfZkpKczNTdmpGYTIzUXNKYUNEZDM0dFRPX3FwX2lKSTdhcU81bEZxclhFTQ?oc=5",
-      "source": "upi",
+      "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+      "link": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
+      "published": "2026-12-28T11:40:31Z",
+      "summary": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem"
+    },
+    {
+      "title": "Economists Finally Agree: AI Is Killing Entry-Level Jobs. These Fixes May Help",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ05rcHRZbFd0MFFwaHBsQUlXTUNZRkZ0X2VHWmp2TTFTWVZTUG11RmJFRFNKWnctaXZQVC02YmZLbFVkaUxoT3kybW9qYVpjdzNsbi1HMzlSSlkxZnZidjMtRnlvdFhUc0EwQmtfVDZfM2FzUHNMcTRnSEVVMXB1MUVpaEpFb0NiNVhRRWhGb0g1bTN0b0E3cm1xVEszV3FOeEN5SEVXLXdYXzJqdXM2U1JqSDJfQkhkcHc?oc=5",
+      "source": "Inc.com",
       "category": "labor",
       "signal": "capital-positive",
       "reason": "Entry-level cognitive hiring compression as firms automate routine work",
-      "published": "2026-12-24T21:22:07Z",
-      "summary": "Young South Koreans fear AI will eliminate entry-level jobs upi"
+      "published": "2026-12-28T11:32:53Z",
+      "summary": "Economists Finally Agree: AI Is Killing Entry-Level Jobs. These Fixes May Help Inc.com"
+    },
+    {
+      "title": "Non-EU workers lift Belgium's foreign labor share to record 16%",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNVVwdHREbDh1OHhYRy1pYzRIOG0tYkF4Nzk1TF9rVk9xX3NJZi1YLTZaRjhFbk9DS0drQV9janFBeXJQS2JhYlNvbkNrWmRMUDh6OHcyb2pucmpiUTNVYmFNa081enNQTVpJWGgzTHlrazdBTVB6SFBRTThhdDNCR3FOQ0lEZ25hRmpoZW04Sm84dw?oc=5",
+      "source": "ETIAS.com",
+      "category": "macro",
+      "signal": "capital-positive",
+      "reason": "Output & margin expansion decoupling from payroll growth",
+      "published": "2026-12-28T08:21:15Z",
+      "summary": "Non-EU workers lift Belgium's foreign labor share to record 16% ETIAS.com"
+    },
+    {
+      "title": "New California laws take aim at AI layoffs and workplace surveillance",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZVBJNlpMc3ZQdG5ibUNWUWhtOGdSd0luNW5KaXZ4Vk5VZzhtaUt0cDNtRXVxckxIWlUxNEFMWUhTdHBsQWF2bkNZTEp4Z3hrZ1ZjUG1ESTB0eDJRQkRRdXJwSlIyTzZtNFhLWVZqdXJjYnlXZ2otSmFMSzVKcnNnLW1DZGhnQXM5X2JjNHpRaWpFQlNHdVFJdkQwczQzRDkwNk1LT2xhZFNFZ19hcEh1bDVqUDBtR3NEX3NmRHRBNmszRm1JblRBR1RkQmxLWVYzWTB1ZXJOY3c0S2VsSkRvTU5YYVM?oc=5",
+      "source": "cbs8.com",
+      "category": "labor",
+      "signal": "capital-positive",
+      "reason": "Direct headcount reduction / AI substitution compressing labor share",
+      "published": "2026-12-28T01:31:00Z",
+      "summary": "New California laws take aim at AI layoffs and workplace surveillance cbs8.com"
+    },
+    {
+      "title": "Local wage growth picked up steam in spring: but not all sectors of Pacific County’s economy saw gains",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOHFzT2p5bEY1b3lJMDUwOHdvOHhBWVZhQ2gtY0RTb3cyTWxjMUF5SHJmSHpwX0VzUEdyZGhiSVF4d2VuZHlSVG1SWWlvZ2FRMTF5N0txZjBpNVZOM2taa3Raem5vbnNvMHNFS29TcU1Oam5SYkpTMXhCT0gydEdueExMNUpzRk53MWNaNmdtWVZ5OGV2OVBjVnFkN2pTNGVENElEZXoxMU90bnVXbDNLeng1a09kRHVJU3ktT3RRZk1fNnozOHFyd0U5ajJqTXBiMG9OUUd6NA?oc=5",
+      "source": "Chinook Observer",
+      "category": "labor",
+      "signal": "labor-positive",
+      "reason": "Wage or bargaining-power resilience supporting labor income share",
+      "published": "2026-12-27T19:31:10Z",
+      "summary": "Local wage growth picked up steam in spring: but not all sectors of Pacific County’s economy saw gains Chinook Observer"
+    },
+    {
+      "title": "Microsoft, Nvidia And 4 Giants Earn $470 Billion More",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckpIMlhXekxhdzNqSXMyV0Q0TW13eTNBYlRjVm93dnVmcWhXNXMyeU9ZZnBBU3BXYjFJNzM5ZjBJaDBWQlpiY1NUTmR0dnlfWUNIYUxMVDRlUzNvMWIxaGZhTlVPWmFwdHl5M0VlTWgyZGlQTGtkX19zM3FuX1N5SVpFVVRYZTFadVBqTG5RSC1IWWhXdTZkSFk1S2luWVNiUHFCaHZGYlo1RHFDOFoyRWtn?oc=5",
+      "source": "Trefis",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-27T14:34:29Z",
+      "summary": "Microsoft, Nvidia And 4 Giants Earn $470 Billion More Trefis"
+    },
+    {
+      "title": "SpaceX Could Spend $250 Billion on Nvidia Chips in 2027, More Than Nvidia's Entire Revenue Last Year",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcHYyUkJoYV9fSmlfMGRlVUxJakxVRUxNcnRaYTh1LXJkS0N0WkptWWwyc2JIY3lPMWdoREhla0xaSm5nMERQdGdkenpsUDlBMmJWeDJEb2tUN1Vham8wV3JIM2FXTEdESFY2S2hGbHpBZFZsTFZEOFc1aFd3cndqYXhpVi1yNXUtVktyeTJwaVFTSThZZ0xJaWN0bHJBZUQ2ZHRPSDY3YVBhSm9NRW5WYWFWdE9rZjE1d2xmMjlUbW9neG13T0FHc1VZVDZlRlB2a24wWENHd0s?oc=5",
+      "source": "24/7 Wall St.",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-24T16:42:00Z",
+      "summary": "SpaceX Could Spend $250 Billion on Nvidia Chips in 2027, More Than Nvidia's Entire Revenue Last Year 24/7 Wall St."
     },
     {
       "title": "Opinion: Corporate profits remain in the shadows, costing Canada billions as Ottawa fails to act",
@@ -110,6 +170,16 @@
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-12-24T09:23:00Z",
       "summary": "139 percent higher than the 6.8GW deficit that it recorded in its previous auction in July"
+    },
+    {
+      "title": "BoJ Governor Ueda says Japan's economy has recovered moderately and robust global AI demand is benefiting Japan's exports and corporate profits",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSTZ4eVVjWjhVWll2VV9vXzN6UnVQVUE1bEUyTl85eTVrWEI5T2E2T0tVT1dySUFxRVdkZEx2Z29mUldGajB6ekNfZjRlYzJVUzNOaXB2NGpPTTh2SldJZU5LT3NwS2xna1Z6cXBpZXlOWE5WWVAwaTNsQVozUTlJWVFUZ0ltU1BjZjZNcEpwNURKS2dtcm1zX2xIZzdnT0k?oc=5",
+      "source": "Newsquawk",
+      "category": "macro",
+      "signal": "capital-positive",
+      "reason": "Output & margin expansion decoupling from payroll growth",
+      "published": "2026-12-24T04:04:00Z",
+      "summary": "BoJ Governor Ueda says Japan's economy has recovered moderately and robust global AI demand is benefiting Japan's exports and corporate profits Newsquawk"
     },
     {
       "title": "Japan's consumer spending falls despite 5% wage growth",
@@ -160,16 +230,6 @@
       "reason": "Wage or bargaining-power resilience supporting labor income share",
       "published": "2026-12-23T16:13:00Z",
       "summary": "Private-Sector Wage Growth Just Hit a Nearly 6-Year Low. Government Payroll Growth Is Moving in the Opposite Direction. 24/7 Wall St."
-    },
-    {
-      "title": "SpaceX's Reported $250 Billion Nvidia Chip Buying Plan Includes Discounts And Priority Access",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWWpSMWgwWGRXYVN2Vk5CdDZOQnhyS2tPbzNQSGNqcGNnTmpKc1pFN25kaVVtZ3FmeUhGcnhWUTRMOGwzeWR2SzZzZFB2Y0NXNmRWTU1WcmZMWWFvMGI3dHRTWkdFZjZmS1Z6RTNWYUxFakp0UkR3UU9PVy0xSUNWSXRBU0U3b2tVSVNyazMtOHJuQkxpYW5yazFXZ3NFX0EzWF9FLURnYjhVOUlzMEIxbENVdnpaSnpHd0VjZUVMRzJ4MGpGMkhWYm9OcnU2X1pGUy1laEo4M2JETVFqMmc?oc=5",
-      "source": "Forbes",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-23T15:36:32Z",
-      "summary": "SpaceX's Reported $250 Billion Nvidia Chip Buying Plan Includes Discounts And Priority Access Forbes"
     },
     {
       "title": "Data center contractors aren’t short on work, they’re short on visibility",
@@ -240,66 +300,6 @@
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-12-23T12:22:49Z",
       "summary": "First phase of the project will have a capacity of 135MW"
-    },
-    {
-      "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN2NfNTV5bFVuclBmd1M2dmY3T0hCSEk2aU9rUlBveW9Mb0RPVkRnVy1vamp6dzZmd3BCSTVUcER1TEVyWm1JWnJlbVRHS2NzTTRiVkJZUnJhc2NadDZSS2RrSnZoVzRkRjUxQ0tLWml6THhUamdHNFdQRVlObE42SGRzaFpybTJncFV2bm9kRFI4Mk9VOG9fVDFrY1FTUWlPcEtOelF4clUySmJ0RUM5RjllcFRlVlZUWkRidmtObl9ucVF5eE5PdW5uU2U5Mlp3SzV4NEFadGRsZw?oc=5",
-      "source": "MarketWatch",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-23T12:20:00Z",
-      "summary": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet. MarketWatch"
-    },
-    {
-      "title": "eBay plans 24.9MW data center in Carson City, Nevada",
-      "link": "https://www.datacenterdynamics.com/en/news/ebay-plans-249mw-data-center-in-carson-city-nevada/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-23T12:17:29Z",
-      "summary": "First data center outside of Utah"
-    },
-    {
-      "title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
-      "link": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-23T12:14:55Z",
-      "summary": "Unveils new strategy to meet surging demand"
-    },
-    {
-      "title": "Nvidia mulls development of data center in Albania, country’s prime minister says",
-      "link": "https://www.datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-23T12:07:43Z",
-      "summary": "Comments follow a visit by an Nvidia-led delegation earlier this month to the cities of Elbasan and Durrës"
-    },
-    {
-      "title": "The “Trickle” Never Came: Why Workers’ Share of GDP Has Fallen Back to 1929 Levels",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pOWl6UWdzUmxQMlJsTmxSNlRXdGVVTmM1X3VnZThaX1E3SFFZRTVLc0lGSTRGNmFCY0tzZjdHeVFPbWtNWjNna3ltamVYSE1WWHc?oc=5",
-      "source": "Emerald Book",
-      "category": "fed",
-      "signal": "neutral",
-      "reason": "Macro / cost-of-capital policy shift affecting capex vs. hiring",
-      "published": "2026-12-23T10:59:37Z",
-      "summary": "The “Trickle” Never Came: Why Workers’ Share of GDP Has Fallen Back to 1929 Levels Emerald Book"
-    },
-    {
-      "title": "Lessons learned when AI-driven layoffs backfire",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTFlKbndRMFhMLWlOUHE3ZmdiNzZRak02QzgwWUduMDIwOFNaMzQ4UzRVUlNYQWl5T2ZQdnFMSVV4T1Q0MnEyZjRXOElkYWJiaU9NXzQxMnVqemNVcmFmTHFrTlNTYlFlUUlPSzU4TGp2RUhyd01ycVJsWVhXOVdEbmRWQ0dXYXB1a2xHZkRZMVpBdw?oc=5",
-      "source": "CIO",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-23T10:04:18Z",
-      "summary": "Lessons learned when AI-driven layoffs backfire CIO"
     }
   ]
 }
