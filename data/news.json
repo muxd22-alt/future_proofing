@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:04:47Z",
+  "generated_at": "2027-01-01T14:43:10Z",
   "max_age_days": 7,
   "feeds": [
     {
@@ -23,7 +23,7 @@
       "category": "ai_capex",
       "url": "https://www.datacenterdynamics.com/en/rss/",
       "status": "ok",
-      "items_returned": 2,
+      "items_returned": 3,
       "entries_seen": 20
     },
     {
@@ -48,28 +48,78 @@
       "url": "https://news.google.com/rss/search?q=(%22labor%20share%22%20OR%20%22wage%20growth%22%20OR%20%22corporate%20profits%22%20OR%20%22worker%20productivity%22%20OR%20%22nonfarm%20payrolls%22)%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
       "items_returned": 10,
-      "entries_seen": 55
+      "entries_seen": 52
     }
   ],
   "feed_failures": 0,
   "carried_over": false,
   "counts": {
-    "labor": 11,
-    "ai_capex": 9,
-    "fed": 2,
-    "macro": 2
+    "ai_capex": 12,
+    "labor": 9,
+    "macro": 2,
+    "fed": 1
   },
   "total": 24,
   "items": [
     {
-      "title": "The AI boom brought billions in investment. Tech layoffs still surged in 2026",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOHF3ZFFDT1U5dko0N001Z2NjM1ZJNmdyV0N3eDBvODR2dWh1Z2VpRGZaak9KYlNWYm9vVGhfX2htejdVTDlSdzFDUG9tUkxEbFp3MnRpZVA2N3pqYjNQRW5ENmJFUXdsOGxZQURYRnFlOG1wYkxNUFRqRlJrdXdkdkw2bkJLQ053YVNrdmhuRU9mVkFDRy0tdVMzN19tTGtab2FpWHRRVllEUUdKaHpDbnJ5RHpmVWY3VS14dDRxSQ?oc=5",
-      "source": "Los Angeles Times",
+      "title": "AI Race Drove $700B Capex, 17% Data-Center Power Jump",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSjFiME1QdVlCeVJZdW5sc2FZeXBRYmd2TmRJWmhSYlVWRmRmWVdiRDlGOGc4a25qN3M3R3hha25pVkpfaDVVa0hXNTBaNHV6NEEwZmF1QjREMDFsRnlFZ1JUUURHYzRVT3V2VEV1LVpCZUVLRVVXTkJPVmpGOWlFVm9QVm96ZXVSaFIteXgxaTF3R01jVUlEMk5fb3VsUQ?oc=5",
+      "source": "shattered.io",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2027-01-01T11:10:54Z",
+      "summary": "AI Race Drove $700B Capex, 17% Data-Center Power Jump shattered.io"
+    },
+    {
+      "title": "No injunction over Meta AI layoffs",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhY01ydlM4bjlNdXVEQmh3N2h4VkhpRE82cHdHMm9xWmFBRVNDQXhjX2NpcWE1dTNjRXQ4RU8yTkFzLTVqdDU5S1M0Q1pOOFg0cWlkOXZOSEFGeXVGNk1rcnlvZzVjSk5qa3NCaElSMUQ4aDg?oc=5",
+      "source": "Courthouse News",
       "category": "labor",
       "signal": "capital-positive",
       "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-31T11:00:00Z",
-      "summary": "The AI boom brought billions in investment. Tech layoffs still surged in 2026 Los Angeles Times"
+      "published": "2026-12-31T20:17:34Z",
+      "summary": "No injunction over Meta AI layoffs Courthouse News"
+    },
+    {
+      "title": "The U.S. Dollar Is Heading for Its Biggest Annual Gain in Over a Decade. That’s a Big Problem for Corporate Profits.",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNY01GdEpQSXQtajZTb1FCbU41cTZZUUI5aERPM3llMWc5U2xKNk9UYnRaOUVmZVVVNEhkNlZ3ZVZLRERPd21iMXk5RmMxakRDd3E0YnZpSGtoeXF6andudjgxSHdyZ24wX2plNXF4TTVGTGJpeHVnQ0FHMUl6V3RoRGFwaFNiMTdoZnpXQWVNTVQtdGk1aFQ4cEtBUDNZWVlielRkSks1SDJiU2NiZnc2cWNydTRaQzI1dEZFeEFFVDFnd1ZNRTdvdnJSdHFhWGlaYXZQS0ZYTi1adHdYYkI4V1BNc1JuUmlZeVpnUw?oc=5",
+      "source": "24/7 Wall St.",
+      "category": "macro",
+      "signal": "capital-positive",
+      "reason": "Output & margin expansion decoupling from payroll growth",
+      "published": "2026-12-31T17:08:00Z",
+      "summary": "The U.S. Dollar Is Heading for Its Biggest Annual Gain in Over a Decade. That’s a Big Problem for Corporate Profits. 24/7 Wall St."
+    },
+    {
+      "title": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
+      "link": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
+      "published": "2026-12-31T17:03:00Z",
+      "summary": "Requires $8bn in additional capital spending"
+    },
+    {
+      "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
+      "source": "Reuters",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
+      "published": "2026-12-31T16:31:45Z",
+      "summary": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion Reuters"
+    },
+    {
+      "title": "5 Inflation Trends That Defined 2026: From Energy and Groceries to Wage Growth",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMnVZdjRhWmN0aWVCOFItUUxlVzVlTXBodmY1eFdFaTdBMWliSWFpSkU1djdEWml4YXhYSlFCZmNsRmY0aVF5cTVLaUJVcFJtSUlwOVJham40OXRoU19EbjVwV211Z0lISFRobWxNYllXdDVhMmVxaDNxUDNzdzlpZw?oc=5",
+      "source": "AOL.com",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
+      "published": "2026-12-31T15:45:14Z",
+      "summary": "5 Inflation Trends That Defined 2026: From Energy and Groceries to Wage Growth AOL.com"
     },
     {
       "title": "Wage growth at Polish firms slows to a near six-year low as employment falls for an eighth quarter",
@@ -84,12 +134,12 @@
     {
       "title": "The year Oracle went all in on AI brought thousands of job cuts and mounting financial pressure",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvbkIyNkJ5ME5qZ1U1aHhXVlFOYnRFNG5uWkMxRmRzaTRiRGk0Wnh1bHUtY2JobkJmTW8xUjl6NlVOaVlVc0syeHpoNXNidVR5SVFzQmJWQ3pqblE1SkFkcS1PdGZEaG8?oc=5",
-      "source": "CTech by Calcalist",
+      "source": "Calcalist Tech",
       "category": "labor",
       "signal": "capital-positive",
       "reason": "Direct headcount reduction / AI substitution compressing labor share",
       "published": "2026-12-31T10:00:00Z",
-      "summary": "The year Oracle went all in on AI brought thousands of job cuts and mounting financial pressure CTech by Calcalist"
+      "summary": "The year Oracle went all in on AI brought thousands of job cuts and mounting financial pressure Calcalist Tech"
     },
     {
       "title": "Sashem Brey: Watching Your Wallet - Wage growth study",
@@ -182,16 +232,6 @@
       "summary": "No Widespread AI Layoffs, But Some Sectors Show Hiring Dips Legis1"
     },
     {
-      "title": "Intercontinental Exchange plans to offer futures on jobs, inflation data",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOamxHN2pYdWdiaTlrNmQtdGxpN0o5c3VBZnltd0dyc2M3bXZ6N29sUVdreWxhZDJxZXpVcXE3NS1WTElHMFlHRUdOT1FpNEwwT1ZYdzk2VmtONTBPSGdZb3ZHVEtCWTMzdzFrWjNxcnhqMkRua3ZhbVZzUnFseWotangtS0ZTVjl5bHVJaFBySzJyRGZsZGVKZ0dqZ21HdGdYcGJlUGxWRkdIWHNrbmxRcE1jZFJsOWhNMzRSTU8wU18zTnBWLWtaSEZmdHIwaGs?oc=5",
-      "source": "TradingView",
-      "category": "fed",
-      "signal": "neutral",
-      "reason": "Macro / cost-of-capital policy shift affecting capex vs. hiring",
-      "published": "2026-12-30T16:27:38Z",
-      "summary": "Intercontinental Exchange plans to offer futures on jobs, inflation data TradingView"
-    },
-    {
       "title": "NRG Energy Plans $3.2 Billion Gas Plant for Hyperscaler Data Center",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX1RKNGJlY00ydnhlU2JoZTdPdGlPRzJZX0pGdTI4MEJlZUt0dlFBWWtmWEg3Ml9OZFlQNF9wRDRBZnBTV0lFM3pydWZVdEN3RjlHYlFhMXBxdFR3cUxYR1BUMEJoeHYxWjZUMWNDLVExaXRTdEVEQVZfcEpyYTZabzJrNFdFNVZsVmZOWmd3YmtKQnMzMWQ2cE5waWxLVHI2TzhNNG1HRWd4MjUyeG1FRDdoVjlvUQ?oc=5",
       "source": "WSJ",
@@ -200,6 +240,16 @@
       "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
       "published": "2026-12-30T14:17:00Z",
       "summary": "NRG Energy Plans $3.2 Billion Gas Plant for Hyperscaler Data Center WSJ"
+    },
+    {
+      "title": "TSMC Could Spend $85 Billion in 2027, and Chip Equipment Stocks Are Crashing Anyway",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUXZkWS1DZTdqa21JRmU1UVVWaE40YnNtcUpXRnVFQmF4MXlLSUFxdXpRcDJWcG1kRUJuQV9OcWhxcUJKQVpQdjN4RllvbnU3ZVRqQ2MzdWFGdUpGV040b3Z5Q0duYWxhUXV4eTVDOEhoQ3doemdhdVhLdU1VLVpDdmhlMnMtbnJwQzBTM3FjNjg3T2xsZUZUX1pkQWZCVW5PNjAwbENUTGE3YkxUYVloWGEwVWJGM0hpWUNWV2Vnald2ZTA?oc=5",
+      "source": "24/7 Wall St.",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-30T13:22:00Z",
+      "summary": "TSMC Could Spend $85 Billion in 2027, and Chip Equipment Stocks Are Crashing Anyway 24/7 Wall St."
     },
     {
       "title": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
@@ -250,56 +300,6 @@
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-12-29T14:47:00Z",
       "summary": "Record TSMC spending estimate signals the $1.4 trillion AI capex bonanza will continue in 2027 Fortune"
-    },
-    {
-      "title": "Tech layoffs 2026: Tracking the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNb29sLTdIdHBpTlpEU095blRnYkt4V0N5YzBsSlFrdnRjME5FWEQwY3dOaVpQU19jWFdDaUJMeXo4VFlRaG9od0hxbEdyQnR6N1NITmVQNVBrM0tOdTRxYWp2V0J1UkRWeWhJcnFQSU96M1lIYUFZanNDeWVoRVR5dHFRRmEwQ1Nlbk9NN2pqcTZlRHNYYnUzbFo0VzVGYUZUSU03TEk1UGE2QjU0SmhrS3VQNjZTWjR2dnBjSldORnpNOHBjcU4zUDkyTXQzcGZUeGd0Q1dQRDdfelY2LUNsZ3NRTE42d2NZQTZSdzhMUHRxMFRGWEJjZzJSZnQ?oc=5",
-      "source": "Yahoo Tech",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-29T13:11:18Z",
-      "summary": "Tech layoffs 2026: Tracking the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others Yahoo Tech"
-    },
-    {
-      "title": "Jensen Huang’s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX1JKdVl0MVZLMzB5YlRmd19GakJSb2ppbEVLblpTTlBhQ0dNb1FfVGR5a2V6X19sTUtyWGNBN1ZQSWtKSE5RZ1pSMzhCeDQzOUhFQzlPZC02NlNJSkROYndxcW01T1RLV3Zsby1qZnlvMlhES253T1RxZl90QUxGYkdWa0RfOVBKcGpNT1UtZjhzMVBrZmk1eS1PQVNzMDc5VUdJN2NmLTdhMFhRaXFMQnhMdVpMTzhYWDV3N2VpUlY?oc=5",
-      "source": "24/7 Wall St.",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-29T12:32:00Z",
-      "summary": "Jensen Huang’s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift 24/7 Wall St."
-    },
-    {
-      "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
-      "link": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
-      "source": "Data Center Dynamics",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
-      "published": "2026-12-29T08:01:00Z",
-      "summary": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects"
-    },
-    {
-      "title": "Impacts of AI on Labor Markets As of 2026: Not Widespread Layoffs but Reduced Hiring",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByeFdGRFhpaDRXWWhrYjg2Q0xSRkpRTC1PbTBGbjJRUUpMSDdnS1QwWF8xV1hYSlV1bHhmb0hlcWV3NGRneU1kRFZSV29ZSW1YeE9PQzVZZ2xCV2xybUQ0SQ?oc=5",
-      "source": "Every CRS Report",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-29T08:00:00Z",
-      "summary": "Impacts of AI on Labor Markets As of 2026: Not Widespread Layoffs but Reduced Hiring Every CRS Report"
-    },
-    {
-      "title": "Q3 Real GDP Was Unrevised at 4.3% With Corporate Profits at a Record",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeThvZTJ4SnpVN1Z2RE0tWE8zVFp1MkRSOXRoeFU3YTd5XzJMMlRWV1psS2Q3OGdkQXV4ZERKeFBfRDNOT0VqQ2diZXVUbng4VC1DdGg5aGdXUl8zbzhNX0REblcyWWM5dzlmMmxXNmdSTlowaHRUWVNMNzk1VnVTUUw4UklzS294LWpFdFVJb1pzSDhsTFRVSGRCU3F0b1g1SnB1MDl6OEFVbGlQNzJKOQ?oc=5",
-      "source": "RealMoney Pro",
-      "category": "macro",
-      "signal": "capital-positive",
-      "reason": "Output & margin expansion decoupling from payroll growth",
-      "published": "2026-12-28T19:30:00Z",
-      "summary": "Q3 Real GDP Was Unrevised at 4.3% With Corporate Profits at a Record RealMoney Pro"
     }
   ]
 }
