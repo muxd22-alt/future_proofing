@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:43:10Z",
+  "generated_at": "2027-01-02T13:16:08Z",
   "max_age_days": 7,
   "feeds": [
     {
@@ -38,9 +38,8 @@
       "name": "AI Automation & Layoffs",
       "category": "labor",
       "url": "https://news.google.com/rss/search?q=(AI%20OR%20automation)%20(layoffs%20OR%20%22job%20cuts%22%20OR%20headcount%20OR%20%22hiring%20freeze%22%20OR%20%22entry-level%22%20OR%20workforce)%20when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "items_returned": 10,
-      "entries_seen": 100
+      "status": "error",
+      "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=(AI%20OR%20automation)%20(layoffs%20OR%20%22job%20cuts%22%20OR%20headcount%20OR%20%22hiring%20freeze%22%20OR%20%22entr"
     },
     {
       "name": "Wages, Productivity & Labor Share",
@@ -51,16 +50,36 @@
       "entries_seen": 52
     }
   ],
-  "feed_failures": 0,
+  "feed_failures": 1,
   "carried_over": false,
   "counts": {
-    "ai_capex": 12,
-    "labor": 9,
-    "macro": 2,
+    "ai_capex": 14,
+    "macro": 3,
+    "labor": 5,
     "fed": 1
   },
-  "total": 24,
+  "total": 23,
   "items": [
+    {
+      "title": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT1B4UkY4c01EckQ5N1B0MVoyM3Y2c0ZwZ3hVUmpRLXpuSnBSRkI1VDlNTEVEX0hGTFM3QjdrVldBak1WZ0M4Q3J5cTViSWdnYU9nTVR4TTNGeDF1STV6c0dTS3NESS1fY0dUczlvSmxFVVo5WUNDUXpPVTdUU3VMLXFHMWk0OS1MczAwSnBrZnVQbHZSY2tFTGxHT0tQSms?oc=5",
+      "source": "TheStreet",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2027-01-01T23:17:00Z",
+      "summary": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026 TheStreet"
+    },
+    {
+      "title": "5 Inflation Trends That Defined 2026: From Energy and Groceries to Wage Growth",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLTBPX2p2SUNTMjQ3V2VlVWZnV21vbE4yMTRITm0zZ3lHZmVPYmQ5dG1UR20wNWJlczYxdS1pVU9fa0hnME5QeEt1NWpsYm9wckF0S1l2dGRKY3dYb0lEbWQ3enRPa1RPWUxDN2RlS1dWaWh0ZGtnWExsUzRQR0V5VDlzbzJ6ZkFLM2VMRTZHXzdza0E?oc=5",
+      "source": "Yahoo Finance",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
+      "published": "2027-01-01T17:00:42Z",
+      "summary": "5 Inflation Trends That Defined 2026: From Energy and Groceries to Wage Growth Yahoo Finance"
+    },
     {
       "title": "AI Race Drove $700B Capex, 17% Data-Center Power Jump",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSjFiME1QdVlCeVJZdW5sc2FZeXBRYmd2TmRJWmhSYlVWRmRmWVdiRDlGOGc4a25qN3M3R3hha25pVkpfaDVVa0hXNTBaNHV6NEEwZmF1QjREMDFsRnlFZ1JUUURHYzRVT3V2VEV1LVpCZUVLRVVXTkJPVmpGOWlFVm9QVm96ZXVSaFIteXgxaTF3R01jVUlEMk5fb3VsUQ?oc=5",
@@ -72,14 +91,14 @@
       "summary": "AI Race Drove $700B Capex, 17% Data-Center Power Jump shattered.io"
     },
     {
-      "title": "No injunction over Meta AI layoffs",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBhY01ydlM4bjlNdXVEQmh3N2h4VkhpRE82cHdHMm9xWmFBRVNDQXhjX2NpcWE1dTNjRXQ4RU8yTkFzLTVqdDU5S1M0Q1pOOFg0cWlkOXZOSEFGeXVGNk1rcnlvZzVjSk5qa3NCaElSMUQ4aDg?oc=5",
-      "source": "Courthouse News",
-      "category": "labor",
+      "title": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEhjN01XUmdPbnlxQUdjNzFhR2huYWJNUC1sajk4WEltZ1lpRGJibDdmU0cwdm1jcHVPRDFKVjY5a0Vib19JZVNuc1Ftb2ZxWkVhU0tyb2lDc21PZ2RhMC15WkNKZThsN1JaTUNHcERXcmlSU3g2dzkyS1Q2RzBmR0tVbUpUSXFHWjIxa050X0VXaV9YbGtnWDdVd1Z6SkRBLWQ2eS1JYk0yWFZqNWRIRTA0UkhPUUpjNnRLaU91c2VxMjFGeVp0b0M2eHIza0p6LWhVeA?oc=5",
+      "source": "24/7 Wall St.",
+      "category": "ai_capex",
       "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-31T20:17:34Z",
-      "summary": "No injunction over Meta AI layoffs Courthouse News"
+      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
+      "published": "2026-12-31T17:32:00Z",
+      "summary": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27% 24/7 Wall St."
     },
     {
       "title": "The U.S. Dollar Is Heading for Its Biggest Annual Gain in Over a Decade. That’s a Big Problem for Corporate Profits.",
@@ -102,26 +121,6 @@
       "summary": "Requires $8bn in additional capital spending"
     },
     {
-      "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
-      "source": "Reuters",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
-      "published": "2026-12-31T16:31:45Z",
-      "summary": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion Reuters"
-    },
-    {
-      "title": "5 Inflation Trends That Defined 2026: From Energy and Groceries to Wage Growth",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMnVZdjRhWmN0aWVCOFItUUxlVzVlTXBodmY1eFdFaTdBMWliSWFpSkU1djdEWml4YXhYSlFCZmNsRmY0aVF5cTVLaUJVcFJtSUlwOVJham40OXRoU19EbjVwV211Z0lISFRobWxNYllXdDVhMmVxaDNxUDNzdzlpZw?oc=5",
-      "source": "AOL.com",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
-      "published": "2026-12-31T15:45:14Z",
-      "summary": "5 Inflation Trends That Defined 2026: From Energy and Groceries to Wage Growth AOL.com"
-    },
-    {
       "title": "Wage growth at Polish firms slows to a near six-year low as employment falls for an eighth quarter",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRHNxZ2ZZZ0ota3pYRzJuS25kSURRUlhMWTBmZWFGeEd0enZ5SUR6U0JtN1Q0TVFPbWFvWlZkaTU1ZERycG5KV1Uza21DRW13eE9NZGlMOTZkd0JBclZzWmZfMkZpY1NXb2RmM3loZzU2eXY4dEpJdUZyME56Qnk5RVIzSQ?oc=5",
       "source": "CEO Magazyn",
@@ -132,16 +131,6 @@
       "summary": "Wage growth at Polish firms slows to a near six-year low as employment falls for an eighth quarter CEO Magazyn"
     },
     {
-      "title": "The year Oracle went all in on AI brought thousands of job cuts and mounting financial pressure",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvbkIyNkJ5ME5qZ1U1aHhXVlFOYnRFNG5uWkMxRmRzaTRiRGk0Wnh1bHUtY2JobkJmTW8xUjl6NlVOaVlVc0syeHpoNXNidVR5SVFzQmJWQ3pqblE1SkFkcS1PdGZEaG8?oc=5",
-      "source": "Calcalist Tech",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-31T10:00:00Z",
-      "summary": "The year Oracle went all in on AI brought thousands of job cuts and mounting financial pressure Calcalist Tech"
-    },
-    {
       "title": "Sashem Brey: Watching Your Wallet - Wage growth study",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObE9lQ2p6eFJtLUdhMGNJVGdfS2dTa3draGJZNmNGT2Y3M0Q3R0huM09OTlk2ODZUM29qRFNfWWV3bzYyWVJERTlydWdBNDd4c0lBTmNjUlEybDV0bXNHZGhmZWxmUk53azNseGNBa3BKYmc3NEg5ODdHY0dhZklkOEtTR1RWUEVPcXU0QUtiOG1HSTV5?oc=5",
       "source": "WTVG",
@@ -150,16 +139,6 @@
       "reason": "Wage or bargaining-power resilience supporting labor income share",
       "published": "2026-12-31T03:38:00Z",
       "summary": "Sashem Brey: Watching Your Wallet - Wage growth study WTVG"
-    },
-    {
-      "title": "California Layoff Notices Must Flag AI-Driven Job Cuts Starting Jan. 1",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX0RhcHY1UzZwaVc2RUxkY0xTWUhoRFR1Yk5PLXY3M0FsdnIwU24wa3IzSTQ0LWRvTDk5c2lPOWNkVWRCYnBLMGlpcVdlRUloeHVOTTBlaXRDVktudzh1OTlwWnhvM0NIZkdaRlMwei16SVd0ZVZ6enR0SE13aURrRXVacExMdW1Uek51QWpmbUJtQV9tTGM0?oc=5",
-      "source": "immigration-analytics.com",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-31T00:40:51Z",
-      "summary": "California Layoff Notices Must Flag AI-Driven Job Cuts Starting Jan. 1 immigration-analytics.com"
     },
     {
       "title": "Nvidia Stock Could Pay The Price For A $518 Billion Bet In 2027",
@@ -192,16 +171,6 @@
       "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026"
     },
     {
-      "title": "US judge will not block Meta layoffs allegedly guided by AI tools",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUVBOWENwVnBXRDNrLVNNRlJodVEyd2t2UGQwYm5yRENockhkS0dWWTFoTlhiRzV3bGMzUlVBT2pkUWFPUnN4Qk5nRkMzaWdobDlhN0Fxc1g3QllGVnJzaEwyTmxiTGxmMFNlaDJYcGVDWXlRRVJlLW9RdWRRZEpibzhqWGRKTnViY0JqMmpwYk1tX3R6NEk2WURFNE44MFd2b1ZBWFJDSEtlbzFRMlh5aGF2cEhMblBEX0E?oc=5",
-      "source": "Reuters",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-30T18:45:29Z",
-      "summary": "US judge will not block Meta layoffs allegedly guided by AI tools Reuters"
-    },
-    {
       "title": "Hopes for better year hit five-year low in Russia as wage growth is set to halve",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYTk5UTd6S1R3TEZGc1dWTXFIdmxHQWVTenVJQlFUcGkySmlsdkZmbzF2TEJXWlBOLTBaeFhNQ3F5REgxY2JFb2NKbWctLVNrNlBaSVJ1R0hnZ19sbjd0UmMxbFd3LUVseUhQelRYX1FKNUtFeXRybVZJR1puMGU5RFBFWjdkcTFDRnlNTjgxMGpqUVNfc3BKVXZ4MnkxMWV3SnQ5VmdTcDhrWkl1c0E?oc=5",
       "source": "IntelliNews",
@@ -222,16 +191,6 @@
       "summary": "New Mexico Supreme Court grants halt on Lea County data center deal Source New Mexico"
     },
     {
-      "title": "No Widespread AI Layoffs, But Some Sectors Show Hiring Dips",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RZGdpXzVCdlRBdkNkQTQ3T1NueHZTeXRqWnc0d3dzdGNmMU56azNObUwtRDRJTzZFanBzc2t5ZVJscjVUN256VDFwYzBCYW1tVlJwdWdHT3ZlSHNDbVBwUHBjSklHU1RCQkNNZnFyVWVhOXphY0dRRA?oc=5",
-      "source": "Legis1",
-      "category": "labor",
-      "signal": "capital-positive",
-      "reason": "Direct headcount reduction / AI substitution compressing labor share",
-      "published": "2026-12-30T16:48:17Z",
-      "summary": "No Widespread AI Layoffs, But Some Sectors Show Hiring Dips Legis1"
-    },
-    {
       "title": "NRG Energy Plans $3.2 Billion Gas Plant for Hyperscaler Data Center",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX1RKNGJlY00ydnhlU2JoZTdPdGlPRzJZX0pGdTI4MEJlZUt0dlFBWWtmWEg3Ml9OZFlQNF9wRDRBZnBTV0lFM3pydWZVdEN3RjlHYlFhMXBxdFR3cUxYR1BUMEJoeHYxWjZUMWNDLVExaXRTdEVEQVZfcEpyYTZabzJrNFdFNVZsVmZOWmd3YmtKQnMzMWQ2cE5waWxLVHI2TzhNNG1HRWd4MjUyeG1FRDdoVjlvUQ?oc=5",
       "source": "WSJ",
@@ -240,16 +199,6 @@
       "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
       "published": "2026-12-30T14:17:00Z",
       "summary": "NRG Energy Plans $3.2 Billion Gas Plant for Hyperscaler Data Center WSJ"
-    },
-    {
-      "title": "TSMC Could Spend $85 Billion in 2027, and Chip Equipment Stocks Are Crashing Anyway",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUXZkWS1DZTdqa21JRmU1UVVWaE40YnNtcUpXRnVFQmF4MXlLSUFxdXpRcDJWcG1kRUJuQV9OcWhxcUJKQVpQdjN4RllvbnU3ZVRqQ2MzdWFGdUpGV040b3Z5Q0duYWxhUXV4eTVDOEhoQ3doemdhdVhLdU1VLVpDdmhlMnMtbnJwQzBTM3FjNjg3T2xsZUZUX1pkQWZCVW5PNjAwbENUTGE3YkxUYVloWGEwVWJGM0hpWUNWV2Vnald2ZTA?oc=5",
-      "source": "24/7 Wall St.",
-      "category": "ai_capex",
-      "signal": "capital-positive",
-      "reason": "Compute & silicon capex expansion shifting income toward capital owners",
-      "published": "2026-12-30T13:22:00Z",
-      "summary": "TSMC Could Spend $85 Billion in 2027, and Chip Equipment Stocks Are Crashing Anyway 24/7 Wall St."
     },
     {
       "title": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
@@ -300,6 +249,46 @@
       "reason": "Compute & silicon capex expansion shifting income toward capital owners",
       "published": "2026-12-29T14:47:00Z",
       "summary": "Record TSMC spending estimate signals the $1.4 trillion AI capex bonanza will continue in 2027 Fortune"
+    },
+    {
+      "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+      "link": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
+      "published": "2026-12-29T08:01:00Z",
+      "summary": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects"
+    },
+    {
+      "title": "Q3 Real GDP Was Unrevised at 4.3% With Corporate Profits at a Record",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeThvZTJ4SnpVN1Z2RE0tWE8zVFp1MkRSOXRoeFU3YTd5XzJMMlRWV1psS2Q3OGdkQXV4ZERKeFBfRDNOT0VqQ2diZXVUbng4VC1DdGg5aGdXUl8zbzhNX0REblcyWWM5dzlmMmxXNmdSTlowaHRUWVNMNzk1VnVTUUw4UklzS294LWpFdFVJb1pzSDhsTFRVSGRCU3F0b1g1SnB1MDl6OEFVbGlQNzJKOQ?oc=5",
+      "source": "RealMoney Pro",
+      "category": "macro",
+      "signal": "capital-positive",
+      "reason": "Output & margin expansion decoupling from payroll growth",
+      "published": "2026-12-28T19:30:00Z",
+      "summary": "Q3 Real GDP Was Unrevised at 4.3% With Corporate Profits at a Record RealMoney Pro"
+    },
+    {
+      "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+      "link": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
+      "source": "Data Center Dynamics",
+      "category": "ai_capex",
+      "signal": "capital-positive",
+      "reason": "Physical power & cooling bottleneck driving HALO infrastructure capex",
+      "published": "2026-12-28T11:40:31Z",
+      "summary": "Many hyperscale campuses plan to run on on-site gas turbines for years, presenting a new engineering problem"
+    },
+    {
+      "title": "Local wage growth picked up steam in spring: but not all sectors of Pacific County’s economy saw gains",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOHFzT2p5bEY1b3lJMDUwOHdvOHhBWVZhQ2gtY0RTb3cyTWxjMUF5SHJmSHpwX0VzUEdyZGhiSVF4d2VuZHlSVG1SWWlvZ2FRMTF5N0txZjBpNVZOM2taa3Raem5vbnNvMHNFS29TcU1Oam5SYkpTMXhCT0gydEdueExMNUpzRk53MWNaNmdtWVZ5OGV2OVBjVnFkN2pTNGVENElEZXoxMU90bnVXbDNLeng1a09kRHVJU3ktT3RRZk1fNnozOHFyd0U5ajJqTXBiMG9OUUd6NA?oc=5",
+      "source": "Chinook Observer",
+      "category": "labor",
+      "signal": "labor-positive",
+      "reason": "Wage or bargaining-power resilience supporting labor income share",
+      "published": "2026-12-27T19:31:10Z",
+      "summary": "Local wage growth picked up steam in spring: but not all sectors of Pacific County’s economy saw gains Chinook Observer"
     }
   ]
 }
